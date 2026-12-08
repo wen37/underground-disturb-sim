@@ -1,0 +1,54 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: world
+    Background Color: 20; 27; 40
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Ground grid (m)
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 100
+      Reference Frame: world
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Measurement and equipment
+      Enabled: true
+      Topic:
+        Value: /heading/markers
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Depth: 10
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Name: Overview
+      Target Frame: world
+      Distance: 55
+      Pitch: 0.8
+      Yaw: 1.2
+      Focal Point: {X: 0, Y: 80, Z: 1}
+    Saved:
+      - Class: rviz_default_plugins/Orbit
+        Name: Prism close-up
+        Target Frame: world
+        Distance: 8
+        Pitch: 0.5
+        Yaw: 3.8
+        Focal Point: {X: 0, Y: 82.8, Z: 2}
+      - Class: rviz_default_plugins/Orbit
+        Name: Station
+        Target Frame: world
+        Distance: 6
+        Pitch: 0.4
+        Yaw: 0.7
+        Focal Point: {X: -1.9, Y: 60, Z: 2.1}
+Window Geometry:
+  Width: 1150
+  Height: 800

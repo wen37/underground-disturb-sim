@@ -1,0 +1,12 @@
+[INFO] [1795069882.386004673] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1795069882.386409807] [rviz2]: OpenGl version: 4.2 (GLSL 4.2)
+[INFO] [1795069882.524189779] [rviz2]: Stereo is NOT SUPPORTED
+[WARN] [1795069906.957870444] [tf2_buffer]: Detected jump back in time. Clearing TF buffer.
+[WARN] [1795069906.957913050] [heading_truth]: Negative update time difference detected.
+[WARN] [1795069906.958363844] [rviz2]: Detected jump back in time. Resetting RViz.
+[INFO] [1795070016.588394029] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+Traceback (most recent call last):
+  File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/measurement_gui.py", line 264, in paintEvent
+    p.drawPath(path)
+KeyboardInterrupt
+QPaintDevice: Cannot destroy paint device that is being painted

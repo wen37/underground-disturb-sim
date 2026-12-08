@@ -1,0 +1,51 @@
+{
+  "candidates": [
+    {
+      "concentration": 0,
+      "bias_m": -0.0,
+      "status": "ok",
+      "tau": 0.0
+    },
+    {
+      "concentration": 20,
+      "bias_m": -4.597746918267454e-05,
+      "status": "ok",
+      "tau": 0.09628200320000001
+    },
+    {
+      "concentration": 100,
+      "bias_m": -0.0002932016033778673,
+      "status": "ok",
+      "tau": 0.48141001600000005
+    },
+    {
+      "concentration": 300,
+      "bias_m": -0.0013252738245483192,
+      "status": "ok",
+      "tau": 1.444230048
+    }
+  ],
+  "window_ns": [
+    5000000000,
+    35000000000
+  ],
+  "station": [
+    -1.9,
+    5.0,
+    2.1
+  ],
+  "phi": [
+    0.7,
+    0.15,
+    0.08,
+    0.04,
+    0.02,
+    0.006,
+    0.003,
+    0.001
+  ],
+  "psd_source": {
+    "kind": "example",
+    "reference": "upstream/demo.py phi_fine; NOT measured"
+  }
+}

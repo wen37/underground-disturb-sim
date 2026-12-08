@@ -1,0 +1,76 @@
+{
+  "frequency_MHz": 150,
+  "prism_reflectivity": 1,
+  "calibration_distance_m": 8.149,
+  "PSD": "Rosin-Rammler mass distribution d*=38.4 um, n=1.6",
+  "error_sign": "measured minus true; predicted negative",
+  "distance_scaling": "linear in true distance, engineering assumption",
+  "mixture_aggregation": "sum per-bin corrections after PSD concentration split, empirical approximation",
+  "concentration_calibration_source": "digitized per-bin mass-concentration curves in supplied figure/paper figure 6",
+  "unfitted_bin": "180-212 um, mass fraction 6.97e-6, assigned zero correction",
+  "examples": [
+    {
+      "total_concentration_mg_m3": 0,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 0.0,
+      "predicted_distance_bias_mm_at_8.149m": -0.0,
+      "predicted_measured_distance_m_at_8.149m": 8.149
+    },
+    {
+      "total_concentration_mg_m3": 50,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 4.154135278451936,
+      "predicted_distance_bias_mm_at_8.149m": -0.001612518116339245,
+      "predicted_measured_distance_m_at_8.149m": 8.148998387481884
+    },
+    {
+      "total_concentration_mg_m3": 100,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 8.308270556903873,
+      "predicted_distance_bias_mm_at_8.149m": -0.007670472068085663,
+      "predicted_measured_distance_m_at_8.149m": 8.148992329527932
+    },
+    {
+      "total_concentration_mg_m3": 200,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 17.02632840554806,
+      "predicted_distance_bias_mm_at_8.149m": -0.22771291939470784,
+      "predicted_measured_distance_m_at_8.149m": 8.148772287080604
+    },
+    {
+      "total_concentration_mg_m3": 300,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 26.023724693524102,
+      "predicted_distance_bias_mm_at_8.149m": -0.8933865544159338,
+      "predicted_measured_distance_m_at_8.149m": 8.148106613445583
+    },
+    {
+      "total_concentration_mg_m3": 500,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 43.06978672893376,
+      "predicted_distance_bias_mm_at_8.149m": -2.6363590390167477,
+      "predicted_measured_distance_m_at_8.149m": 8.146363640960983
+    },
+    {
+      "total_concentration_mg_m3": 800,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 65.74589133853405,
+      "predicted_distance_bias_mm_at_8.149m": -5.1971915223136795,
+      "predicted_measured_distance_m_at_8.149m": 8.143802808477686
+    },
+    {
+      "total_concentration_mg_m3": 1000,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 80.3816445532542,
+      "predicted_distance_bias_mm_at_8.149m": -6.955665576335473,
+      "predicted_measured_distance_m_at_8.149m": 8.142044334423664
+    },
+    {
+      "total_concentration_mg_m3": 1500,
+      "true_distance_m": 8.149,
+      "inferred_total_input_mass_g": 119.17353081753167,
+      "predicted_distance_bias_mm_at_8.149m": -12.180321130808107,
+      "predicted_measured_distance_m_at_8.149m": 8.136819678869191
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+      "main.py",
+      "--experiment",
+      "audit"
+    ],
+    "returncode": 0,
+    "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060741Z_069155b1\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+      "main.py",
+      "--experiment",
+      "E1"
+    ],
+    "returncode": 0,
+    "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060743Z_60e78494\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060743Z_60e78494/reports/20261202T060743Z_27e51f\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+      "main.py",
+      "--experiment",
+      "E2"
+    ],
+    "returncode": 0,
+    "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060746Z_ad59fab8\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060746Z_ad59fab8/reports/20261202T060746Z_1c228d\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+      "main.py",
+      "--experiment",
+      "E3"
+    ],
+    "returncode": 0,
+    "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060748Z_3051aed7\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060748Z_3051aed7/reports/20261202T060748Z_ca3b90\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+      "main.py",
+      "--experiment",
+      "E4"
+    ],
+    "returncode": 0,
+    "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060750Z_0a327214\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060750Z_0a327214/reports/20261202T060750Z_8e45ab\n",
+    "stderr": ""
+  }
+]

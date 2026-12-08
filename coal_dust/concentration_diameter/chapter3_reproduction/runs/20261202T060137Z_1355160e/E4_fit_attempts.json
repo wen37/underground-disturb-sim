@@ -1,0 +1,2498 @@
+[
+  {
+    "group": "<20",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.005,
+      0.9471,
+      -0.004
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 8,
+    "coefficients": [
+      1.0741684559605393e-23,
+      0.9070805201391773,
+      -0.0035490007883158857
+    ],
+    "rmse": 0.018586920726570002,
+    "jacobian_condition": 327.4823291994932,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 14,
+    "coefficients": [
+      1.1947878507375193e-24,
+      0.9070805202163764,
+      -0.003549000788751805
+    ],
+    "rmse": 0.018586920726570002,
+    "jacobian_condition": 327.48232934936607,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      1.3561865113557947e-26,
+      0.9070805202224628,
+      -0.0035490007887693876
+    ],
+    "rmse": 0.01858692072656999,
+    "jacobian_condition": 327.48233028750855,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      3.0818701021873913e-25,
+      0.9070805201745837,
+      -0.0035490007885596534
+    ],
+    "rmse": 0.018586920726570005,
+    "jacobian_condition": 327.4823304863734,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      1.0228,
+      0.0042,
+      1.188e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 19,
+    "coefficients": [
+      1.1378536691710932,
+      0.0024769965036796683,
+      1.6011095363609794e-05
+    ],
+    "rmse": 0.023917157873584248,
+    "jacobian_condition": 41439.32246795406,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 19,
+    "coefficients": [
+      1.1378548369014236,
+      0.0024769657984699094,
+      1.601120144334701e-05
+    ],
+    "rmse": 0.023917157870177088,
+    "jacobian_condition": 41439.29319913272,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      1.1378560876962043,
+      0.002476936425562471,
+      1.601129761934542e-05
+    ],
+    "rmse": 0.02391715786955478,
+    "jacobian_condition": 41439.278147689794,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "<20",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+    "nfev": 26,
+    "coefficients": [
+      1.1378562645608634,
+      0.002476936920287841,
+      1.6011288425638597e-05
+    ],
+    "rmse": 0.02391715786960805,
+    "jacobian_condition": 41439.29672016781,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.005,
+      0.9935,
+      -0.006
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 7,
+    "coefficients": [
+      0.053960620028620045,
+      1.081793288639199,
+      -0.007038092856113666
+    ],
+    "rmse": 0.017869913450048385,
+    "jacobian_condition": 221.1248926747345,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 8,
+    "coefficients": [
+      0.053960620108544737,
+      1.0817932893493292,
+      -0.007038092863029277
+    ],
+    "rmse": 0.01786991345004838,
+    "jacobian_condition": 221.12489519956213,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "coefficients": [
+      0.053960620056783995,
+      1.08179328956818,
+      -0.00703809286297463
+    ],
+    "rmse": 0.01786991345004837,
+    "jacobian_condition": 221.12489510842332,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 13,
+    "coefficients": [
+      0.053960620037934,
+      1.0817932892285325,
+      -0.00703809286022145
+    ],
+    "rmse": 0.01786991345004836,
+    "jacobian_condition": 221.12489252501896,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      0.9998,
+      0.0027,
+      3.971e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "coefficients": [
+      0.9734268416254263,
+      0.0031708372233454655,
+      3.8431421886588935e-05
+    ],
+    "rmse": 0.01600720068269149,
+    "jacobian_condition": 37716.786049027156,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      0.9734247138307802,
+      0.003170894477992254,
+      3.8431159120143086e-05
+    ],
+    "rmse": 0.01600720067952787,
+    "jacobian_condition": 37716.77783051166,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 20,
+    "coefficients": [
+      0.9734235143002998,
+      0.0031709267315210335,
+      3.843101115838858e-05
+    ],
+    "rmse": 0.0160072006789612,
+    "jacobian_condition": 37716.773918541665,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "20-45",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 17,
+    "coefficients": [
+      0.9734268409279595,
+      0.0031708372370887997,
+      3.8431421838683036e-05
+    ],
+    "rmse": 0.016007200682690653,
+    "jacobian_condition": 37716.786528221026,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.005,
+      0.9874,
+      -0.0078
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 14,
+    "coefficients": [
+      0.017867668564140418,
+      0.9896091542230111,
+      -0.008059714582831739
+    ],
+    "rmse": 0.014397161293336755,
+    "jacobian_condition": 216.88169083714857,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 11,
+    "coefficients": [
+      0.017867686376757445,
+      0.9896091545464076,
+      -0.00805971507740801
+    ],
+    "rmse": 0.014397161293337343,
+    "jacobian_condition": 216.88164748184158,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "coefficients": [
+      0.01786768707984279,
+      0.9896091544421391,
+      -0.008059715095862386
+    ],
+    "rmse": 0.01439716129333739,
+    "jacobian_condition": 216.8816460392517,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      0.01786768500168454,
+      0.9896091541545626,
+      -0.008059715035509377
+    ],
+    "rmse": 0.014397161293337249,
+    "jacobian_condition": 216.88165097942152,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      1.0024,
+      0.0066,
+      5.689e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      1.0037576372475796,
+      0.006264413298627775,
+      5.9610953187104686e-05
+    ],
+    "rmse": 0.01701223663685116,
+    "jacobian_condition": 25894.886923127124,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 17,
+    "coefficients": [
+      1.0037566087162837,
+      0.006264444584586653,
+      5.9610777979315925e-05
+    ],
+    "rmse": 0.017012236637725983,
+    "jacobian_condition": 25894.89270812276,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 14,
+    "coefficients": [
+      1.0037570299593426,
+      0.006264431991264174,
+      5.961084741732945e-05
+    ],
+    "rmse": 0.017012236637324415,
+    "jacobian_condition": 25894.890912492094,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "45-60",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 21,
+    "coefficients": [
+      1.003756562945253,
+      0.0062644462590073354,
+      5.961076703246409e-05
+    ],
+    "rmse": 0.017012236637794727,
+    "jacobian_condition": 25894.89298072908,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.0,
+      1.0078,
+      -0.0095
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 5,
+    "coefficients": [
+      1.4451955006925125e-20,
+      0.9989091207673884,
+      -0.009882357211412634
+    ],
+    "rmse": 0.014714409625339372,
+    "jacobian_condition": 159.86954365040663,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 6,
+    "coefficients": [
+      2.5453024043211017e-20,
+      0.9989091208846919,
+      -0.009882357213272675
+    ],
+    "rmse": 0.014714409625339351,
+    "jacobian_condition": 159.86954361592723,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      3.9546070495272454e-25,
+      0.998909120763858,
+      -0.00988235721118057
+    ],
+    "rmse": 0.014714409625339365,
+    "jacobian_condition": 159.8695438124312,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 17,
+    "coefficients": [
+      1.4185442954361766e-19,
+      0.9989091206809287,
+      -0.00988235721044111
+    ],
+    "rmse": 0.01471440962533938,
+    "jacobian_condition": 159.8695437371996,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      1.0096,
+      0.0069,
+      1.027e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 11,
+    "coefficients": [
+      1.100126798295928,
+      0.004363185164474286,
+      0.00012271367117736725
+    ],
+    "rmse": 0.020472567895509046,
+    "jacobian_condition": 14511.586127407663,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 16,
+    "coefficients": [
+      1.1001269239711393,
+      0.004363179788012872,
+      0.0001227137095513278
+    ],
+    "rmse": 0.02047256789546698,
+    "jacobian_condition": 14511.585687765786,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 19,
+    "coefficients": [
+      1.1001268088713136,
+      0.004363184473653843,
+      0.00012271367803869164
+    ],
+    "rmse": 0.02047256789550114,
+    "jacobian_condition": 14511.585797930897,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "60-90",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 21,
+    "coefficients": [
+      1.1001276181802615,
+      0.004363152033454138,
+      0.0001227138985363652
+    ],
+    "rmse": 0.020472567895350523,
+    "jacobian_condition": 14511.584341378184,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.0288,
+      0.9578,
+      -0.0142
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 7,
+    "coefficients": [
+      4.321538377983798e-30,
+      0.9662828405028144,
+      -0.01276495159407875
+    ],
+    "rmse": 0.03159948323248405,
+    "jacobian_condition": 300.96496802476554,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 6,
+    "coefficients": [
+      7.653430108780181e-20,
+      0.9662828386617023,
+      -0.012764951550522008
+    ],
+    "rmse": 0.03159948323248411,
+    "jacobian_condition": 300.96497010260606,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 16,
+    "coefficients": [
+      6.300789822181265e-26,
+      0.9662828403464435,
+      -0.012764951590546149
+    ],
+    "rmse": 0.03159948323248405,
+    "jacobian_condition": 300.9649672339039,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 16,
+    "coefficients": [
+      1.1127922201460385e-30,
+      0.9662828402640717,
+      -0.012764951589682327
+    ],
+    "rmse": 0.03159948323248405,
+    "jacobian_condition": 300.9649691710225,
+    "active_bounds": [
+      -1,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      1.0048,
+      0.0136,
+      0.0001407
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 9,
+    "coefficients": [
+      1.1928362476226426,
+      0.004534859735889048,
+      0.00021056686396108722
+    ],
+    "rmse": 0.03356129492985016,
+    "jacobian_condition": 13425.317600580862,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      1.1928363930290602,
+      0.004534853516443638,
+      0.00021056691594550488
+    ],
+    "rmse": 0.03356129492984336,
+    "jacobian_condition": 13425.317873320884,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 16,
+    "coefficients": [
+      1.192836423784027,
+      0.004534852117016822,
+      0.00021056692903922324
+    ],
+    "rmse": 0.03356129492984191,
+    "jacobian_condition": 13425.317061906015,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "90-125",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 8,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 17,
+    "coefficients": [
+      1.192836844725959,
+      0.004534833172562747,
+      0.00021056710095183513
+    ],
+    "rmse": 0.03356129492983117,
+    "jacobian_condition": 13425.316612485609,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.002,
+      0.9478,
+      -0.0171
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 9,
+    "coefficients": [
+      0.006406070962761247,
+      0.9013294839597703,
+      -0.015248960537126589
+    ],
+    "rmse": 0.025813467149971354,
+    "jacobian_condition": 86.87412367707951,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      0.006406060934907589,
+      0.9013294836618728,
+      -0.015248959960900395
+    ],
+    "rmse": 0.025813467149971264,
+    "jacobian_condition": 86.87413248587639,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      0.006406072642540052,
+      0.9013294837589685,
+      -0.015248960632050543
+    ],
+    "rmse": 0.0258134671499714,
+    "jacobian_condition": 86.87412166499634,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 17,
+    "coefficients": [
+      0.006406068259034533,
+      0.9013294835087714,
+      -0.015248960369647293
+    ],
+    "rmse": 0.02581346714997131,
+    "jacobian_condition": 86.87412607899118,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      1.0027,
+      0.0194,
+      0.0001986
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 16,
+    "coefficients": [
+      1.0821441593230727,
+      0.01458245103834335,
+      0.00024421402829710926
+    ],
+    "rmse": 0.028412084276455585,
+    "jacobian_condition": 7371.606422838211,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 15,
+    "coefficients": [
+      1.0821434078555785,
+      0.014582492157963286,
+      0.00024421363424494033
+    ],
+    "rmse": 0.028412084276531212,
+    "jacobian_condition": 7371.6063430937975,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 13,
+    "coefficients": [
+      1.0821445532966698,
+      0.014582429744788225,
+      0.0002442142291671242
+    ],
+    "rmse": 0.02841208427644096,
+    "jacobian_condition": 7371.6067856552645,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "125-150",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 10,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 18,
+    "coefficients": [
+      1.0821439465864637,
+      0.01458246100763432,
+      0.00024421395133530373
+    ],
+    "rmse": 0.02841208427646702,
+    "jacobian_condition": 7371.606400026922,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.01,
+      0.9373,
+      -0.0243
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      0.2589142554155623,
+      1.157883024797124,
+      -0.05166749303175167
+    ],
+    "rmse": 0.009836287626790135,
+    "jacobian_condition": 97.9531954782316,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "nfev": 20,
+    "coefficients": [
+      0.25891425414888536,
+      1.157883017491605,
+      -0.05166749257961343
+    ],
+    "rmse": 0.00983628762679013,
+    "jacobian_condition": 97.95318947280123,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 14,
+    "coefficients": [
+      0.258914253378446,
+      1.1578830155440618,
+      -0.05166749238263353
+    ],
+    "rmse": 0.00983628762679019,
+    "jacobian_condition": 97.95319505040166,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "coefficients": [
+      0.2589142555319471,
+      1.1578830273794314,
+      -0.05166749313303809
+    ],
+    "rmse": 0.009836287626790117,
+    "jacobian_condition": 97.95319204978868,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      0.9897,
+      0.0292,
+      0.0001782
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 9,
+    "coefficients": [
+      0.6187810863682829,
+      0.04411990255096758,
+      2.0480206464448381e-26
+    ],
+    "rmse": 0.020672411725500505,
+    "jacobian_condition": 5268.870968697423,
+    "active_bounds": [
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "coefficients": [
+      0.6187810887286123,
+      0.044119902459897505,
+      3.3520375376753425e-27
+    ],
+    "rmse": 0.020672411725500498,
+    "jacobian_condition": 5268.870932869746,
+    "active_bounds": [
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 11,
+    "coefficients": [
+      0.618781089541355,
+      0.04411990242785251,
+      1.987926145638879e-24
+    ],
+    "rmse": 0.020672411725500495,
+    "jacobian_condition": 5268.871107835145,
+    "active_bounds": [
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "group": "150-180",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 6,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 14,
+    "coefficients": [
+      0.6187810842784871,
+      0.04411990263354966,
+      1.1275723750610222e-23
+    ],
+    "rmse": 0.02067241172550052,
+    "jacobian_condition": 5268.8710231866,
+    "active_bounds": [
+      0,
+      0,
+      -1
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "exponential",
+    "start_id": 0,
+    "initial": [
+      0.005,
+      0.9799,
+      -0.1085
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 8,
+    "coefficients": [
+      0.05606647277931017,
+      0.9138801337528182,
+      -0.11469202109033243
+    ],
+    "rmse": 0.06120607225452411,
+    "jacobian_condition": 13.677407388147223,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "exponential",
+    "start_id": 1,
+    "initial": [
+      0,
+      1,
+      -0.01
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      0.05606652205781711,
+      0.9138801262493901,
+      -0.11469204109708953
+    ],
+    "rmse": 0.061206072254523965,
+    "jacobian_condition": 13.677402598938098,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "exponential",
+    "start_id": 2,
+    "initial": [
+      0.02,
+      0.95,
+      -0.001
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 12,
+    "coefficients": [
+      0.056066512820129484,
+      0.9138801273191391,
+      -0.11469203728725597
+    ],
+    "rmse": 0.06120607225452371,
+    "jacobian_condition": 13.67740354092379,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "exponential",
+    "start_id": 3,
+    "initial": [
+      0,
+      1,
+      -0.1
+    ],
+    "bounds": [
+      [
+        0,
+        0,
+        -10
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 10,
+    "coefficients": [
+      0.05606652472612259,
+      0.913880125385442,
+      -0.11469204209968137
+    ],
+    "rmse": 0.06120607225452406,
+    "jacobian_condition": 13.677402348444124,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "inverse_quadratic",
+    "start_id": 0,
+    "initial": [
+      1.0102,
+      0.0639,
+      0.0115
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 11,
+    "coefficients": [
+      1.1401764552061453,
+      0.028130712874305158,
+      0.015923157546809834
+    ],
+    "rmse": 0.05827585961363187,
+    "jacobian_condition": 63.01093628723695,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "inverse_quadratic",
+    "start_id": 1,
+    "initial": [
+      1,
+      0.01,
+      0.0001
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 15,
+    "coefficients": [
+      1.140176458652463,
+      0.028130709371384302,
+      0.015923157980418882
+    ],
+    "rmse": 0.0582758596136318,
+    "jacobian_condition": 63.010937149482494,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "inverse_quadratic",
+    "start_id": 2,
+    "initial": [
+      1,
+      0.001,
+      1e-05
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 15,
+    "coefficients": [
+      1.140176446004357,
+      0.028130722188777314,
+      0.015923156402249054
+    ],
+    "rmse": 0.0582758596136321,
+    "jacobian_condition": 63.010935336272134,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "group": "212-250",
+    "model": "inverse_quadratic",
+    "start_id": 3,
+    "initial": [
+      1,
+      0.1,
+      0.01
+    ],
+    "bounds": [
+      [
+        1e-08,
+        0,
+        0
+      ],
+      [
+        10,
+        10,
+        10
+      ]
+    ],
+    "method": "scipy.optimize.least_squares/trf",
+    "sample_count": 9,
+    "success": true,
+    "message": "`ftol` termination condition is satisfied.",
+    "nfev": 13,
+    "coefficients": [
+      1.140176467803136,
+      0.028130702009406,
+      0.015923158831946484
+    ],
+    "rmse": 0.05827585961363172,
+    "jacobian_condition": 63.01093693410464,
+    "active_bounds": [
+      0,
+      0,
+      0
+    ]
+  }
+]

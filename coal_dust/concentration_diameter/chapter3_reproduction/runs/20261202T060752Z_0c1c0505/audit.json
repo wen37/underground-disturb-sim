@@ -1,0 +1,22 @@
+{
+  "digitization": [
+    {
+      "figure": "3_10",
+      "total": 70,
+      "reviewed": 69,
+      "excluded": 1
+    },
+    {
+      "figure": "3_18",
+      "total": 148,
+      "reviewed": 148,
+      "excluded": 0
+    }
+  ],
+  "physical_domain_confirmed": false,
+  "missing_evidence": [
+    "第三章实际光程",
+    "第三章实测距离",
+    "表中相对折射率与式3.27的唯一映射"
+  ]
+}

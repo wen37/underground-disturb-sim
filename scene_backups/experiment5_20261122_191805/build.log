@@ -1,0 +1,4 @@
+[6.256s] ERROR:colcon:colcon build: Duplicate package names not supported:
+- coal_face_sim:
+  - experiments/async_experiment3/snapshot
+  - src/coal_heading

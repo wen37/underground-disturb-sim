@@ -1,0 +1,19 @@
+{
+  "report_code_sha256": "4475c9b267fa2ce6cf8b5a3adcfbc06ed712114897d269954f3e4b5a69764d47",
+  "input_run": "20261202T060750Z_0a327214",
+  "input_manifest_sha256": "0492fc2330d5ccd1f61afadf3053b64c9f6a3faa6029e07a2518668ae1060d34",
+  "verified_files": 96,
+  "figures": [
+    "E4_power_D1.png",
+    "E4_power_D2.png",
+    "E4_power_D3.png",
+    "E4_power_D4.png",
+    "E4_power_D5.png",
+    "E4_power_D6.png",
+    "E4_power_D7.png",
+    "E4_power_D8.png",
+    "E4_accuracy.png",
+    "E4_residuals.png"
+  ],
+  "uses_current_configuration": false
+}

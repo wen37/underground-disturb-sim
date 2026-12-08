@@ -1,0 +1,10 @@
+# 示例噪声参数不是GUD90E厂家精度；固定安装轴与机身轴平行。
+gud90e_inclinometer:
+  ros__parameters:
+    rate_hz: 10.0
+    noise_enabled: false
+    pitch_bias_deg: 0.0
+    roll_bias_deg: 0.0
+    pitch_sigma_deg: 0.02
+    roll_sigma_deg: 0.02
+    seed: 20261120

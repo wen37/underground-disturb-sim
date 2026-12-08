@@ -1,0 +1,20 @@
+{
+  "case": "off",
+  "no_noise": true,
+  "gui": false,
+  "reset_at": 0,
+  "last_ns": {
+    "body": 36580000000,
+    "raw": 36500000000,
+    "truth": 36500000000,
+    "observation": 36500000000,
+    "diagnostic": 36500000000,
+    "estimate": 36500000000,
+    "route": 36500000000
+  },
+  "generations": {},
+  "seed": 20261118,
+  "installed_prefix": "/home/ll/cave_eval_ws/install/coal_face_sim",
+  "world_source": "/home/ll/cave_eval_ws/lidar_dist_test/v2/dust_acceptance_20261119_172452/static_world.sdf",
+  "case_title": ""
+}

@@ -1,0 +1,10 @@
+Nature Figure Rendered Collision Audit
+pdf: runs/20261126T090421Z_7fb114c4/reports/20261126T090534Z_e21a20/improvement_R20.pdf
+pages: 1
+visible text boxes: 20
+stroke paths: 53
+
+
+summary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays
+verdict: PASS
+note: contained overlays can be intentional; WARN findings need final-size visual review

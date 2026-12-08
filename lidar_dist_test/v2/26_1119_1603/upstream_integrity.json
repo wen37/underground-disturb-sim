@@ -1,0 +1,22 @@
+{
+  "dust_bias.py": {
+    "same": true,
+    "sha256": "de27e20351e180e8dee6ed78ac0f3050ad40c452676fe288d8d2de54a321ef0f"
+  },
+  "calib_params_v2.json": {
+    "same": true,
+    "sha256": "b517104a33c75653c06e1066a6002f47e9b8543cf3ba28b44c7920b302c5e690"
+  },
+  "self_check.py": {
+    "same": true,
+    "sha256": "c4188e866e78a5cfcfd8d65839228002b03300157be2b76514022a59029228e3"
+  },
+  "demo.py": {
+    "same": true,
+    "sha256": "7fb950eaa30977f77eff9ca0565ba79ebc9762aeca79ebedcc61cde97454c54e"
+  },
+  "README_给A的接口说明.md": {
+    "same": true,
+    "sha256": "8e8a504fe4d4b802dce5798cbd40d53783072c28c871f9b5c89278d445951980"
+  }
+}

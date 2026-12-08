@@ -1,0 +1,11 @@
+{
+  "report_code_sha256": "4475c9b267fa2ce6cf8b5a3adcfbc06ed712114897d269954f3e4b5a69764d47",
+  "input_run": "20261202T060746Z_ad59fab8",
+  "input_manifest_sha256": "367fd5a4788eac537157cd08e75537e24e63ced4b02edf65a2d202dfefcf68e4",
+  "verified_files": 102,
+  "figures": [
+    "E2_difference.png",
+    "E2_slopes.png"
+  ],
+  "uses_current_configuration": false
+}

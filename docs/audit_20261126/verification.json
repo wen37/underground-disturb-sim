@@ -1,0 +1,271 @@
+{
+  "paper_accessible": true,
+  "installed_comparison": [
+    {
+      "source": "src/coal_heading/config/coal_face_lidar.rviz",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/dust/fixed.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/dust/off.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/dust/sequence.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/dust/zero.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/gazebo.yaml",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/gui_views.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/heading_measurement.rviz",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/heading_reference.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/heading_route.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/heading_sources.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/inclinometer.yaml",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/motion.yaml",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/config/scene_metadata.yaml",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/launch/coal_face.launch.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/launch/coal_face_full.launch.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/launch/coal_face_lidar.launch.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/launch/coal_face_sensors.launch.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/launch/heading.launch.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/coal_face_motion.world",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/heading_200m.sdf",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/heading_backsight.sdf",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/heading_overview.sdf",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/heading_prism.sdf",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/heading_station.sdf",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/shearer_test.world",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/worlds/subt_tile_test.world",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/alternating_observer.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/body_position_solver.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/capture_prism_interfaces.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/check_prism_interfaces.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/coal_face_motion.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/dust_observer.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/gaussian_observer.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/inclinometer.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/measurement_gui.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/route_monitor.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/scene_validator.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/shearer_imu.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/shearer_motion.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/shearer_truth_tf.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "src/coal_heading/scripts/station_solver.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/dust_model.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/test_integration.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/model_config.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/manifest.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/upstream/demo.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/upstream/calib_params_v2.json",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/upstream/dust_bias.py",
+      "installed_exists": true,
+      "equal": true
+    },
+    {
+      "source": "lidar_dist/lidar_v2/upstream/self_check.py",
+      "installed_exists": true,
+      "equal": true
+    }
+  ],
+  "links_missing": [],
+  "geometry_files": [
+    "场景校验报告.md",
+    "scene_validator.json"
+  ],
+  "geometry_summary": {
+    "scene_validator.json": {
+      "passed": true,
+      "world": "/home/ll/cave_eval_ws/src/coal_heading/worlds/heading_200m.sdf",
+      "world_sha256": "9e5b6a2ed78f239f44e2a2edb2cb8e07848e9648d04a1c41942f06675f62f27d",
+      "horizontal_spacing_m": 1.1999999999999997,
+      "front_height_above_rear_m": 0.5,
+      "baseline_m": 1.2999999999999998,
+      "scope": "实际SDF全部设备视觉/碰撞包围盒与真实巷道三角网格；Y=85至90米连续直线扫掠；通视每5厘米采样，共303条光路"
+    }
+  }
+}

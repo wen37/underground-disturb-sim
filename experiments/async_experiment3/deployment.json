@@ -1,0 +1,8 @@
+{
+  "backup": "/home/ll/cave_eval_ws/scene_backups/async_experiment3_20261122_150649",
+  "modified": [
+    "CMakeLists.txt",
+    "src/heading_experiment.cpp",
+    "scripts/alternating_observer.py"
+  ]
+}

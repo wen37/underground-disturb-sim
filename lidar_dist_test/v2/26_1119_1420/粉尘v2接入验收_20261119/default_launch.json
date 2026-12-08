@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "samples": 20,
+  "publishers": [
+    "dust_observer"
+  ],
+  "example": {
+    "stamp_ns": 2000000000,
+    "frame_id": "station",
+    "target_id": "prism_optical_center",
+    "units": "m,rad",
+    "valid": true,
+    "noise": false,
+    "reason": "",
+    "hit": "",
+    "range_m": 19.841247465822306,
+    "azimuth_rad": 1.124888940418158,
+    "elevation_rad": 0.0025704057291393223,
+    "dust": {
+      "stamp_ns": 2000000000,
+      "enabled": false,
+      "model_version": "dust_bias_api_v2_adapter_1.0",
+      "upstream_version": "2.0",
+      "config_source": "model_config.json",
+      "config_sha256": "c402098ca0609d4decb4056189c97213be5f21c4bf972791d51f9fd110183f1c",
+      "concentration_mg_m3": null,
+      "concentration_stamp_ns": 2000000000,
+      "concentration_mode": "fixed",
+      "phi": [
+        0.7,
+        0.15,
+        0.08,
+        0.04,
+        0.02,
+        0.006,
+        0.003,
+        0.001
+      ],
+      "psd_source": {
+        "kind": "example",
+        "reference": "upstream/demo.py phi_fine; NOT measured"
+      },
+      "bias_m": 0.0,
+      "tau_single": null,
+      "flags": [],
+      "status": "disabled",
+      "reason": "",
+      "valid": true,
+      "observation_valid": true,
+      "observation_reason": ""
+    }
+  }
+}

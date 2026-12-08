@@ -1,0 +1,55 @@
+{
+  "mode": "motion",
+  "frames": 609,
+  "scan_hz_sim_time": 39.26633944717127,
+  "all_beam_count_1081": true,
+  "max_center_error_m": 0.006000216674799219,
+  "max_pose_time_offset_s": 0.019999999999999574,
+  "dropped_unaligned_frames": 5,
+  "valid_beams_checked": 658329,
+  "invalid_beams_preserved": 0,
+  "baseline_failures": 0,
+  "mock_failures": 0,
+  "csv_rows": 166474,
+  "csv_record_hz": 10,
+  "processed_scan_hz": 40,
+  "work_modes": [
+    "CUTTING_SIMULATED",
+    "IDLE",
+    "TRAVEL"
+  ],
+  "body_start_y_m": 68.0,
+  "body_end_y_m": 70.0,
+  "station_fixed": true,
+  "tf_map_lookup": {
+    "world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "station_link": [
+      0.0,
+      57.1,
+      0.134
+    ],
+    "lidar_link": [
+      0.0,
+      57.1,
+      1.9340000000000002
+    ],
+    "roadheader_base_link": [
+      0.0,
+      70.0,
+      1.349
+    ],
+    "target_link": [
+      0.0,
+      64.1,
+      1.934
+    ]
+  },
+  "command_failures": [],
+  "truth_definition": "Noise-free Gazebo ray first-return is per-beam truth; center ray independently checked analytically; Gazebo P3D native simulation timestamp, nearest pose sample within25ms; map and world identity.",
+  "dust_basis": "USER_DEFINED_TEST_SCENARIO_NOT_FIELD_CALIBRATED",
+  "passed": true
+}

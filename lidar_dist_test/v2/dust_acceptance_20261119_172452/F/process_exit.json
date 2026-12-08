@@ -1,0 +1,35 @@
+[
+  {
+    "command": [
+      "gzserver",
+      "/home/ll/cave_eval_ws/lidar_dist_test/v2/dust_acceptance_20261119_172452/F/world.sdf",
+      "-s",
+      "libgazebo_ros_init.so",
+      "-s",
+      "libgazebo_ros_factory.so"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py",
+      "--config",
+      "/home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/heading_route.json"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/station_solver.py"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py",
+      "--config",
+      "/home/ll/cave_eval_ws/lidar_dist_test/v2/dust_acceptance_20261119_172452/F/dust_config.json"
+    ],
+    "returncode": 0
+  }
+]

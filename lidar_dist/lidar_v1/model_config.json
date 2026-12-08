@@ -1,0 +1,7 @@
+{
+  "parameters": {
+    "bin_label": "",
+    "max_concentration_mg_m3": 810.0,
+    "max_input_range_m": 30.0
+  }
+}

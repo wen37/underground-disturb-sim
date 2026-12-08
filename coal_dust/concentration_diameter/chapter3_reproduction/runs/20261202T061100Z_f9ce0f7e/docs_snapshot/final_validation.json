@@ -1,0 +1,82 @@
+{
+  "run": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060752Z_0c1c0505",
+  "report": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060752Z_0c1c0505/reports/20261202T060804Z_282bf1",
+  "snapshot_hashes_verified": 112,
+  "e2_rows": 48,
+  "fit_attempts": 64,
+  "failed_attempts": 0,
+  "current_input_access_blocked_during_report": true,
+  "corrupt_snapshot_rejected": true,
+  "report_preserves_original_hashes": true,
+  "protected_files_unchanged": 1341,
+  "commands": [
+    {
+      "command": [
+        "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+        "main.py",
+        "--experiment",
+        "audit"
+      ],
+      "returncode": 0,
+      "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060741Z_069155b1\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+        "main.py",
+        "--experiment",
+        "E1"
+      ],
+      "returncode": 0,
+      "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060743Z_60e78494\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060743Z_60e78494/reports/20261202T060743Z_27e51f\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+        "main.py",
+        "--experiment",
+        "E2"
+      ],
+      "returncode": 0,
+      "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060746Z_ad59fab8\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060746Z_ad59fab8/reports/20261202T060746Z_1c228d\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+        "main.py",
+        "--experiment",
+        "E3"
+      ],
+      "returncode": 0,
+      "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060748Z_3051aed7\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060748Z_3051aed7/reports/20261202T060748Z_ca3b90\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+        "main.py",
+        "--experiment",
+        "E4"
+      ],
+      "returncode": 0,
+      "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060750Z_0a327214\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060750Z_0a327214/reports/20261202T060750Z_8e45ab\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/.venv/bin/python",
+        "main.py",
+        "--experiment",
+        "all"
+      ],
+      "returncode": 0,
+      "stdout": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060752Z_0c1c0505\n/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060752Z_0c1c0505/reports/20261202T060752Z_1fbe10\n",
+      "stderr": ""
+    }
+  ],
+  "unit_test_log": "docs/unit_tests.log",
+  "visual_review": "PENDING"
+}

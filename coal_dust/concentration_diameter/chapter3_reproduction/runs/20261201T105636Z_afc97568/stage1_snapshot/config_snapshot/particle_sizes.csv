@@ -1,0 +1,9 @@
+diameter_id,diameter_um,reference_bin_um,nature
+D1,10,<20,representative_assumption
+D2,32.5,20-45,representative_assumption
+D3,52.5,45-60,representative_assumption
+D4,75,60-90,representative_assumption
+D5,107.5,90-125,representative_assumption
+D6,137.5,125-150,representative_assumption
+D7,165,150-180,representative_assumption
+D8,231,212-250,representative_assumption

@@ -1,0 +1,35 @@
+[INFO] [launch]: All log files can be found below /home/ll/.ros/log/2026-11-22-14-17-31-067036-DESKTOP-TE3SE1T-546247
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [546627]
+[INFO] [dust_observer.py-2]: process started with pid [546629]
+[INFO] [dust_observer.py-3]: process started with pid [546631]
+[INFO] [inclinometer.py-4]: process started with pid [546633]
+[INFO] [gaussian_observer.py-5]: process started with pid [546635]
+[INFO] [body_position_solver.py-6]: process started with pid [546637]
+[INFO] [station_solver.py-7]: process started with pid [546639]
+[INFO] [route_monitor.py-8]: process started with pid [546641]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [route_monitor.py-8]: sending signal 'SIGINT' to process[route_monitor.py-8]
+[INFO] [station_solver.py-7]: sending signal 'SIGINT' to process[station_solver.py-7]
+[INFO] [body_position_solver.py-6]: sending signal 'SIGINT' to process[body_position_solver.py-6]
+[INFO] [gaussian_observer.py-5]: sending signal 'SIGINT' to process[gaussian_observer.py-5]
+[INFO] [inclinometer.py-4]: sending signal 'SIGINT' to process[inclinometer.py-4]
+[INFO] [dust_observer.py-3]: sending signal 'SIGINT' to process[dust_observer.py-3]
+[ERROR] [gaussian_observer.py-5]: process has died [pid 546635, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/gaussian_observer.py --config /home/ll/cave_eval_ws/experiments/gaussian_experiment2/runs/G5_seed02/noise.json --ros-args'].
+[ERROR] [station_solver.py-7]: process has died [pid 546639, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/station_solver.py --ros-args --params-file /tmp/launch_params_v4f_nipq'].
+[INFO] [dust_observer.py-2]: sending signal 'SIGINT' to process[dust_observer.py-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[route_monitor.py-8] Traceback (most recent call last):
+[route_monitor.py-8]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py", line 128, in <module>
+[route_monitor.py-8]     main()
+[route_monitor.py-8]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py", line 122, in main
+[route_monitor.py-8]     node.destroy_node()
+[route_monitor.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1696, in destroy_node
+[route_monitor.py-8]     self.__node.destroy_when_not_in_use()
+[route_monitor.py-8] KeyboardInterrupt
+[ERROR] [body_position_solver.py-6]: process has died [pid 546637, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/body_position_solver.py --ros-args'].
+[ERROR] [inclinometer.py-4]: process has died [pid 546633, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/inclinometer.py --ros-args --params-file /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/inclinometer.yaml --params-file /tmp/launch_params_xj93vxuo -r /inclinometer/observation:=/experiment/ideal/p2'].
+[ERROR] [dust_observer.py-3]: process has died [pid 546631, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/dust/lidar_v2/model_config.json --ros-args -r __node:=dust_observer_prism2 -r /total_station/raw_observation:=/total_station/prism2/raw_observation -r /total_station/observation:=/total_station/prism2/observation -r /dust/diagnostic:=/dust/prism2/diagnostic'].
+[ERROR] [dust_observer.py-2]: process has died [pid 546629, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/dust/lidar_v2/model_config.json --ros-args'].
+[ERROR] [route_monitor.py-8]: process has died [pid 546641, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/heading_route.json --ros-args'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 546627]

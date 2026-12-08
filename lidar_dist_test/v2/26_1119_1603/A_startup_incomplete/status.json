@@ -1,0 +1,4 @@
+{
+  "status": "incomplete_GUI_window",
+  "reason": "GUI启动订阅未就绪，1～11秒窗口不完整；保留原记录，修复后重跑"
+}

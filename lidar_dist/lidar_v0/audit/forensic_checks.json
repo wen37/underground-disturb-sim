@@ -1,0 +1,8 @@
+{
+  "equation14_example_correction_m": -0.0009999000099991662,
+  "equation14_example_true_distance_m": 9.99900009999,
+  "nonlinear_averaging_gap": 7.2225e-06,
+  "threshold_substitution_passed": true,
+  "rmse_unit_conversion_passed": true,
+  "original_data_refit_performed": false
+}

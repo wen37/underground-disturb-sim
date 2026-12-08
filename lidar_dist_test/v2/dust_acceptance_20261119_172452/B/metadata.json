@@ -1,0 +1,6 @@
+{
+  "run_id": "dust_acceptance_20261119_172452_B",
+  "model_version": "dust_bias_api_v2_adapter_1.1",
+  "config_sha256": "1d30fcfdcca285d09a3ba332b93498d25f9fd43c5f0a8faebb1bc8bc76f0cc78",
+  "exact_topic_records": 1200
+}

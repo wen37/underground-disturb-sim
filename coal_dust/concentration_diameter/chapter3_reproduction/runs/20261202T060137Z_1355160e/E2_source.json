@@ -1,0 +1,13 @@
+{
+  "source_relative_to_experiment": "../tests/output/20261126T073930Z_96fe3c40",
+  "sha256": {
+    "results.csv": "357f0cd5ec5717b6a69cde8ca01eb219d525f8f333d957ac83f1f7ffd8ca9ec8",
+    "config_snapshot/experiment.yaml": "584366160db3ef3cb326668a906a38c8d79bad69a8bc3df393e008d63d9f83b3",
+    "config_snapshot/concentrations.csv": "30bedc09fc4e6f32e032c9b83c23d7eb6eba074e313292ac025aa8c37b5dd463",
+    "config_snapshot/particle_sizes.csv": "b83679e723435947075aafdc11e726941f36b8883052ffe1feb39b9e2e1d25fb",
+    "config_snapshot/effective_material.yaml": "36ef308efab52fc8a8d882735b2ea085e39360fabca3e066066af20d22af7617",
+    "config_snapshot/experiment_matrix.csv": "934a5bb1ea8bbf6fda5ae2fe1cf318a286978433f850c4f12bbbc9df07c90fef",
+    "config_snapshot/material.yaml": "3dbea20f0ba8b1dd5a059a9be8a1588136adb92be87b4a07a0159e3635c1483b"
+  },
+  "material_type": "合成测试参数，不是经确认的煤样参数"
+}

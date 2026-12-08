@@ -1,0 +1,222 @@
+[
+  {
+    "figure": "echo_ratio.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "echo_ratio.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "echo_std.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "echo_std.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R10.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R10.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R20.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R20.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R30.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R30.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R40.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R40.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R50.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "improvement_R50.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R10_S1.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R10_S1.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R10_S2.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R10_S2.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R20_S1.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R20_S1.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R20_S2.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R20_S2.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R30_S1.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R30_S1.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R30_S2.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R30_S2.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R40_S1.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R40_S1.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R40_S2.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R40_S2.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R50_S1.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R50_S1.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R50_S2.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "methods_R50_S2.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R10.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R10.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R20.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R20.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R30.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R30.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R40.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R40.pdf",
+    "check": "collision",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R50.pdf",
+    "check": "text",
+    "exit_code": 0
+  },
+  {
+    "figure": "rmse_R50.pdf",
+    "check": "collision",
+    "exit_code": 0
+  }
+]

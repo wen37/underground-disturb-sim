@@ -1,0 +1,39 @@
+{
+  "delivery_root": "/mnt/c/Users/ll/Desktop/待验收",
+  "final_runs": [
+    {
+      "summary": "final_reproduction_20261113T210503/fixed20/results/20261113T210516_650481/summary.json",
+      "audit": "final_reproduction_20261113T210503/fixed20/results/20261113T210516_650481/independent_audit.json",
+      "frames": 121,
+      "csv_rows": 130801
+    },
+    {
+      "summary": "final_reproduction_20261113T210503/fixed20/results/20261113T210528_848223/summary.json",
+      "audit": "final_reproduction_20261113T210503/fixed20/results/20261113T210528_848223/independent_audit.json",
+      "frames": 1020,
+      "csv_rows": 1102620
+    },
+    {
+      "summary": "final_reproduction_20261113T210503/zero/results/20261113T210800_964109/summary.json",
+      "audit": "final_reproduction_20261113T210503/zero/results/20261113T210800_964109/independent_audit.json",
+      "frames": 121,
+      "csv_rows": 130801
+    },
+    {
+      "summary": "final_reproduction_20261113T210503/zones/results/20261113T210635_059621/summary.json",
+      "audit": "final_reproduction_20261113T210503/zones/results/20261113T210635_059621/independent_audit.json",
+      "frames": 121,
+      "csv_rows": 130801
+    },
+    {
+      "summary": "final_reproduction_20261113T210503/zones/results/20261113T210647_970989/summary.json",
+      "audit": "final_reproduction_20261113T210503/zones/results/20261113T210647_970989/independent_audit.json",
+      "frames": 1021,
+      "csv_rows": 1103701
+    }
+  ],
+  "parameter_table": "research/parameter_sources.csv",
+  "document_quality": "verification/document_quality.json",
+  "requirements": "verification/final_requirement_audit.json",
+  "scope": "研究原型，真实硬件与现场未标定"
+}

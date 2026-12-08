@@ -1,0 +1,28 @@
+{
+  "report_code_sha256": "4475c9b267fa2ce6cf8b5a3adcfbc06ed712114897d269954f3e4b5a69764d47",
+  "input_run": "20261202T061100Z_f9ce0f7e",
+  "input_manifest_sha256": "60ef2449f359922e1b7a6108d11c8428ae5a81b8f56d1a29fb2e8be52df3cea9",
+  "verified_files": 114,
+  "figures": [
+    "E1_beta.png",
+    "E1_transmittance.png",
+    "E1_cutoff.png",
+    "E3_index.png",
+    "E3_ratio_is_nprime_over_n.png",
+    "E3_ratio_is_n_over_nprime.png",
+    "E2_difference.png",
+    "E4_power_D1.png",
+    "E4_power_D2.png",
+    "E4_power_D3.png",
+    "E4_power_D4.png",
+    "E4_power_D5.png",
+    "E4_power_D6.png",
+    "E4_power_D7.png",
+    "E4_power_D8.png",
+    "E4_accuracy.png",
+    "E3_version_difference.png",
+    "E2_slopes.png",
+    "E4_residuals.png"
+  ],
+  "uses_current_configuration": false
+}

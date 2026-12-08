@@ -1,0 +1,11 @@
+{
+  "binwise_calculation.csv": "9b586606e66c52dd901c61d01f93e8afb78df3d523d7eac2537ccaeb2fd3e587",
+  "bin_concentration_calibration.csv": "e4f1deea7393b55256921cd38c6ea962bdfc65c8c53b099a994f77a907f54743",
+  "concentration_scenario_errors.csv": "a3fa850821b7228b6b7eecaa8f1d02731cfbcfa6fb62a9fc56aeb42a3d0e74a3",
+  "dust_error_model.py": "3bdc4f2f736dd361a56e00ec6f9b3c663a9c8d9eb8b45b4ff55aaa342c341e6f",
+  "gazebo_dust_model.hpp": "c0f4654de5cab53ab5c79d3be21344ee321b78b054fbfa2246dc2aaa1498c0ca",
+  "model_metadata.json": "555f434a7bd40229d69eec5ad17e19f3ff553b361a2bab312fa03147eacb3f0c",
+  "README_交接说明.md": "a0e9cffa94d7bcc1c029479557b95223cb205cbc9fda0e44fdba0fbd0a00046f",
+  "rosin_rammler_mass_fractions.csv": "d106a56a6f8f5dd699e3003fbc51602d4cdb46c338b45acdf9b5adefb606ed8d",
+  "selected_binwise_models.csv": "0e6a3ba7236601d6c55b3571af6ef9feba6d153101bf5d85a0289c545c963476"
+}

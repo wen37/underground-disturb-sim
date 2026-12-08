@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "concentration_mode": "fixed",
+  "concentration_mg_m3": 700,
+  "phi": [
+    0.7,
+    0.15,
+    0.08,
+    0.04,
+    0.02,
+    0.006,
+    0.003,
+    0.001
+  ],
+  "psd_source": {
+    "kind": "example",
+    "reference": "upstream/demo.py phi_fine; NOT measured"
+  },
+  "policy": {
+    "allow_range_scaling": true,
+    "allow_unverified_psd": true,
+    "allow_device_transfer": true,
+    "allow_concentration_extrapolation": false
+  }
+}

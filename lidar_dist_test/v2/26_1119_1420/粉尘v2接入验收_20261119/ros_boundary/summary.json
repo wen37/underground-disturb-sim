@@ -1,0 +1,589 @@
+[
+  {
+    "case": "zero_phi",
+    "passed": true,
+    "expected": "DUST_INPUT_INVALID",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_INVALID",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "zero_phi.json",
+        "config_sha256": "bcd588fbc5f3486e6442050d9117318ff5a4bfee98b887897639d6229cc8c7ae",
+        "concentration_mg_m3": 100,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_INVALID",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_INVALID"
+      }
+    }
+  },
+  {
+    "case": "negative_phi",
+    "passed": true,
+    "expected": "DUST_INPUT_INVALID",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_INVALID",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "negative_phi.json",
+        "config_sha256": "c8d388cf542c7e825a799af651884bfda56b58e587b958f5d43abe677ea64c9a",
+        "concentration_mg_m3": 100,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          -1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_INVALID",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_INVALID"
+      }
+    }
+  },
+  {
+    "case": "non_numeric_phi",
+    "passed": true,
+    "expected": "DUST_INPUT_INVALID",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_INVALID",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "non_numeric_phi.json",
+        "config_sha256": "28c604d913d734704bb5526a097556a9b7361f6beadedeea7cea1dc8ddf86dc9",
+        "concentration_mg_m3": 100,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN",
+          "NaN"
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_INVALID",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_INVALID"
+      }
+    }
+  },
+  {
+    "case": "negative_concentration",
+    "passed": true,
+    "expected": "DUST_INPUT_INVALID",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_INVALID",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "negative_concentration.json",
+        "config_sha256": "bb879e3ab7abcfdd0b6f12d8627169986d6dac3fe16871655a626a4ddd4908e3",
+        "concentration_mg_m3": -1,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_INVALID",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_INVALID"
+      }
+    }
+  },
+  {
+    "case": "missing_concentration",
+    "passed": true,
+    "expected": "DUST_INPUT_MISSING",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_MISSING",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "missing_concentration.json",
+        "config_sha256": "ae8568b53b69eaf8b0287d908ac3e48e12993961f4e5dbb6d31dcb5e5f0eb909",
+        "concentration_mg_m3": null,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_MISSING",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_MISSING"
+      }
+    }
+  },
+  {
+    "case": "expired_concentration",
+    "passed": true,
+    "expected": "DUST_INPUT_MISSING",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_MISSING",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "expired_concentration.json",
+        "config_sha256": "d931d48017763cb702d573bf93e77641d4775b2f4c5178dbc6f7cb8b9ad29576",
+        "concentration_mg_m3": null,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_MISSING",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_MISSING"
+      }
+    }
+  },
+  {
+    "case": "policy_rejection",
+    "passed": true,
+    "expected": "DUST_OUT_OF_DOMAIN",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_OUT_OF_DOMAIN",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "policy_rejection.json",
+        "config_sha256": "6b41c8aaf8979cad06ce6439e0ad35a3daa1f2b073d664ded07b2824aef539b2",
+        "concentration_mg_m3": 100,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": 1.1815192440790283,
+        "flags": [
+          "DEVICE_TRANSFER_UNVERIFIED",
+          "PSD_EXAMPLE",
+          "RANGE_SCALED",
+          "WAVELENGTH_PLACEHOLDER"
+        ],
+        "status": "ok",
+        "reason": "DUST_OUT_OF_DOMAIN",
+        "valid": false,
+        "domain_rejected": true,
+        "observation_valid": false,
+        "observation_reason": "DUST_OUT_OF_DOMAIN"
+      }
+    }
+  },
+  {
+    "case": "no_lock",
+    "passed": true,
+    "expected": "DUST_NO_LOCK",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_NO_LOCK",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "no_lock.json",
+        "config_sha256": "daf4477d9cfd868eb918456d418cceb8b56d76800aab1dc8f05750ff783ec56c",
+        "concentration_mg_m3": 700,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": 8.270634708553196,
+        "flags": [
+          "DEVICE_TRANSFER_UNVERIFIED",
+          "NO_LOCK",
+          "PSD_EXAMPLE",
+          "RANGE_SCALED",
+          "WAVELENGTH_PLACEHOLDER"
+        ],
+        "status": "no_lock",
+        "reason": "DUST_NO_LOCK",
+        "valid": false,
+        "domain_rejected": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_NO_LOCK"
+      }
+    }
+  },
+  {
+    "case": "invalid_distance",
+    "passed": true,
+    "expected": "DUST_INPUT_INVALID",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_INPUT_INVALID",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "invalid_distance.json",
+        "config_sha256": "8d0669caf9b3194b9bb1116f745c9569f37c7a338e0cf7fd6eee2c50bfa25b00",
+        "concentration_mg_m3": 100,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": null,
+        "flags": [],
+        "status": "invalid",
+        "reason": "DUST_INPUT_INVALID",
+        "valid": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_INPUT_INVALID"
+      }
+    }
+  },
+  {
+    "case": "invalid_final_range",
+    "passed": true,
+    "expected": "DUST_MODEL_INVALID",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "DUST_MODEL_INVALID",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "invalid_final_range.json",
+        "config_sha256": "8d0669caf9b3194b9bb1116f745c9569f37c7a338e0cf7fd6eee2c50bfa25b00",
+        "concentration_mg_m3": 100,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": -0.0007196014317778066,
+        "tau_single": 1.1815192440790283,
+        "flags": [
+          "DEVICE_TRANSFER_UNVERIFIED",
+          "PSD_EXAMPLE",
+          "RANGE_SCALED",
+          "WAVELENGTH_PLACEHOLDER"
+        ],
+        "status": "ok",
+        "reason": "DUST_MODEL_INVALID",
+        "valid": false,
+        "domain_rejected": false,
+        "observation_valid": false,
+        "observation_reason": "DUST_MODEL_INVALID"
+      }
+    }
+  },
+  {
+    "case": "occlusion_priority",
+    "passed": true,
+    "expected": "OCCLUDED",
+    "actual": {
+      "stamp_ns": 1000000000,
+      "frame_id": "station",
+      "target_id": "prism_optical_center",
+      "units": "m,rad",
+      "valid": false,
+      "noise": false,
+      "reason": "OCCLUDED",
+      "hit": "",
+      "range_m": null,
+      "azimuth_rad": null,
+      "elevation_rad": null,
+      "dust": {
+        "stamp_ns": 1000000000,
+        "enabled": true,
+        "model_version": "dust_bias_api_v2_adapter_1.0",
+        "upstream_version": "2.0",
+        "config_source": "occlusion_priority.json",
+        "config_sha256": "daf4477d9cfd868eb918456d418cceb8b56d76800aab1dc8f05750ff783ec56c",
+        "concentration_mg_m3": 700,
+        "concentration_stamp_ns": 1000000000,
+        "concentration_mode": "fixed",
+        "phi": [
+          0.7,
+          0.15,
+          0.08,
+          0.04,
+          0.02,
+          0.006,
+          0.003,
+          0.001
+        ],
+        "psd_source": {
+          "kind": "example",
+          "reference": "upstream/demo.py phi_fine; NOT measured"
+        },
+        "bias_m": null,
+        "tau_single": 8.270634708553196,
+        "flags": [
+          "DEVICE_TRANSFER_UNVERIFIED",
+          "NO_LOCK",
+          "PSD_EXAMPLE",
+          "RANGE_SCALED",
+          "WAVELENGTH_PLACEHOLDER"
+        ],
+        "status": "no_lock",
+        "reason": "DUST_NO_LOCK",
+        "valid": false,
+        "domain_rejected": false,
+        "observation_valid": false,
+        "observation_reason": "OCCLUDED"
+      }
+    }
+  }
+]

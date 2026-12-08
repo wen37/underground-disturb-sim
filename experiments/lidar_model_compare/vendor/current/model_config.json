@@ -1,0 +1,27 @@
+{
+  "parameters": {
+    "version": "research-parameters-v1",
+    "extinction_per_mg_m3_m_inv": 0.00094846,
+    "path_multiplier": 2.0,
+    "detection_ratio_threshold": 0.8,
+    "bias_m": 0.0,
+    "noise_sigma_m": 0.0,
+    "max_concentration_mg_m3": 20.0,
+    "max_input_range_m": 30.0
+  },
+  "provenance": {
+    "extinction_per_mg_m3_m_inv": "Li et al. 2023 DOI 10.3390/atmos14050845 Table 3 <20 um a1=9.4846e-4. Borrowed research coefficient, not calibrated to this scanner or respirable dust. The intercept cancels when normalizing attenuation to the dust-free baseline under the linear model.",
+    "path_multiplier": "Mathematical round-trip assumption: same outward and return path. Not claimed to reproduce the paper apparatus path convention.",
+    "detection_ratio_threshold": "Engineering stress-test ratio 0.8, selected to exercise valid/no-return branches within 0-20 mg/m3 and 0-30 m. Not a measured sensor threshold or paper value.",
+    "bias_m": "Zero: disputed phase-ranging bias is not used.",
+    "noise_sigma_m": "Zero: no sensor noise calibration is available. Optional nonzero values must be labeled synthetic mechanism tests.",
+    "max_concentration_mg_m3": "Current demonstration scene 0-20 mg/m3. Computational experiment scope, not a validated physical domain.",
+    "max_input_range_m": "Current Gazebo scan range configuration 30 m. Hardware suitability depends on target and conditions."
+  },
+  "limitations": [
+    "Only engineering and mathematical consistency is claimed.",
+    "Respirable concentration is treated as a surrogate input; particle-distribution conversion is unvalidated.",
+    "No false-return mechanism or dust-induced phase bias is modeled.",
+    "The detection threshold is an explicit synthetic relative-signal threshold, not an absolute receiver-power model."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "case": "sequence",
+  "no_noise": false,
+  "gui": true,
+  "reset_at": 20.0,
+  "last_ns": {
+    "body": 102282000000,
+    "raw": 102200000000,
+    "truth": 102200000000,
+    "observation": 102200000000,
+    "diagnostic": 102200000000,
+    "estimate": 102200000000,
+    "route": 102200000000
+  },
+  "generations": {
+    "body": 1,
+    "truth": 1,
+    "raw": 1,
+    "observation": 1,
+    "diagnostic": 1,
+    "estimate": 1,
+    "route": 1
+  },
+  "seed": 20261118,
+  "installed_prefix": "/home/ll/cave_eval_ws/install/coal_face_sim"
+}

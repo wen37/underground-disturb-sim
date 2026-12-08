@@ -1,0 +1,10 @@
+{
+  "source": "Gazebo_P3D_native_timestamp",
+  "rows": 6000,
+  "start_s": 0.01,
+  "end_s": 60.0,
+  "max_time_gap_s": 0.010000000000005116,
+  "final_y_m": 25.0,
+  "max_route_residual_m": 0.00010000000000331966,
+  "passed": true
+}

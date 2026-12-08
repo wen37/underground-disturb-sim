@@ -1,0 +1,27 @@
+[INFO] [launch]: All log files can be found below /home/ll/.ros/log/2026-11-22-14-06-55-642955-DESKTOP-TE3SE1T-485154
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [485400]
+[INFO] [dust_observer.py-2]: process started with pid [485402]
+[INFO] [dust_observer.py-3]: process started with pid [485404]
+[INFO] [inclinometer.py-4]: process started with pid [485406]
+[INFO] [gaussian_observer.py-5]: process started with pid [485408]
+[INFO] [body_position_solver.py-6]: process started with pid [485410]
+[INFO] [station_solver.py-7]: process started with pid [485412]
+[INFO] [route_monitor.py-8]: process started with pid [485415]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [route_monitor.py-8]: sending signal 'SIGINT' to process[route_monitor.py-8]
+[INFO] [station_solver.py-7]: sending signal 'SIGINT' to process[station_solver.py-7]
+[INFO] [body_position_solver.py-6]: sending signal 'SIGINT' to process[body_position_solver.py-6]
+[INFO] [gaussian_observer.py-5]: sending signal 'SIGINT' to process[gaussian_observer.py-5]
+[ERROR] [station_solver.py-7]: process has died [pid 485412, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/station_solver.py --ros-args --params-file /tmp/launch_params__qqc7c7i'].
+[ERROR] [route_monitor.py-8]: process has died [pid 485415, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/heading_route.json --ros-args'].
+[INFO] [inclinometer.py-4]: sending signal 'SIGINT' to process[inclinometer.py-4]
+[ERROR] [body_position_solver.py-6]: process has died [pid 485410, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/body_position_solver.py --ros-args'].
+[ERROR] [gaussian_observer.py-5]: process has died [pid 485408, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/gaussian_observer.py --config /home/ll/cave_eval_ws/experiments/gaussian_experiment2/runs/G1_seed08/noise.json --ros-args'].
+[INFO] [dust_observer.py-3]: sending signal 'SIGINT' to process[dust_observer.py-3]
+[INFO] [dust_observer.py-2]: sending signal 'SIGINT' to process[dust_observer.py-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[ERROR] [dust_observer.py-3]: process has died [pid 485404, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/dust/lidar_v2/model_config.json --ros-args -r __node:=dust_observer_prism2 -r /total_station/raw_observation:=/total_station/prism2/raw_observation -r /total_station/observation:=/total_station/prism2/observation -r /dust/diagnostic:=/dust/prism2/diagnostic'].
+[ERROR] [dust_observer.py-2]: process has died [pid 485402, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/dust/lidar_v2/model_config.json --ros-args'].
+[ERROR] [inclinometer.py-4]: process has died [pid 485406, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/inclinometer.py --ros-args --params-file /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/inclinometer.yaml --params-file /tmp/launch_params_ix2suvzp -r /inclinometer/observation:=/experiment/ideal/p2'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 485400]

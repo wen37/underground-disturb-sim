@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "concentration_mode": "fixed",
+  "concentration_mg_m3": 0,
+  "policy": {
+    "allow_range_scaling": false,
+    "allow_device_transfer": false
+  }
+}

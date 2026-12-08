@@ -1,0 +1,68 @@
+{
+  "phase": {
+    "status": "COMPLETE",
+    "run_id": "20261113T202449",
+    "mode": "motion",
+    "start_s": 8.925,
+    "end_s": 24.425,
+    "duration_s": 15.5
+  },
+  "expected_frame_count_range": [
+    620,
+    621
+  ],
+  "source_long_gap_counts": {
+    "raw": 0,
+    "baseline": 0,
+    "mock": 0
+  },
+  "topic_frame_counts": {
+    "raw": 620,
+    "baseline": 620,
+    "mock": 620
+  },
+  "paired_frames": 620,
+  "topic_rates_sim_hz": {
+    "raw": 39.99224706034372,
+    "baseline": 39.99224706034372,
+    "mock": 39.99224706034372
+  },
+  "topic_interval_jitter_counts": {
+    "raw": 12,
+    "baseline": 12,
+    "mock": 12
+  },
+  "valid_beams": 670220,
+  "baseline_failures": 0,
+  "mock_failures": 0,
+  "length_failures": 0,
+  "max_float32_mock_residual_m": 4.5776367187458367e-07,
+  "tf_map_lookup": {
+    "world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "station_link": [
+      0.0,
+      57.1,
+      0.134
+    ],
+    "lidar_link": [
+      0.0,
+      57.1,
+      1.9340000000000002
+    ],
+    "roadheader_base_link": [
+      0.0,
+      70.0,
+      1.349
+    ],
+    "target_link": [
+      0.0,
+      64.1,
+      1.934
+    ]
+  },
+  "passed": true
+}

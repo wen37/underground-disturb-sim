@@ -1,0 +1,14 @@
+{
+  "latest_test_run": "tests/output/20261126T073930Z_96fe3c40",
+  "cases": 48,
+  "AB_csv_exact_match": true,
+  "formal_runs_count": 0,
+  "fit_demonstrations": 16,
+  "figures": 5,
+  "visual_review": "设计表与五张图已逐张查看，中文与单位可读；修复首轮上标负号字体缺字，首轮保留",
+  "output_sha256": {
+    "experiment_A.csv": "823d4e6afa22c74bd36fbd9f3e8a48d9f5e08a561ec65509892194e03f504bc4",
+    "experiment_B.csv": "8b43f78603f9af58f07f9c1e75b145d1b81277ee6f39fa0e1e0973e6ea654269",
+    "results.csv": "357f0cd5ec5717b6a69cde8ca01eb219d525f8f333d957ac83f1f7ffd8ca9ec8"
+  }
+}

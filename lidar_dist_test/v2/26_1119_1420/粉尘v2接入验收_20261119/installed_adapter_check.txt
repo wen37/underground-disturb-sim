@@ -1,0 +1,21 @@
+test_bad_concentration_distance (__main__.Integration)
+验证非法浓度和斜距；无入参；返回无。 ... ok
+test_bad_phi (__main__.Integration)
+验证零和、负数、非有限、错误长度与未归一分数；无入参；返回无。 ... ok
+test_disabled_and_zero (__main__.Integration)
+验证关闭及零浓度透传；无入参；返回无。 ... ok
+test_domain_policies (__main__.Integration)
+验证浓度外推拒绝及显式允许；无入参；返回无。 ... ok
+test_formula_and_noise_once (__main__.Integration)
+验证单档闭式公式及仪器噪声只加一次；无入参；返回无。 ... ok
+test_lock_and_geometry_priority (__main__.Integration)
+验证粉尘失测与实体遮挡优先；无入参；返回无。 ... ok
+test_model_nan_exception_and_negative_output (__main__.Integration)
+验证模型坏输出不会成为有效观测；无入参；返回无。 ... ok
+test_sequence_reset_missing (__main__.Integration)
+验证半开时段、缺失、过期及时间回退确定性；无入参；返回无。 ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.013s
+
+OK

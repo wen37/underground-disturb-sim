@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "expected_frames": 300,
+  "complete_valid_frames": 300,
+  "failures": [],
+  "window": "[5,35) simulation seconds",
+  "all_valid": true,
+  "config_sha256": "9051854e2276fa6f04d7fd202406d1b8de12eddeea5dfad0131e7c8dcfa09f61",
+  "run_id": "dust_acceptance_20261119_172452_A",
+  "disabled_concentration_note": "Disabled adapter reports null concentration; zero verified from hashed loaded configuration."
+}

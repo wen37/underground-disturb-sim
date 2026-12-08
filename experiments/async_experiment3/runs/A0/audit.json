@@ -1,0 +1,250 @@
+{
+  "run_id": "A0",
+  "checks": {
+    "count": true,
+    "schedule": true,
+    "alternation": true,
+    "clock_recorded": true,
+    "diagnostics": true,
+    "single_publisher": true,
+    "geometry": true,
+    "valid_no_noise": true,
+    "same_target_period": true,
+    "trajectory": true,
+    "displacement": true
+  },
+  "passed": true,
+  "counts": [
+    13,
+    12
+  ],
+  "max_error_m": [
+    8.881784197001252e-16,
+    0.0
+  ],
+  "trajectory_max_error_m": 0.0,
+  "displacements": [
+    {
+      "start_ns": 7300000000,
+      "end_ns": 9700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 9700000000,
+      "end_ns": 12100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 12100000000,
+      "end_ns": 14500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 14500000000,
+      "end_ns": 16900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 16900000000,
+      "end_ns": 19300000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 19300000000,
+      "end_ns": 21700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 21700000000,
+      "end_ns": 24100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 24100000000,
+      "end_ns": 26500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 26500000000,
+      "end_ns": 28900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 28900000000,
+      "end_ns": 31300000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 31300000000,
+      "end_ns": 33700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 33700000000,
+      "end_ns": 36100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 36100000000,
+      "end_ns": 38500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 38500000000,
+      "end_ns": 40900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 40900000000,
+      "end_ns": 43300000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 43300000000,
+      "end_ns": 45700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 45700000000,
+      "end_ns": 48100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 48100000000,
+      "end_ns": 50500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 50500000000,
+      "end_ns": 52900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 7300000000,
+      "end_ns": 12100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 9700000000,
+      "end_ns": 14500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 12100000000,
+      "end_ns": 16900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 14500000000,
+      "end_ns": 19300000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 16900000000,
+      "end_ns": 21700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 19300000000,
+      "end_ns": 24100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 21700000000,
+      "end_ns": 26500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 24100000000,
+      "end_ns": 28900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 26500000000,
+      "end_ns": 31300000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 28900000000,
+      "end_ns": 33700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 31300000000,
+      "end_ns": 36100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 33700000000,
+      "end_ns": 38500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 36100000000,
+      "end_ns": 40900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 38500000000,
+      "end_ns": 43300000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 40900000000,
+      "end_ns": 45700000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 43300000000,
+      "end_ns": 48100000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 45700000000,
+      "end_ns": 50500000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    },
+    {
+      "start_ns": 48100000000,
+      "end_ns": 52900000000,
+      "dy_m": 0.0,
+      "expected_m": 0
+    }
+  ]
+}

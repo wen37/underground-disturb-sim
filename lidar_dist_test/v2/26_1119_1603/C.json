@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "concentration_mode": "fixed",
+  "concentration_mg_m3": 300,
+  "phi": [
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.125
+  ],
+  "psd_source": {
+    "kind": "placeholder",
+    "reference": "upstream default uniform 1/8; NOT measured"
+  },
+  "policy": {
+    "allow_range_scaling": false,
+    "allow_unverified_psd": true,
+    "allow_device_transfer": true,
+    "allow_concentration_extrapolation": false
+  },
+  "use_upstream_default_phi": true
+}

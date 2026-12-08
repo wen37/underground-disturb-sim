@@ -1,0 +1,6 @@
+{
+  "recommended_intervals": 400,
+  "cases": 30,
+  "mass_max_error": 2.220446049250313e-16,
+  "source_sha256": "29765df97517b9bf3c05603407df01f9b194aec9e2f9649e43a69db2287c7261"
+}

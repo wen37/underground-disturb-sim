@@ -1,0 +1,16 @@
+{
+  "matrix_cases": 30,
+  "a_rows": 5,
+  "b_rows": 6,
+  "validation_checks": 48,
+  "independent_ranges": 45,
+  "independent_max_relative_error": 8.625322678312841e-13,
+  "report_tables_checked": [
+    "A",
+    "B",
+    "C"
+  ],
+  "embedded_figures_match": true,
+  "headings_max_level": 2,
+  "passed": true
+}

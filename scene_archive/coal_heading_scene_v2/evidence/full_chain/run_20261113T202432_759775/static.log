@@ -1,0 +1,76 @@
+{
+  "mode": "static",
+  "frames": 121,
+  "scan_hz_sim_time": 40.00000000000001,
+  "all_beam_count_1081": true,
+  "max_center_error_m": 2.2888183792701966e-07,
+  "max_pose_time_offset_s": 0.004000000000000448,
+  "dropped_unaligned_frames": 0,
+  "valid_beams_checked": 130801,
+  "invalid_beams_preserved": 0,
+  "baseline_failures": 0,
+  "mock_failures": 0,
+  "csv_rows": 33511,
+  "csv_record_hz": 10,
+  "processed_scan_hz": 40,
+  "work_modes": [
+    "IDLE"
+  ],
+  "body_start_y_m": 68.0,
+  "body_end_y_m": 68.0,
+  "station_fixed": true,
+  "tf_map_lookup": {
+    "world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "station_link": [
+      0.0,
+      57.1,
+      0.134
+    ],
+    "lidar_link": [
+      0.0,
+      57.1,
+      1.9340000000000002
+    ],
+    "roadheader_base_link": [
+      0.0,
+      68.0,
+      1.349
+    ],
+    "target_link": [
+      0.0,
+      62.1,
+      1.934
+    ]
+  },
+  "command_failures": [],
+  "truth_definition": "Noise-free Gazebo ray first-return is per-beam truth; center ray independently checked analytically; Gazebo P3D native simulation timestamp, nearest pose sample within25ms; map and world identity.",
+  "dust_basis": "USER_DEFINED_TEST_SCENARIO_NOT_FIELD_CALIBRATED",
+  "warmup": {
+    "frames": 81,
+    "first_stamp_s": 0.975,
+    "formal_start_s": 2.975,
+    "gaps": [],
+    "stable_required_sim_s": 2.0
+  },
+  "formal_received_frames": 121,
+  "formal_interval_jitter_count": 0,
+  "formal_interval_jitter": [],
+  "max_pending_frames": 1,
+  "processing_wall_ms_max": 13.925457999903301,
+  "processing_wall_ms_mean": 7.702021520667923,
+  "expected_frames": 121,
+  "failure_reason": null,
+  "passed": true,
+  "expected_frame_count_range": [
+    120,
+    121
+  ],
+  "source_long_gap_count": 0,
+  "missing_expected_frames": 0,
+  "failed_checks": []
+}
+RESULT /home/ll/cave_eval_ws/src/coal_heading_scene/results/20261113T202437

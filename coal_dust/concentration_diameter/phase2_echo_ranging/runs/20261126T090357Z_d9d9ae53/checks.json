@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "input_cases": 48,
+  "A_configs": 5,
+  "B_configs": 240,
+  "C_configs": 80,
+  "unique_sources": 245,
+  "unique_batches": 4900,
+  "unique_observations": 147000,
+  "statistical_std_tolerance": 0.035,
+  "statistical_std_check_applied": false,
+  "invalid_observations": 0,
+  "max_relative_std_difference": 0.1134623803036865
+}

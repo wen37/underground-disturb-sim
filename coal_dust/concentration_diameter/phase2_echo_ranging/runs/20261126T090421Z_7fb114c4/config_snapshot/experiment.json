@@ -1,0 +1,36 @@
+{
+  "nature": "synthetic_test",
+  "diameters_um": [
+    10,
+    32.5,
+    52.5,
+    75,
+    107.5,
+    137.5,
+    165,
+    231
+  ],
+  "concentrations_mg_m3": [
+    0,
+    20,
+    50,
+    100,
+    200,
+    300
+  ],
+  "distances_m": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "c_m_s": 299792458,
+  "frequency_hz": 1000000,
+  "dust_path_length_m": 1,
+  "sigma_distance0_m": 0.001,
+  "samples_per_batch": 30,
+  "batches": 1000,
+  "bootstrap_repetitions": 2000,
+  "seed": 20261126
+}

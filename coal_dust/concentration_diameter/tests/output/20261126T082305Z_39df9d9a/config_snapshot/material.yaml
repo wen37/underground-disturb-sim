@@ -1,0 +1,10 @@
+nature: pending_confirmation
+wavelength_nm: null
+particle_density_kg_m3: null
+refractive_index_real: null
+refractive_index_k: null
+sources:
+  wavelength_nm: 待核实，旧685.7nm标定值不能迁用
+  particle_density_kg_m3: 待核实颗粒密度，不使用堆积密度
+  refractive_index_real: 待核实材料与波长，非含尘环境等效折射率
+  refractive_index_k: 待核实，不默认置零

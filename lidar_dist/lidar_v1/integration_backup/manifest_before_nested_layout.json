@@ -1,0 +1,19 @@
+{
+  "version": "lidar_dist_v1.0",
+  "mode": "distance_only",
+  "source_archive_sha256": "19e0ca77e83a1f38d4e9db2ce80ffb3550995ea21bdbc41fc356b7fda69ebb65",
+  "files": {
+    "dust_model.py": "faaf46887c9afc9e2db8a28dfa36d313b09182ae250353d97ec0454667f8a3a6",
+    "test_integration.py": "891a30ebdbe90130fb90b68a8eb68d195d35ffca801e23ccc35fc57d2c7f9042",
+    "README.md": "f479b7d985edaf7a846c37a5cf57fd52f87beec21c2f9bc92356f8a815cf432c",
+    "model_config.json": "c8d296b1c518169921f16a92eb045a6749e056c1cf77764e8d277d3617f03764",
+    "upstream/dust_node.py": "9c9b1e3e8bbc9fad7d1cc85333d613382599149242f34ba2638b45d0d11b25e9",
+    "upstream/test_dust_error.py": "c2506d69a5ee3333a7133428d109ba4ce2dbb0c8e7a1a9f210850785ef0999ce",
+    "upstream/dust_error.py": "e5029e17ec0013366df5a4c57a8467d9ebee6524c2090b65dbe5915f1e5d6bdd",
+    "upstream/dust_params.json": "b23c56e98913725b8e98203889fffc9d3bc1c3340ea334ef1bd11c597419e79f",
+    "upstream/INTERFACE.md": "bc808a9113476d52d3b98b20d32f9f9609bad0d29fbe78ec194f57da82c637a3",
+    "upstream/dust_config.yaml": "81b7998010fd751e3741a6a0276ed2ce7e9d0d11e59b534fd32dd2881612f809",
+    "integration_backup/audit_reports.py": "6c0a4a3a0c1834e801ef6ffe6ea42db426c096a33c0cba5fa66b6306119c9995",
+    "integration_backup/paths.py": "826c554d07d4498aac2d752e5a45e31710d08cdfd2f83fcb24c93903de091ba8"
+  }
+}

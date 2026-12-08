@@ -1,0 +1,17 @@
+{
+  "snapshot/CMakeLists.txt": "782176d348dfb574fe3920a24145ae65abcbc291ebfdf4ac0e859a276c344a3a",
+  "snapshot/config/inclinometer.yaml": "07c301a853af0f0c2ebd3fe3f29ec242042b00f56b6e0e3dacca4cef54d7d90b",
+  "snapshot/config/heading_reference.json": "a0e178be8592b1020ced0ca26ed31a0d02dc96be3835c967661c9161d4323df0",
+  "snapshot/worlds/heading_200m.sdf": "9e5b6a2ed78f239f44e2a2edb2cb8e07848e9648d04a1c41942f06675f62f27d",
+  "snapshot/scripts/inclinometer.py": "b6d49f80fec90b71523b13ca651b7bdbf3a8cc8913898efce336e1ae9796729c",
+  "snapshot/scripts/alternating_observer.py": "da3bfde23db71ae5c04d32bfc7b936f4fddfaa06d82fd5f60de0dd90dc700c36",
+  "snapshot/scripts/dust_observer.py": "00c5603bcb9afe5db5141160192a18ead74beec604e5293f785035ec588efded",
+  "snapshot/scripts/body_position_solver.py": "3d1382eb391fb22c78dc91e411b2500614e475b0ab5a7b75ecc069513733f4bc",
+  "snapshot/launch/heading.launch.py": "aca05e0c9458b2d42822f3f72f620eeeed06919bae31db0e42f568f6ecbf49e9",
+  "snapshot/src/total_station_sensor.cpp": "2fbb9f3daff507bb7debfd93d5e49a8f580ba981340f94722da27c01d0a7c001",
+  "snapshot/src/heading_experiment.cpp": "fa86f52eff11bcd1a563a9513d6b5ecb47f3ce6966cac6ccb074f87fa061e67c",
+  "runs/A0/raw.jsonl.gz": "fb6d270847c4b416fe14a490e268e1b761d12d10792f650658c7078c2df096e6",
+  "runs/FAILED_A0_clock_qos/raw.jsonl.gz": "2ca92ca4ffa7ce7c0ce86578abed33fb7ff4186a58315efeaec33fa3b2f32d8c",
+  "runs/A1_repeat/raw.jsonl.gz": "38497ff1571cc9eccb91e0bd344a2f4b505ba1a5887bcc89cebee39f8b3250a3",
+  "runs/A1/raw.jsonl.gz": "8c0c74e06f74359ea9b2282f6e6eeee47197369ec6817b694fbf2c176588a52e"
+}

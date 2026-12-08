@@ -1,0 +1,18 @@
+{
+  "batch_rows": 735000,
+  "sampled_raw_rows": 90000,
+  "full_raw_sources": 245,
+  "preserved_stage1_files": 34,
+  "pdf_checks_passed": 44,
+  "source_preflight": {
+    "ready": true,
+    "strict": false,
+    "counts": {
+      "PASS": 19,
+      "WARN": 2,
+      "FAIL": 0
+    }
+  },
+  "report_source_sha256": "2b8ec8c26bb3e552c13d35a8879103afa2bc1b27b6855cfbfb32dc81c231b12d",
+  "visual_review": "22张最终图逐图查看：中文、坐标、区间和负值显示正常；恒定序列曲线重叠是数值相同所致"
+}

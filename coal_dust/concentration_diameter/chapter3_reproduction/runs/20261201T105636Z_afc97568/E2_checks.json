@@ -1,0 +1,10 @@
+{
+  "unique_complete_matrix": true,
+  "source_parameters_match": true,
+  "rows": 48,
+  "range_counts": {
+    "OUTSIDE_OBSERVED_SUPPORT": 27,
+    "PROVISIONAL_IN_RANGE": 21
+  },
+  "conclusion_ready": false
+}

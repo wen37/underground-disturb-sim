@@ -1,0 +1,19 @@
+{
+  "run": "20261113T163714",
+  "passed": true,
+  "csv_rows_audited": 167555,
+  "saved_frames": 155,
+  "observed_zones": [
+    "driver_medium",
+    "rear_low"
+  ],
+  "unsampled_zones": [
+    "face_high"
+  ],
+  "work_modes": [
+    "CUTTING_SIMULATED",
+    "IDLE",
+    "TRAVEL"
+  ],
+  "excel_counts_match": true
+}

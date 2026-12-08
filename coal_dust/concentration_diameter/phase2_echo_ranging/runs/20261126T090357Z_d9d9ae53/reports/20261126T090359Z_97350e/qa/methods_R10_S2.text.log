@@ -1,0 +1,10 @@
+{
+  "pdf": "runs/20261126T090357Z_d9d9ae53/reports/20261126T090359Z_97350e/methods_R10_S2.pdf",
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 10.0,
+  "text_run_count": 3,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": []
+}

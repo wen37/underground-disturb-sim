@@ -1,0 +1,19 @@
+test_design_reuse (test_experiment.ExperimentTests)
+检查矩阵完整性和共享基准；无输入；返回无。 ... ok
+test_noiseless_and_boundary (test_experiment.ExperimentTests)
+核对无噪声相位恢复及范围；无输入；返回无。 ... ok
+test_paired_bootstrap (test_experiment.ExperimentTests)
+用比例误差核对配对改善率；无输入；返回无。 ... ok
+test_quadrature_independent (test_experiment.ExperimentTests)
+核对四分之一周期独立算例；无输入；返回无。 ... ok
+test_reproducibility_and_inputs (test_experiment.ExperimentTests)
+检查随机流与部署算法信息边界；无输入；返回无。 ... ok
+test_variance_and_constant (test_experiment.ExperimentTests)
+独立大样本检查方差与恒定权重；无输入；返回无。 ... ok
+test_weights_and_metrics (test_experiment.ExperimentTests)
+手算加权及毫米指标；无输入；返回无。 ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.039s
+
+OK

@@ -1,0 +1,33 @@
+PASS bin=<20     c=  36.4 ->   0.019 mm (docx   0.019)
+PASS bin=<20     c= 127.6 ->   0.234 mm (docx   0.234)
+PASS bin=<20     c= 218.5 ->   0.687 mm (docx   0.687)
+PASS bin=<20     c= 301.4 ->   1.306 mm (docx   1.307)
+PASS bin=<20     c= 372.7 ->   1.998 mm (docx   1.998)
+PASS bin=<20     c= 523.4 ->   3.940 mm (docx   3.940)
+PASS bin=20-45   c=  45.9 ->   0.326 mm (docx   0.326)
+PASS bin=20-45   c= 230.2 ->   1.634 mm (docx   1.634)
+PASS bin=20-45   c= 560.2 ->   3.977 mm (docx   3.977)
+PASS bin=45-60   c=  42.7 ->   0.432 mm (docx   0.432)
+PASS bin=45-60   c= 145.8 ->   1.474 mm (docx   1.474)
+PASS bin=45-60   c= 297.5 ->   3.007 mm (docx   3.007)
+PASS bin=60-90   c=  24.0 ->   0.174 mm (docx   0.174)
+PASS bin=60-90   c= 113.2 ->   1.286 mm (docx   1.286)
+PASS bin=60-90   c= 278.2 ->   4.104 mm (docx   4.104)
+PASS bin=90-125  c=  28.3 ->   0.095 mm (docx   0.095)
+PASS bin=90-125  c=  97.7 ->   1.129 mm (docx   1.129)
+PASS bin=90-125  c= 139.9 ->   2.314 mm (docx   2.315)
+PASS bin=125-150 c=  15.0 ->   0.229 mm (docx   0.228)
+PASS bin=125-150 c=  97.7 ->   1.493 mm (docx   1.493)
+PASS bin=125-150 c= 191.2 ->   2.921 mm (docx   2.921)
+PASS bin=150-180 c=  15.5 ->   0.431 mm (docx   0.430)
+PASS bin=150-180 c=  56.1 ->   1.559 mm (docx   1.559)
+PASS bin=150-180 c=  74.2 ->   2.062 mm (docx   2.063)
+PASS bin=212-250 c=   3.2 ->   0.056 mm (docx   0.056)
+PASS bin=212-250 c=  11.2 ->   0.405 mm (docx   0.406)
+PASS bin=212-250 c=  31.0 ->   2.038 mm (docx   2.035)
+PASS 失锁判据: c=200 粗尘 R=60 -> status=no_lock bias=nan
+PASS 包络标志: c=200 粗尘 R0 -> status=no_lock flags=['WAVELENGTH_PLACEHOLDER', 'C_OUT_OF_RANGE', 'NO_LOCK']
+PASS 零浓度透传: bias=-0.0 status=ok
+PASS 占位标志: flags=['PHI_PLACEHOLDER', 'WAVELENGTH_PLACEHOLDER', 'RANGE_SCALED', 'NO_LOCK']
+
+31 PASS / 0 FAIL

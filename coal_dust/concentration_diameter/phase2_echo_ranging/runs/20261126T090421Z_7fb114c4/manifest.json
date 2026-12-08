@@ -1,0 +1,32 @@
+{
+  "data_type": "合成参数模型计算数据",
+  "small": false,
+  "python": "3.10.12",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "matplotlib": "3.10.9",
+    "scipy": "1.15.3"
+  },
+  "random_rule": "SeedSequence([seed, SHA256(source_id:purpose)按小端uint32展开])；用途noise/sequence/bootstrap分离",
+  "source_sha256": {
+    "core.py": "0d35f5513381931803ade9a246ea9a854320d1b01d4d425d9e1f499e159ef7ef",
+    "qa_figures.py": "47b043aa2f42afb1e1bd0948d4c44f30f88cd6726702c7db0e057a0fee2af39d",
+    "main.py": "d171fac46e0ac92c5b76ca2fc17735a7c6e440435f93d5931dc2c750631a49c8",
+    "report.py": "7efea6f5f1fbaafa7ffeff391dd9f91ff661213c9aa1f3272627e53563351d90",
+    "setup_stage.py": "c541f174c501efd6141e25989fbdb7cd97fb47ebbaa7ca347961ef62a3931d55"
+  },
+  "checks": {
+    "passed": true,
+    "input_cases": 48,
+    "A_configs": 5,
+    "B_configs": 240,
+    "C_configs": 80,
+    "unique_sources": 245,
+    "unique_batches": 245000,
+    "unique_observations": 7350000,
+    "statistical_std_tolerance": 0.035,
+    "statistical_std_check_applied": true,
+    "invalid_observations": 0,
+    "max_relative_std_difference": 0.010355473162855677
+  }
+}

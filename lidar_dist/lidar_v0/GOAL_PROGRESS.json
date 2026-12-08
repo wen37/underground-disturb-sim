@@ -1,0 +1,61 @@
+{
+  "goal": "掘进场景LiDAR扰动研究原型与完整教程",
+  "baseline": "/mnt/c/Users/ll/Desktop/待验收/baseline_20261113T202411",
+  "stages": [
+    {
+      "id": 1,
+      "status": "通过",
+      "title": "环境与基线",
+      "evidence": "baseline_runs; baseline_20261113T202411"
+    },
+    {
+      "id": 2,
+      "status": "通过",
+      "title": "论文与参数依据",
+      "evidence": "research"
+    },
+    {
+      "id": 3,
+      "status": "通过",
+      "title": "扰动模块",
+      "evidence": "verification/model_20261113T204716"
+    },
+    {
+      "id": 4,
+      "status": "通过",
+      "title": "运动真值",
+      "evidence": "scene_fixed20/results/20261113T203901_291901"
+    },
+    {
+      "id": 5,
+      "status": "通过",
+      "title": "场景接入",
+      "evidence": "scene_zones; verification/adapter_path_20261113T204656_613400"
+    },
+    {
+      "id": 6,
+      "status": "通过",
+      "title": "分层验证",
+      "evidence": "final_reproduction_20261113T210503/reproduction.log; final_experiment_index.json"
+    },
+    {
+      "id": 7,
+      "status": "通过",
+      "title": "图文教程",
+      "evidence": "docs/掘进场景LiDAR研究原型教程.pdf; verification/document_quality.json"
+    },
+    {
+      "id": 8,
+      "status": "通过",
+      "title": "独立终验",
+      "evidence": "verification/final_requirement_audit.json; verification/final_file_consistency.json"
+    }
+  ],
+  "limitations": [
+    "真实设备与现场未标定",
+    "文献斜率迁移及浓度定义转换未验证",
+    "阈值0.8为工程假设；默认有效距离不变，无真实假回波模型",
+    "公共平台接口签收不在本地原型已验证范围"
+  ],
+  "scope": "本次任务书约定的研究原型工程交付；不表示团队平台全部项目或现场验证完成"
+}

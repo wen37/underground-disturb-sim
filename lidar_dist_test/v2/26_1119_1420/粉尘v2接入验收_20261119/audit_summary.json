@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "runs": {
+    "fixed": {
+      "passed": true,
+      "samples": 990,
+      "counts": {
+        "VALID": 940,
+        "OCCLUDED": 50
+      },
+      "max_range_formula_residual_m": 1.7753810574450135e-15,
+      "max_radial_projection_residual_m": 1.376008499940856e-14,
+      "graph_isolated": true,
+      "failures": [],
+      "route": {
+        "valid_sample_classification_errors": 0,
+        "lateral_rmse_mm": 0.06836616502621853,
+        "max_lateral_error_mm": 0.0719601431761474
+      }
+    },
+    "gui_final": {
+      "passed": true,
+      "samples": 1183,
+      "counts": {
+        "VALID": 773,
+        "DUST_NO_LOCK": 360,
+        "OCCLUDED": 50
+      },
+      "max_range_formula_residual_m": 1.7750557967932679e-15,
+      "max_radial_projection_residual_m": 0.0,
+      "graph_isolated": true,
+      "failures": [],
+      "route": {
+        "valid_sample_classification_errors": 0,
+        "lateral_rmse_mm": 0.15485490239996202,
+        "max_lateral_error_mm": 0.7793398960369569
+      },
+      "gui": {
+        "paired_display_records": 1225,
+        "errors": [],
+        "first_sample_counts": {
+          "0": 1,
+          "1": 1
+        },
+        "reset_events": [
+          {
+            "kind": "reset",
+            "run": 1,
+            "stamp_ns": 2000000,
+            "history_count": 0
+          }
+        ]
+      }
+    },
+    "off": {
+      "passed": true,
+      "samples": 990,
+      "counts": {
+        "VALID": 940,
+        "OCCLUDED": 50
+      },
+      "max_range_formula_residual_m": 0.0,
+      "max_radial_projection_residual_m": 0.0,
+      "graph_isolated": true,
+      "failures": [],
+      "route": {
+        "valid_sample_classification_errors": 0,
+        "lateral_rmse_mm": 0.18814624744454372,
+        "max_lateral_error_mm": 0.8361835192569611
+      }
+    },
+    "reset": {
+      "passed": true,
+      "samples": 1243,
+      "counts": {
+        "VALID": 1063,
+        "DUST_NO_LOCK": 130,
+        "OCCLUDED": 50
+      },
+      "max_range_formula_residual_m": 1.7753810574450135e-15,
+      "max_radial_projection_residual_m": 0.0,
+      "graph_isolated": true,
+      "failures": [],
+      "route": {
+        "valid_sample_classification_errors": 0,
+        "lateral_rmse_mm": 0.1872541556467807,
+        "max_lateral_error_mm": 0.7793398960369569
+      }
+    },
+    "sequence": {
+      "passed": true,
+      "samples": 990,
+      "counts": {
+        "VALID": 870,
+        "DUST_NO_LOCK": 70,
+        "OCCLUDED": 50
+      },
+      "max_range_formula_residual_m": 1.7753810574450135e-15,
+      "max_radial_projection_residual_m": 0.0,
+      "graph_isolated": true,
+      "failures": [],
+      "route": {
+        "valid_sample_classification_errors": 0,
+        "lateral_rmse_mm": 0.20446363195375328,
+        "max_lateral_error_mm": 0.7793398960369569
+      }
+    },
+    "zero": {
+      "passed": true,
+      "samples": 990,
+      "counts": {
+        "VALID": 940,
+        "OCCLUDED": 50
+      },
+      "max_range_formula_residual_m": 0.0,
+      "max_radial_projection_residual_m": 0.0,
+      "graph_isolated": true,
+      "failures": [],
+      "route": {
+        "valid_sample_classification_errors": 0,
+        "lateral_rmse_mm": 0.18814624744454372,
+        "max_lateral_error_mm": 0.8361835192569611
+      }
+    }
+  },
+  "comparisons": {
+    "fixed": {
+      "common_records": 7140,
+      "differences": []
+    },
+    "gui_final": {
+      "common_records": 3461,
+      "differences": []
+    },
+    "off": {
+      "common_records": 7140,
+      "differences": []
+    },
+    "reset": {
+      "common_records": 3885,
+      "differences": []
+    },
+    "sequence": {
+      "common_records": 7140,
+      "differences": []
+    },
+    "zero": {
+      "common_records": 7140,
+      "differences": []
+    },
+    "pre_integration": {
+      "common_records": 1010,
+      "differences": []
+    },
+    "restart_and_clock_reset": {
+      "common_records": 7698,
+      "differences": []
+    }
+  },
+  "failed_checks": [],
+  "historical_failed_runs": {
+    "gui_inspection": {
+      "status": "historical_failed",
+      "reason": "GUI退出中断/超时；评价停止后GUI多收末尾帧。原始失败证据保留。",
+      "fixed_by": "GUI排队关闭；冻结仿真后排空记录；gui_final完整复测"
+    },
+    "gui_run": {
+      "status": "historical_failed",
+      "reason": "GUI退出中断/超时；评价停止后GUI多收末尾帧。原始失败证据保留。",
+      "fixed_by": "GUI排队关闭；冻结仿真后排空记录；gui_final完整复测"
+    }
+  }
+}

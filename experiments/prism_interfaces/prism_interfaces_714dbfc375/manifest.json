@@ -1,0 +1,85 @@
+{
+  "run_id": "prism_interfaces_714dbfc375",
+  "domain": "182",
+  "hashes": {
+    "config/heading_reference.json": "a0e178be8592b1020ced0ca26ed31a0d02dc96be3835c967661c9161d4323df0",
+    "config/inclinometer.yaml": "07c301a853af0f0c2ebd3fe3f29ec242042b00f56b6e0e3dacca4cef54d7d90b",
+    "config/heading_route.json": "c1ca21b204e1e822152de81b8f241a8605e2d0969ad65375c798d212a2be1074",
+    "worlds/heading_200m.sdf": "9e5b6a2ed78f239f44e2a2edb2cb8e07848e9648d04a1c41942f06675f62f27d",
+    "launch/heading.launch.py": "aca05e0c9458b2d42822f3f72f620eeeed06919bae31db0e42f568f6ecbf49e9",
+    "dust/lidar_v2/model_config.json": "c402098ca0609d4decb4056189c97213be5f21c4bf972791d51f9fd110183f1c",
+    "body_position_solver.py": "3d1382eb391fb22c78dc91e411b2500614e475b0ab5a7b75ecc069513733f4bc",
+    "inclinometer.py": "b6d49f80fec90b71523b13ca651b7bdbf3a8cc8913898efce336e1ae9796729c",
+    "dust_observer.py": "00c5603bcb9afe5db5141160192a18ead74beec604e5293f785035ec588efded",
+    "station_solver.py": "aea4e430445cc76a592c09da8e43f4640f55b919036cfcf03ec07ba50a83e32e"
+  },
+  "window_ns": [
+    100000000,
+    60000000000
+  ],
+  "expected_samples": 600,
+  "position_threshold_m": 1e-08,
+  "attitude_threshold_rad": 1e-06,
+  "p2_truth": "direct_gazebo_link_world_pose",
+  "status": "captured",
+  "solver_subscriptions": [
+    [
+      "/inclinometer/observation",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/total_station/observation",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/total_station/prism2/observation",
+      [
+        "std_msgs/msg/String"
+      ]
+    ]
+  ],
+  "publishers": {
+    "/total_station/observation": [
+      "dust_observer"
+    ],
+    "/total_station/prism2/observation": [
+      "dust_observer_prism2"
+    ],
+    "/inclinometer/observation": [
+      "gud90e_inclinometer"
+    ],
+    "/body/estimate": [
+      "body_position_solver"
+    ],
+    "/ground_truth": [
+      "heading_truth"
+    ],
+    "/prism/truth": [
+      "prism_truth"
+    ],
+    "/prism2/truth": [
+      "prism_truth_2"
+    ],
+    "/total_station/raw_observation": [
+      "total_station_sensor"
+    ],
+    "/total_station/prism2/raw_observation": [
+      "total_station_sensor_2"
+    ]
+  },
+  "counts_total": {
+    "/total_station/observation": 609,
+    "/total_station/prism2/observation": 609,
+    "/inclinometer/observation": 610,
+    "/body/estimate": 610,
+    "/ground_truth": 3050,
+    "/prism/truth": 609,
+    "/prism2/truth": 609,
+    "/total_station/raw_observation": 609,
+    "/total_station/prism2/raw_observation": 609
+  }
+}

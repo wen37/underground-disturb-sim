@@ -1,0 +1,7 @@
+particle_shape: sphere
+size_mode: monodisperse
+concentration_mode: uniform_constant
+dust_path_length_m: 1.0
+medium_refractive_index: 1.0
+noise_enabled: false
+parameter_nature: 用户指定的数值测试假设，不是原论文实验光程

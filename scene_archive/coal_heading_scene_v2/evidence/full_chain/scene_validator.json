@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "ERROR": 0,
+  "scene_id": "S01_subt_heading",
+  "checks": [
+    "protected baseline",
+    "frame tree declarations",
+    "SDF-config parity",
+    "sensor parameters",
+    "fixed mount joints",
+    "four original SubT tiles",
+    "offline resource resolution",
+    "route continuity and speed",
+    "nonoverlapping respirable zones",
+    "SDF parser"
+  ],
+  "limitations": [
+    "mesh envelope is not net clearance",
+    "runtime and TF gate require separate live experiment evidence"
+  ]
+}

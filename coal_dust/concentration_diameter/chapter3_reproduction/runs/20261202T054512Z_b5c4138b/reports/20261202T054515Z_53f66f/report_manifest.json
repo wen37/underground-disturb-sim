@@ -1,0 +1,24 @@
+{
+  "input_run": "20261202T054512Z_b5c4138b",
+  "input_manifest_sha256": "13d9a5b3f98dba4eb88a2af46ab0de7ba057c3662f3ac34ed85045f9cb81a520",
+  "verified_files": 35,
+  "figures": [
+    "E1_beta.png",
+    "E1_transmittance.png",
+    "E1_cutoff.png",
+    "E3_index.png",
+    "E3_ratio_is_nprime_over_n.png",
+    "E3_ratio_is_n_over_nprime.png",
+    "E2_difference.png",
+    "E4_power_D1.png",
+    "E4_power_D2.png",
+    "E4_power_D3.png",
+    "E4_power_D4.png",
+    "E4_power_D5.png",
+    "E4_power_D6.png",
+    "E4_power_D7.png",
+    "E4_power_D8.png",
+    "E4_accuracy.png"
+  ],
+  "uses_current_configuration": false
+}

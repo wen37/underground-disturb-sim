@@ -1,0 +1,25 @@
+{
+  "experiments": [
+    "E2"
+  ],
+  "status": "INTERMEDIATE_NOT_FINAL",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9"
+  },
+  "sources": {
+    "paper_data/tables/coefficients.json": "28926e3bc1559d75f1003246e56de9d09118aecefa8ac0807d3f80646b9a5f3d",
+    "paper_data/digitized/figure3_10.csv": "c41d539dddd459a8153dc63d6cafe2d37140e114346d74d17a8e424afa9156ab",
+    "paper_data/digitized/figure_83_overlay.png": "11dae5456788b737d6e6f0e86338807c94c28a56dca82bdb4345e1249742433e",
+    "paper_data/digitized/figure3_18.csv": "2a9f8328a8cf9b7638a908dd22b3ed9bb17c5fc51a7597f9908828d5377baba3",
+    "paper_data/digitized/calibration.json": "c42bceed9daf39be7714e9406c272444676b7f6ec84008306f3d638a3d32aab3",
+    "paper_data/digitized/figure_90_overlay.png": "eeeac6c5f3733136cb9c07c963b7e01c765cda474d27c5e5654058e00647d69c"
+  },
+  "code_sha256": {
+    "digitize.py": "13f402d41d6f97e50650efd15344ac9caa6b1a1a8860db32f8cd506feac5d8f4",
+    "main.py": "0506a8c9b47f85b4eb9e5a12ad1726379532a9effd4c9c94b7fd8e0170e7dc24",
+    "experiment_e2.py": "b0dfb0158edc0300d412e43bceb14277f681ea1a7c86b686196461306bb57a2c",
+    "models.py": "88cfaa476f0f106f202bfa332c3e1f844c6f56260afeb8a7c472eccd5608f13d"
+  }
+}

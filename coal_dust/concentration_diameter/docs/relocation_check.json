@@ -1,0 +1,71 @@
+{
+  "historical_files_verified": 34,
+  "historical_sha256": {
+    "tests/output/20261126T073912Z_c94202a4/fitted_models.json": "ef2a6d4ace81976698025f28e2bd8c58e4be79847056736240444c838b96cb40",
+    "tests/output/20261126T073912Z_c94202a4/experiment_A.csv": "823d4e6afa22c74bd36fbd9f3e8a48d9f5e08a561ec65509892194e03f504bc4",
+    "tests/output/20261126T073912Z_c94202a4/checks.json": "4484acbf0c86c8fa7afd0530e2abf31cd20db245e3390fa356508c6cd8245968",
+    "tests/output/20261126T073912Z_c94202a4/experiment_B.csv": "8b43f78603f9af58f07f9c1e75b145d1b81277ee6f39fa0e1e0973e6ea654269",
+    "tests/output/20261126T073912Z_c94202a4/manifest.json": "9809674e92d4f1db6731247724c4a8ce382b8ab2cad0b6e368add44b459d34a0",
+    "tests/output/20261126T073912Z_c94202a4/results.csv": "357f0cd5ec5717b6a69cde8ca01eb219d525f8f333d957ac83f1f7ffd8ca9ec8",
+    "tests/output/20261126T073912Z_c94202a4/config_snapshot/experiment.yaml": "584366160db3ef3cb326668a906a38c8d79bad69a8bc3df393e008d63d9f83b3",
+    "tests/output/20261126T073912Z_c94202a4/config_snapshot/concentrations.csv": "30bedc09fc4e6f32e032c9b83c23d7eb6eba074e313292ac025aa8c37b5dd463",
+    "tests/output/20261126T073912Z_c94202a4/config_snapshot/particle_sizes.csv": "b83679e723435947075aafdc11e726941f36b8883052ffe1feb39b9e2e1d25fb",
+    "tests/output/20261126T073912Z_c94202a4/config_snapshot/effective_material.yaml": "36ef308efab52fc8a8d882735b2ea085e39360fabca3e066066af20d22af7617",
+    "tests/output/20261126T073912Z_c94202a4/config_snapshot/experiment_matrix.csv": "934a5bb1ea8bbf6fda5ae2fe1cf318a286978433f850c4f12bbbc9df07c90fef",
+    "tests/output/20261126T073912Z_c94202a4/config_snapshot/material.yaml": "3dbea20f0ba8b1dd5a059a9be8a1588136adb92be87b4a07a0159e3635c1483b",
+    "tests/output/20261126T073912Z_c94202a4/figures/experiment_A.png": "ad99086eb8dcfd368f47f04e0b69e1017428495dcf974290ebfaa6dddde88740",
+    "tests/output/20261126T073912Z_c94202a4/figures/experiment_C.png": "102381aa71ff47d284587dac2376bb88133f1ce12721ba173593b7d57e79764c",
+    "tests/output/20261126T073912Z_c94202a4/figures/heatmap.png": "6dcbc6ed90ac4490aaf53bcc920e104c065b6aad63594b92a22e2b2782b95ffe",
+    "tests/output/20261126T073912Z_c94202a4/figures/extinction.png": "876d939db54dfcc8325fe977acca5c49a53022e339bab55b3f33c2656b5e5073",
+    "tests/output/20261126T073912Z_c94202a4/figures/experiment_B.png": "5e7a9b65d9caf11d4b837b4034083a6c5fad664de358a7e65e30bc2a9f70b421",
+    "tests/output/20261126T073930Z_96fe3c40/fitted_models.json": "ef2a6d4ace81976698025f28e2bd8c58e4be79847056736240444c838b96cb40",
+    "tests/output/20261126T073930Z_96fe3c40/experiment_A.csv": "823d4e6afa22c74bd36fbd9f3e8a48d9f5e08a561ec65509892194e03f504bc4",
+    "tests/output/20261126T073930Z_96fe3c40/checks.json": "4484acbf0c86c8fa7afd0530e2abf31cd20db245e3390fa356508c6cd8245968",
+    "tests/output/20261126T073930Z_96fe3c40/experiment_B.csv": "8b43f78603f9af58f07f9c1e75b145d1b81277ee6f39fa0e1e0973e6ea654269",
+    "tests/output/20261126T073930Z_96fe3c40/manifest.json": "5daef80fdc2ce1e372ef593335bd50690981961c2980a7b0ec066391730606bf",
+    "tests/output/20261126T073930Z_96fe3c40/results.csv": "357f0cd5ec5717b6a69cde8ca01eb219d525f8f333d957ac83f1f7ffd8ca9ec8",
+    "tests/output/20261126T073930Z_96fe3c40/config_snapshot/experiment.yaml": "584366160db3ef3cb326668a906a38c8d79bad69a8bc3df393e008d63d9f83b3",
+    "tests/output/20261126T073930Z_96fe3c40/config_snapshot/concentrations.csv": "30bedc09fc4e6f32e032c9b83c23d7eb6eba074e313292ac025aa8c37b5dd463",
+    "tests/output/20261126T073930Z_96fe3c40/config_snapshot/particle_sizes.csv": "b83679e723435947075aafdc11e726941f36b8883052ffe1feb39b9e2e1d25fb",
+    "tests/output/20261126T073930Z_96fe3c40/config_snapshot/effective_material.yaml": "36ef308efab52fc8a8d882735b2ea085e39360fabca3e066066af20d22af7617",
+    "tests/output/20261126T073930Z_96fe3c40/config_snapshot/experiment_matrix.csv": "934a5bb1ea8bbf6fda5ae2fe1cf318a286978433f850c4f12bbbc9df07c90fef",
+    "tests/output/20261126T073930Z_96fe3c40/config_snapshot/material.yaml": "3dbea20f0ba8b1dd5a059a9be8a1588136adb92be87b4a07a0159e3635c1483b",
+    "tests/output/20261126T073930Z_96fe3c40/figures/experiment_A.png": "ad99086eb8dcfd368f47f04e0b69e1017428495dcf974290ebfaa6dddde88740",
+    "tests/output/20261126T073930Z_96fe3c40/figures/experiment_C.png": "102381aa71ff47d284587dac2376bb88133f1ce12721ba173593b7d57e79764c",
+    "tests/output/20261126T073930Z_96fe3c40/figures/heatmap.png": "6dcbc6ed90ac4490aaf53bcc920e104c065b6aad63594b92a22e2b2782b95ffe",
+    "tests/output/20261126T073930Z_96fe3c40/figures/extinction.png": "405eacc373ef15c1ccf75e842cd14333be967a0938aaf7b9c36a27927abd2d18",
+    "tests/output/20261126T073930Z_96fe3c40/figures/experiment_B.png": "5e7a9b65d9caf11d4b837b4034083a6c5fad664de358a7e65e30bc2a9f70b421"
+  },
+  "repaired_environment_scripts": [
+    "pyftsubset",
+    "pyftmerge",
+    "pip",
+    "fonttools",
+    "f2py",
+    "numpy-config",
+    "pip3",
+    "ttx",
+    "numba",
+    "pip3.10"
+  ],
+  "result_source": "tests/output/20261126T073930Z_96fe3c40/results.csv",
+  "validation": {
+    "unit_tests_passed": 4,
+    "rerun": "tests/output/20261126T082305Z_39df9d9a",
+    "results_csv_byte_identical": true,
+    "fitting_executed": false,
+    "checks": {
+      "passed": true,
+      "cases": 48,
+      "checks": [
+        "有限值与范围",
+        "零浓度",
+        "浓度单调性",
+        "消光效率关系",
+        "两种beta计算"
+      ],
+      "mie_calls": 8,
+      "AB_selection": true
+    }
+  }
+}

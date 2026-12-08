@@ -1,0 +1,6 @@
+Collecting PyMuPDF
+  Downloading pymupdf-1.28.2-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (26 kB)
+Downloading pymupdf-1.28.2-cp310-abi3-manylinux_2_28_x86_64.whl (25.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 25.8/25.8 MB 4.3 MB/s  0:00:06
+Installing collected packages: PyMuPDF
+Successfully installed PyMuPDF-1.28.2

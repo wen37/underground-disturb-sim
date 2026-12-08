@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="252.792pt" viewBox="0 0 628.2 252.792" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-13T21:09:41.869096</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 252.792 
+L 628.2 252.792 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 41.08 138.801209 
+L 96.08 138.801209 
+Q 103.23 138.801209 103.23 131.651209 
+L 103.23 106.837271 
+Q 103.23 99.687271 96.08 99.687271 
+L 41.08 99.687271 
+Q 33.93 99.687271 33.93 106.837271 
+L 33.93 131.651209 
+Q 33.93 138.801209 41.08 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(48.615 115.630396)">Gazebo</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(41.08 128.916677)">扫描＋位姿</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 169.34 138.801209 
+L 213.34 138.801209 
+Q 220.49 138.801209 220.49 131.651209 
+L 220.49 106.837271 
+Q 220.49 99.687271 213.34 99.687271 
+L 169.34 99.687271 
+Q 162.19 99.687271 162.19 106.837271 
+L 162.19 131.651209 
+Q 162.19 138.801209 169.34 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(169.34 115.630396)">时间对齐</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(169.34 128.916677)">几何真值</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 122.753544 119.24424 
+Q 129.960478 119.24424 135.490361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 131.090361 117.04424 
+L 135.490361 119.24424 
+L 131.090361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_5">
+     <path d="M 292.1 138.801209 
+L 336.1 138.801209 
+Q 343.25 138.801209 343.25 131.651209 
+L 343.25 106.837271 
+Q 343.25 99.687271 336.1 99.687271 
+L 292.1 99.687271 
+Q 284.95 99.687271 284.95 106.837271 
+L 284.95 131.651209 
+Q 284.95 138.801209 292.1 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(292.1 115.630396)">浓度分区</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(292.1 128.916677)">路径积分</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 245.513544 119.24424 
+Q 252.720478 119.24424 258.250361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 253.850361 117.04424 
+L 258.250361 119.24424 
+L 253.850361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 409.36 138.838162 
+L 464.36 138.838162 
+Q 471.51 138.838162 471.51 131.688162 
+L 471.51 106.726412 
+Q 471.51 99.576412 464.36 99.576412 
+L 409.36 99.576412 
+Q 402.21 99.576412 402.21 106.726412 
+L 402.21 131.688162 
+Q 402.21 138.838162 409.36 138.838162 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(413.231484 115.593443)">lidar_dist</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(409.36 128.953631)">衰减与门限</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 368.273544 119.24424 
+Q 375.480478 119.24424 381.010361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 376.610361 117.04424 
+L 381.010361 119.24424 
+L 376.610361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_9">
+     <path d="M 532.12 138.801209 
+L 587.12 138.801209 
+Q 594.27 138.801209 594.27 131.651209 
+L 594.27 106.837271 
+Q 594.27 99.687271 587.12 99.687271 
+L 532.12 99.687271 
+Q 524.97 99.687271 524.97 106.837271 
+L 524.97 131.651209 
+Q 524.97 138.801209 532.12 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(537.62 115.630396)">逐束日志</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(532.12 128.916677)">统计与图表</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 491.033544 119.24424 
+Q 498.240478 119.24424 503.770361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 499.370361 117.04424 
+L 503.770361 119.24424 
+L 499.370361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font: 700 18px 'Microsoft YaHei'; text-anchor: middle" x="314.1" y="31.0392" transform="rotate(-0, 314.1, 31.0392)">模块与数据流｜示意图</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #555555; font: 11px 'Microsoft YaHei'; text-anchor: middle" x="314.1" y="215.246417" transform="rotate(-0, 314.1, 215.246417)">运动通过几何与路径影响输入；工况标签不自动变为产尘模型。</text>
+   </g>
+  </g>
+ </g>
+</svg>

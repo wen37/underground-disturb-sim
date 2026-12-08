@@ -1,0 +1,54 @@
+{
+  "01_route": {
+    "sources": [],
+    "description": "示意图；工程链路、数学一致性、文献依据分开检查；现场粉尘标定仍未完成。"
+  },
+  "02_dataflow": {
+    "sources": [],
+    "description": "示意图；运动通过几何与路径影响输入；工况标签不自动变为产尘模型。"
+  },
+  "05_model": {
+    "sources": [],
+    "description": "示意图；0.8为工程stress阈值；bias＝0、sigma＝0表示未加入未标定距离机制。"
+  },
+  "03_geometry": {
+    "sources": [],
+    "description": "按当前场景设计绘制俯视示意；非CAD。位置为配置值，不是现场实测。"
+  },
+  "04_motion": {
+    "sources": [
+      {
+        "path": "/mnt/c/Users/ll/Desktop/待验收/final_reproduction_20261113T210503/fixed20/results/20261113T210528_848223/motion_truth.csv",
+        "sha256": "4ed620e2b5c2a9f22a6b1803afc7b6ea093572848a3a818d84eeb0f96c9a4bc3"
+      }
+    ],
+    "description": "全部运动记录；时间减首帧stamp；实际速度字段为位姿差分，指令单独显示。"
+  },
+  "06_sweep_results": {
+    "sources": [
+      {
+        "path": "/mnt/c/Users/ll/Desktop/待验收/final_reproduction_20261113T210503/fixed/fixed_20261113T210504_398499/measurements.csv",
+        "sha256": "8623616810d5d8dce36747bcc98085da6e48b7cdef0253f1cd4e196c1a379e33"
+      }
+    ],
+    "description": "仅展示sweep/research全部25条；无回波6条；没有删除异常或重绘理论数据冒充输出。"
+  },
+  "06b_motion_response": {
+    "sources": [
+      {
+        "path": "/mnt/c/Users/ll/Desktop/待验收/final_reproduction_20261113T210503/fixed20/results/20261113T210528_848223/beam_detail.csv",
+        "sha256": "5a1224501ce0ceeca1b3c12481e8368a0fc2bb0a53b579602026f7d9f4bbdee8"
+      }
+    ],
+    "description": "选择beam_index=540的全部1020条；observed_valid=false时距离断线，不填零；阈值为合成stress假设。"
+  },
+  "07_paper_consistency": {
+    "sources": [
+      {
+        "path": "/mnt/c/Users/ll/Desktop/待验收/research/baseline_consistency_summary.csv",
+        "sha256": "8c2919d4589c4598f5866616b5a0cfc57cbfbb9c7444eb96223f4503b6c91b63"
+      }
+    ],
+    "description": "八组全部展示；含尘有效记录相对各组无尘均值；不作表5复现或独立真值声明。"
+  }
+}

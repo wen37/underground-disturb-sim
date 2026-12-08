@@ -1,0 +1,9 @@
+{
+  "power": "核查后的图读点拟合内评价",
+  "ranging": "图内观测与校正点复核",
+  "absolute_e3": "BLOCKED_MISSING_DISTANCE_AND_RATIO_DEFINITION",
+  "uncertainty": "读图像素误差的保守传播界，不是统计置信区间",
+  "excluded_power_points": [
+    "P5-9"
+  ]
+}

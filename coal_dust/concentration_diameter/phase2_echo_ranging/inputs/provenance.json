@@ -1,0 +1,12 @@
+{
+  "source_run": "../tests/output/20261126T073930Z_96fe3c40",
+  "selected_reason": "48工况、合成材料匹配且checks通过；不按修改时间选择",
+  "nature": "合成参数模型计算数据",
+  "sha256": {
+    "stage1_results.csv": "357f0cd5ec5717b6a69cde8ca01eb219d525f8f333d957ac83f1f7ffd8ca9ec8",
+    "effective_material.yaml": "36ef308efab52fc8a8d882735b2ea085e39360fabca3e066066af20d22af7617",
+    "stage1_experiment.yaml": "584366160db3ef3cb326668a906a38c8d79bad69a8bc3df393e008d63d9f83b3",
+    "stage1_checks.json": "4484acbf0c86c8fa7afd0530e2abf31cd20db245e3390fa356508c6cd8245968",
+    "stage1_manifest.json": "5daef80fdc2ce1e372ef593335bd50690981961c2980a7b0ec066391730606bf"
+  }
+}

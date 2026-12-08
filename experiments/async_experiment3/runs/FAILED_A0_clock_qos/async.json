@@ -1,0 +1,6 @@
+{
+  "start_ns": 100000000,
+  "interval_ns": 2400000000,
+  "end_ns": 60000000000,
+  "static": true
+}

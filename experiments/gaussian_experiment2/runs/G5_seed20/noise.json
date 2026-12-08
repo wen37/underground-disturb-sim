@@ -1,0 +1,8 @@
+{
+  "group": "G5",
+  "seed": 20,
+  "range": true,
+  "angle": true,
+  "tilt": true,
+  "multiplier": 1.0
+}

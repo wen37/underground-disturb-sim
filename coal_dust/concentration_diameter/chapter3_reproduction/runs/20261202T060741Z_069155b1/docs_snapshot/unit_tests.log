@@ -1,0 +1,23 @@
+test_accuracy_sum_not_mean (test_models.ModelTests)
+核对总和分母及零误差样本；无输入；返回无。 ... ok
+test_extinction_hand_calculation (test_models.ModelTests)
+核对简单光学厚度；无输入；返回无。 ... ok
+test_index_versions_and_sign (test_models.ModelTests)
+核对多项式与两种符号解释；无输入；返回无。 ... ok
+test_no_clipping (test_models.ModelTests)
+保留负消光和零消光行为；无输入；返回无。 ... ok
+test_exclusion_and_categories (test_review.ReviewTests)
+检查排除点保留及散点类别；无入参；返回无。 ... ok
+test_failed_fits_are_preserved (test_review.ReviewTests)
+强制优化失败检查记录；无入参；返回无。 ... ok
+test_metrics_with_zero_sample (test_review.ReviewTests)
+独立核对零样本纳入与毫米换算；无入参；返回无。 ... ok
+test_pixel_calibration (test_review.ReviewTests)
+反查像素到物理坐标；无入参；返回无。 ... ok
+test_version_difference_hand_point (test_review.ReviewTests)
+核对表间末位差异的量级；无入参；返回无。 ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.347s
+
+OK

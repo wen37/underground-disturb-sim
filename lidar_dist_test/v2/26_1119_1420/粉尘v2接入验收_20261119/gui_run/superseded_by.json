@@ -1,0 +1,5 @@
+{
+  "status": "historical_failed",
+  "reason": "GUI退出中断/超时；评价停止后GUI多收末尾帧。原始失败证据保留。",
+  "fixed_by": "GUI排队关闭；冻结仿真后排空记录；gui_final完整复测"
+}

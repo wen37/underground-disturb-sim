@@ -1,0 +1,24 @@
+{
+  "mode": "both",
+  "return_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "passed": true,
+  "error": null,
+  "gui_requested": false,
+  "gui_alive_at_end": null,
+  "runs": [
+    {
+      "mode": "static",
+      "result_dir": "/home/ll/cave_eval_ws/src/coal_heading_scene/results/20261113T191807"
+    },
+    {
+      "mode": "motion",
+      "result_dir": "/home/ll/cave_eval_ws/src/coal_heading_scene/results/20261113T191819"
+    }
+  ],
+  "log_dir": "/home/ll/cave_eval_ws/src/coal_heading_scene/evidence/full_chain/run_20261113T191803_464896"
+}

@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "schemes": {
+    "A": {
+      "passed": true,
+      "expected_frames": 300,
+      "complete_valid_frames": 300,
+      "failures": [],
+      "window": "[5,35) simulation seconds",
+      "all_valid": true,
+      "config_sha256": "9051854e2276fa6f04d7fd202406d1b8de12eddeea5dfad0131e7c8dcfa09f61",
+      "run_id": "dust_acceptance_20261119_172452_A",
+      "disabled_concentration_note": "Disabled adapter reports null concentration; zero verified from hashed loaded configuration."
+    },
+    "B": {
+      "passed": true,
+      "expected_frames": 300,
+      "complete_valid_frames": 300,
+      "failures": [],
+      "window": "[5,35) simulation seconds",
+      "all_valid": true,
+      "config_sha256": "1d30fcfdcca285d09a3ba332b93498d25f9fd43c5f0a8faebb1bc8bc76f0cc78",
+      "run_id": "dust_acceptance_20261119_172452_B",
+      "disabled_concentration_note": ""
+    },
+    "C": {
+      "passed": true,
+      "expected_frames": 300,
+      "complete_valid_frames": 300,
+      "failures": [],
+      "window": "[5,35) simulation seconds",
+      "all_valid": true,
+      "config_sha256": "c30a3f69089cc1daced7e0b6f467023eca689cae3d02112959e3512059f7b77c",
+      "run_id": "dust_acceptance_20261119_172452_C",
+      "disabled_concentration_note": ""
+    },
+    "D": {
+      "passed": true,
+      "expected_frames": 300,
+      "complete_valid_frames": 300,
+      "failures": [],
+      "window": "[5,35) simulation seconds",
+      "all_valid": true,
+      "config_sha256": "c41de409728acb62ce8166ea9775c9968550bdf5d0f0d839c9f43e89b1b8afe6",
+      "run_id": "dust_acceptance_20261119_172452_D",
+      "disabled_concentration_note": ""
+    },
+    "E": {
+      "passed": true,
+      "expected_frames": 300,
+      "complete_valid_frames": 300,
+      "failures": [],
+      "window": "[5,35) simulation seconds",
+      "all_valid": true,
+      "config_sha256": "893f7f6bc3f61ad9d748c03fceda72a83e1dc5359a7d9bbc7e5051e5fc2df6d5",
+      "run_id": "dust_acceptance_20261119_172452_E",
+      "disabled_concentration_note": ""
+    },
+    "F": {
+      "passed": true,
+      "expected_frames": 300,
+      "complete_valid_frames": 300,
+      "failures": [],
+      "window": "[5,35) simulation seconds",
+      "all_valid": true,
+      "config_sha256": "c41de409728acb62ce8166ea9775c9968550bdf5d0f0d839c9f43e89b1b8afe6",
+      "run_id": "dust_acceptance_20261119_172452_F",
+      "disabled_concentration_note": ""
+    }
+  },
+  "repeatability_D_F": true,
+  "total_frames": 1800,
+  "distance_tolerance_m": 1e-06,
+  "angle_tolerance_rad": 1e-12
+}

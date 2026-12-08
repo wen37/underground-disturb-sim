@@ -1,0 +1,7 @@
+scheme,complete_valid_frames,baseline_max_abs_mm,injection_mean_mm,injection_population_std_mm,bias_max_abs_residual_mm,passed
+A,300,0.0,0.0,0.0,0.0,True
+B,300,0.0,0.0,0.0,0.0,True
+C,300,0.0,-0.04597746918300061,0.0,3.2607380337501546e-13,True
+D,300,0.0,-0.2932016033785345,0.0,6.67326437164828e-13,True
+E,300,0.0,-1.3252738245483897,0.0,7.068998164605489e-14,True
+F,300,0.0,-0.2932016033785345,0.0,6.67326437164828e-13,True

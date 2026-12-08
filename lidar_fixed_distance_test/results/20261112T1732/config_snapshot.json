@@ -1,0 +1,24 @@
+{
+  "config": {
+    "experiment_id": "fixed_distance_001",
+    "data_source": "MOCK_ONLY",
+    "truth_range_m": 10.0,
+    "raw_range_m": 10.0,
+    "dust_concentration": 10.0,
+    "dust_concentration_unit": "mg/m3",
+    "sample_count": 100,
+    "sample_interval_s": 0.1,
+    "seed": 42,
+    "note": "Synthetic interface test; concentration is not calibrated."
+  },
+  "model": {
+    "name": "fixed_bias_mock",
+    "version": "mock-fixed-bias-v1",
+    "data_source": "MOCK_ONLY",
+    "mock_bias_m": 0.02,
+    "note": "浓度仅接收、不参与计算；不预测光束状态；无随机噪声。"
+  },
+  "run_id": "20261112T1732",
+  "dust_model.py_sha256": "9f177afd252eb08b59c561697525954cf53a94eec8a9f95a664fb1125187e099",
+  "run_fixed_distance.py_sha256": "2ae260316e3d99a1fb8e439a74b5910d50b1beddc8e9409737a8aeb32289ed58"
+}

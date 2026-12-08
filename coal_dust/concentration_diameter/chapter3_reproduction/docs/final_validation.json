@@ -1,0 +1,27 @@
+{
+  "run": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T061100Z_f9ce0f7e",
+  "report": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T061100Z_f9ce0f7e/reports/20261202T061456Z_88823b",
+  "snapshot_hashes_verified": 114,
+  "e2_rows": 48,
+  "fit_attempts": 64,
+  "failed_attempts": 0,
+  "current_input_access_blocked_during_report": true,
+  "corrupt_snapshot_rejected": true,
+  "report_preserves_original_hashes": true,
+  "protected_files_unchanged": 1341,
+  "commands": [],
+  "unit_test_log": "docs/unit_tests.log",
+  "visual_review": "PASS：已实际查看19图总览及修订的单点对照图、七组放大图；标签清晰、无缺字与截断",
+  "report_cli_passed": true,
+  "report_renderer_sha256": "c0c4980ea3aa5404b7d0820c69620f5a793176b90f6cbd18f5eaead70a094dd3",
+  "figure_count": 20,
+  "formats": [
+    "PNG",
+    "PDF",
+    "SVG"
+  ],
+  "original_result_hashes_unchanged": true,
+  "renderer_snapshot": "runs/20261202T061100Z_f9ce0f7e/reports/20261202T061456Z_88823b/report_renderer.py",
+  "cli_validation_log": "docs/cli_validation.json",
+  "markdown_links_checked": true
+}

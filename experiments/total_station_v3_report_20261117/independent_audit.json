@@ -1,0 +1,14 @@
+{
+  "analytic": {
+    "passed": true,
+    "runs": 300,
+    "observation_rows": 39200,
+    "basis": "原始角距独立重算位置RMSE、序号配对与无效观测空值检查"
+  },
+  "gazebo_replay": {
+    "passed": true,
+    "runs": 10,
+    "observation_rows": 1190,
+    "basis": "原始角距独立重算位置RMSE、序号配对与无效观测空值检查"
+  }
+}

@@ -1,0 +1,200 @@
+route:
+  position_unit: m
+  robot_id: robot_01
+  scene_id: S01_subt_heading
+  scene_version: 1.0.0
+  schema_version: heading-runtime-1
+  segments:
+  - end_s: 2
+    end_y_m: 68
+    start_s: 0
+    start_y_m: 68
+    work_mode: IDLE
+  - end_s: 12
+    end_y_m: 70
+    start_s: 2
+    start_y_m: 68
+    work_mode: TRAVEL
+  - end_s: 15
+    end_y_m: 70
+    start_s: 12
+    start_y_m: 70
+    work_mode: CUTTING_SIMULATED
+  speed_m_s: 0.2
+  time_unit: s
+scenario:
+  anchors: []
+  assets: []
+  global_frame: map
+  layout:
+    geometry_source: Original SubT meshes, not rectangular collision proxies
+    ground_support_note: Conservative top of tile ground mesh (max 0.133643m); static
+      kinematic support convention, not terrain following
+    ground_support_z_m: 0.134
+    nominal_length_m: 80
+    tile_centers_y_m:
+    - 10
+    - 30
+    - 50
+    - 70
+    tile_model: subt_tunnel_tile_5
+  map_to_world:
+    rpy_rad:
+    - 0.0
+    - 0.0
+    - 0.0
+    xyz_m:
+    - 0.0
+    - 0.0
+    - 0.0
+  robot:
+    body_frame: roadheader_base_link
+    footprint_size_m:
+    - 3.2
+    - 11.6
+    - 2.43
+    initial_pose:
+      rpy_rad:
+      - 0.0
+      - 0.0
+      - 0.0
+      xyz_m:
+      - 0
+      - 68
+      - 1.349
+    parent_frame: map
+    robot_id: robot_01
+  route: demo_route.yaml
+  scene_id: S01_subt_heading
+  scene_version: 1.0.0
+  schema_version: heading-runtime-1
+  semantics: scene_semantics.yaml
+  sensors:
+    lidar:
+      angle_max_rad: 2.356194490192345
+      angle_min_rad: -2.356194490192345
+      beam_count: 1081
+      frame: lidar_link
+      parent_frame: station_link
+      range_max_m: 30.0
+      range_min_m: 0.1
+      rate_hz: 40
+      rpy_rad:
+      - 0.0
+      - 0.0
+      - 1.5707963267948966
+      sensor_id: lidar_01
+      xyz_m:
+      - 0.0
+      - 0.0
+      - 1.8
+  sources:
+    lidar: https://www.hokuyo-aut.jp/search/single.php?serial=169
+    roadheader: https://sanyglobal-img.sany.com.cn/product/picture_album/20220517/EBZ200H-164955.pdf
+    subt: src/coal_face_sim/scenarios/coal_face_v1/asset_manifest.json
+  station:
+    frame: station_link
+    parent_frame: map
+    rpy_rad:
+    - 0.0
+    - 0.0
+    - 0.0
+    station_id: station_01
+    xyz_m:
+    - 0
+    - 57.1
+    - 0.134
+  status: candidate
+  target:
+    frame: target_link
+    parent_frame: roadheader_base_link
+    rpy_rad:
+    - 0.0
+    - 0.0
+    - 0.0
+    target_id: target_01
+    type: LIDAR_TARGET
+    xyz_m:
+    - 0.0
+    - -5.9
+    - 0.585
+  title: SubT 80m掘进全链路场景
+  world: world/scene.sdf
+  world_frame: world
+semantics:
+  background_concentration_mg_m3: 0.0
+  concentration_basis: USER_DEFINED_TEST_SCENARIO_NOT_FIELD_CALIBRATED
+  concentration_unit: mg/m3
+  dust_kind: respirable
+  geometry:
+  - geometry_id: tunnel_0
+    geometry_type: MESH
+    model_uri: model://subt_tunnel_tile_5
+    xyz_m:
+    - 0
+    - 10
+    - 0
+  - geometry_id: tunnel_1
+    geometry_type: MESH
+    model_uri: model://subt_tunnel_tile_5
+    xyz_m:
+    - 0
+    - 30
+    - 0
+  - geometry_id: tunnel_2
+    geometry_type: MESH
+    model_uri: model://subt_tunnel_tile_5
+    xyz_m:
+    - 0
+    - 50
+    - 0
+  - geometry_id: tunnel_3
+    geometry_type: MESH
+    model_uri: model://subt_tunnel_tile_5
+    xyz_m:
+    - 0
+    - 70
+    - 0
+  scene_id: S01_subt_heading
+  scene_version: 1.0.0
+  schema_version: heading-runtime-1
+  zones:
+  - polygon_xy_m:
+    - - -3.1
+      - 0
+    - - 3.1
+      - 0
+    - - 3.1
+      - 55
+    - - -3.1
+      - 55
+    respirable_concentration_mg_m3: 2
+    z_max_m: 4.7
+    z_min_m: 0
+    zone_id: rear_low
+  - polygon_xy_m:
+    - - -3.1
+      - 55
+    - - 3.1
+      - 55
+    - - 3.1
+      - 70
+    - - -3.1
+      - 70
+    respirable_concentration_mg_m3: 10
+    z_max_m: 4.7
+    z_min_m: 0
+    zone_id: driver_medium
+  - polygon_xy_m:
+    - - -3.1
+      - 70
+    - - 3.1
+      - 70
+    - - 3.1
+      - 80
+    - - -3.1
+      - 80
+    respirable_concentration_mg_m3: 20
+    z_max_m: 4.7
+    z_min_m: 0
+    zone_id: face_high

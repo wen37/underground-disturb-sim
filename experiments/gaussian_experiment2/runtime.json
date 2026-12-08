@@ -1,0 +1,11 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "numpy": "1.21.5",
+  "ros": "Humble",
+  "world_step_s": 0.002,
+  "real_time_update_rate": 2000,
+  "truth_source": "Gazebo WorldPose / Odometry",
+  "formal_runs": 211,
+  "additional_reproducibility_run": 1
+}

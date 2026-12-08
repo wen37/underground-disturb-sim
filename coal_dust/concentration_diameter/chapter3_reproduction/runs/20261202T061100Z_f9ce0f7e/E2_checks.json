@@ -1,0 +1,11 @@
+{
+  "unique_complete_matrix": true,
+  "source_parameters_match": true,
+  "rows": 48,
+  "range_counts": {
+    "IN_REVIEWED_OBSERVED_SUPPORT": 22,
+    "OUTSIDE_OBSERVED_SUPPORT": 26
+  },
+  "graph_support_reviewed": true,
+  "physical_domain_confirmed": false
+}

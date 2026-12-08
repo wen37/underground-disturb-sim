@@ -1,0 +1,197 @@
+{
+  "warning": "合成指数机制数据，仅演示拟合，不证明真实模型优劣",
+  "fits": [
+    {
+      "diameter_id": "D1",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -0.0003206018234447643
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D1",
+      "model": "inverse_square",
+      "parameters": [
+        1.000003597961288,
+        0.000320343759166413,
+        5.387110822890566e-08
+      ],
+      "training_rmse": 3.461127456959404e-06,
+      "training_mae": 3.0959076083673467e-06,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D2",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -9.523196704992179e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D2",
+      "model": "inverse_square",
+      "parameters": [
+        1.0000000989301185,
+        9.522512321797987e-05,
+        4.59919564686491e-09
+      ],
+      "training_rmse": 9.313695415113823e-08,
+      "training_mae": 8.234865574626345e-08,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D3",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -5.846339858896968e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D3",
+      "model": "inverse_square",
+      "parameters": [
+        1.0000000230534452,
+        5.8461812993057805e-05,
+        1.723920413050189e-09
+      ],
+      "training_rmse": 2.1637377175173866e-08,
+      "training_mae": 1.911271139502328e-08,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D4",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -4.0730759966158706e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D4",
+      "model": "inverse_square",
+      "parameters": [
+        1.0000000078223714,
+        4.073022344668136e-05,
+        8.345451197690028e-10
+      ],
+      "training_rmse": 7.331133299069507e-09,
+      "training_mae": 6.472644401937326e-09,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D5",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -2.8308987962527537e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D5",
+      "model": "inverse_square",
+      "parameters": [
+        1.0000000026325835,
+        2.830880775083238e-05,
+        4.023934353472432e-10
+      ],
+      "training_rmse": 2.464735081817004e-09,
+      "training_mae": 2.175370809413361e-09,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D6",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -2.2085302067326013e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D6",
+      "model": "inverse_square",
+      "parameters": [
+        1.0000000012515213,
+        2.208521647882749e-05,
+        2.446844949425146e-10
+      ],
+      "training_rmse": 1.171126858203304e-09,
+      "training_mae": 1.0334565425651476e-09,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D7",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -1.8379133025074352e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D7",
+      "model": "inverse_square",
+      "parameters": [
+        1.000000000721792,
+        1.837908369212637e-05,
+        1.6935969294110897e-10
+      ],
+      "training_rmse": 6.752201103972582e-10,
+      "training_mae": 5.95784088730511e-10,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D8",
+      "model": "exponential",
+      "parameters": [
+        0.0,
+        1.0,
+        -1.3099812266705405e-05
+      ],
+      "training_rmse": 0.0,
+      "training_mae": 0.0,
+      "status": "demonstration_only"
+    },
+    {
+      "diameter_id": "D8",
+      "model": "inverse_square",
+      "parameters": [
+        1.000000000343657,
+        1.3099791960250974e-05,
+        8.597708821445712e-11
+      ],
+      "training_rmse": 2.560250614423025e-10,
+      "training_mae": 2.2874535599015644e-10,
+      "status": "demonstration_only"
+    }
+  ]
+}

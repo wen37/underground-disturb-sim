@@ -1,0 +1,87 @@
+[INFO] [launch]: All log files can be found below /home/ll/.ros/log/2026-11-22-14-12-49-993600-DESKTOP-TE3SE1T-512972
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [512973]
+[INFO] [dust_observer.py-2]: process started with pid [512975]
+[INFO] [dust_observer.py-3]: process started with pid [512977]
+[INFO] [inclinometer.py-4]: process started with pid [512979]
+[INFO] [gaussian_observer.py-5]: process started with pid [512981]
+[INFO] [body_position_solver.py-6]: process started with pid [512983]
+[INFO] [station_solver.py-7]: process started with pid [512985]
+[INFO] [route_monitor.py-8]: process started with pid [512987]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [route_monitor.py-8]: sending signal 'SIGINT' to process[route_monitor.py-8]
+[INFO] [station_solver.py-7]: sending signal 'SIGINT' to process[station_solver.py-7]
+[INFO] [body_position_solver.py-6]: sending signal 'SIGINT' to process[body_position_solver.py-6]
+[INFO] [gaussian_observer.py-5]: sending signal 'SIGINT' to process[gaussian_observer.py-5]
+[INFO] [inclinometer.py-4]: sending signal 'SIGINT' to process[inclinometer.py-4]
+[INFO] [dust_observer.py-3]: sending signal 'SIGINT' to process[dust_observer.py-3]
+[INFO] [dust_observer.py-2]: sending signal 'SIGINT' to process[dust_observer.py-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[route_monitor.py-8] Traceback (most recent call last):
+[route_monitor.py-8]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py", line 128, in <module>
+[route_monitor.py-8]     main()
+[route_monitor.py-8]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py", line 122, in main
+[route_monitor.py-8]     node.destroy_node()
+[route_monitor.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1691, in destroy_node
+[route_monitor.py-8]     self.destroy_service(self._services[0])
+[route_monitor.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1615, in destroy_service
+[station_solver.py-7] Traceback (most recent call last):
+[station_solver.py-7]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/station_solver.py", line 58, in <module>
+[station_solver.py-7]     main()
+[station_solver.py-7]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/station_solver.py", line 52, in main
+[station_solver.py-7]     node.destroy_node()
+[station_solver.py-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1691, in destroy_node
+[station_solver.py-7]     self.destroy_service(self._services[0])
+[station_solver.py-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1615, in destroy_service
+[station_solver.py-7]     service.destroy()
+[station_solver.py-7]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/service.py", line 93, in destroy
+[station_solver.py-7]     self.__service.destroy_when_not_in_use()
+[station_solver.py-7] KeyboardInterrupt
+[route_monitor.py-8]     service.destroy()
+[route_monitor.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/service.py", line 93, in destroy
+[route_monitor.py-8]     self.__service.destroy_when_not_in_use()
+[route_monitor.py-8] KeyboardInterrupt
+[gaussian_observer.py-5] Traceback (most recent call last):
+[gaussian_observer.py-5]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/gaussian_observer.py", line 82, in <module>
+[gaussian_observer.py-5]     main()
+[gaussian_observer.py-5]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/gaussian_observer.py", line 76, in main
+[gaussian_observer.py-5]     node.destroy_node()
+[gaussian_observer.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1691, in destroy_node
+[gaussian_observer.py-5]     self.destroy_service(self._services[0])
+[gaussian_observer.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1615, in destroy_service
+[inclinometer.py-4] Traceback (most recent call last):
+[inclinometer.py-4]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/inclinometer.py", line 99, in <module>
+[inclinometer.py-4]     main()
+[inclinometer.py-4]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/inclinometer.py", line 93, in main
+[inclinometer.py-4]     node.destroy_node()
+[inclinometer.py-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1696, in destroy_node
+[inclinometer.py-4]     self.__node.destroy_when_not_in_use()
+[inclinometer.py-4] KeyboardInterrupt
+[ERROR] [dust_observer.py-2]: process has died [pid 512975, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/dust/lidar_v2/model_config.json --ros-args'].
+[gaussian_observer.py-5]     service.destroy()
+[gaussian_observer.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/service.py", line 93, in destroy
+[gaussian_observer.py-5]     self.__service.destroy_when_not_in_use()
+[gaussian_observer.py-5] KeyboardInterrupt
+[dust_observer.py-3] Traceback (most recent call last):
+[dust_observer.py-3]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py", line 52, in <module>
+[dust_observer.py-3]     main()
+[dust_observer.py-3]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py", line 46, in main
+[dust_observer.py-3]     node.destroy_node()
+[dust_observer.py-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1696, in destroy_node
+[dust_observer.py-3]     self.__node.destroy_when_not_in_use()
+[dust_observer.py-3] KeyboardInterrupt
+[body_position_solver.py-6] Traceback (most recent call last):
+[body_position_solver.py-6]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/body_position_solver.py", line 133, in <module>
+[body_position_solver.py-6]     main()
+[body_position_solver.py-6]   File "/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/body_position_solver.py", line 127, in main
+[body_position_solver.py-6]     node.destroy_node()
+[body_position_solver.py-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1696, in destroy_node
+[body_position_solver.py-6]     self.__node.destroy_when_not_in_use()
+[body_position_solver.py-6] KeyboardInterrupt
+[ERROR] [body_position_solver.py-6]: process has died [pid 512983, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/body_position_solver.py --ros-args'].
+[ERROR] [station_solver.py-7]: process has died [pid 512985, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/station_solver.py --ros-args --params-file /tmp/launch_params_jodtky0t'].
+[ERROR] [route_monitor.py-8]: process has died [pid 512987, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/route_monitor.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/heading_route.json --ros-args'].
+[ERROR] [gaussian_observer.py-5]: process has died [pid 512981, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/gaussian_observer.py --config /home/ll/cave_eval_ws/experiments/gaussian_experiment2/runs/G3_seed09/noise.json --ros-args'].
+[ERROR] [inclinometer.py-4]: process has died [pid 512979, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/inclinometer.py --ros-args --params-file /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/config/inclinometer.yaml --params-file /tmp/launch_params_dqx6nw0q -r /inclinometer/observation:=/experiment/ideal/p2'].
+[ERROR] [dust_observer.py-3]: process has died [pid 512977, exit code -2, cmd '/home/ll/cave_eval_ws/install/coal_face_sim/lib/coal_face_sim/dust_observer.py --config /home/ll/cave_eval_ws/install/coal_face_sim/share/coal_face_sim/dust/lidar_v2/model_config.json --ros-args -r __node:=dust_observer_prism2 -r /total_station/raw_observation:=/total_station/prism2/raw_observation -r /total_station/observation:=/total_station/prism2/observation -r /dust/diagnostic:=/dust/prism2/diagnostic'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 512973]

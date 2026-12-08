@@ -1,0 +1,50 @@
+{
+  "data_type": "模型计算数据",
+  "test_mode": true,
+  "command": [
+    "main.py",
+    "--test-mode",
+    "--fit"
+  ],
+  "python": "3.10.12",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "miepython": "3.3.0",
+    "pyyaml": "6.0.4"
+  },
+  "sources": {
+    "wavelength_nm": "600nm为程序测试假设，不代表煤尘实验仪器",
+    "particle_density_kg_m3": "1000kg/m3为程序测试假设，不代表煤样",
+    "refractive_index_real": "1.5为程序测试假设，适用本合成600nm案例",
+    "refractive_index_k": "0.1为程序测试假设，适用本合成600nm案例"
+  },
+  "source_sha256": {
+    "models/physics.py": "dff76e9d5d4c9f1c05f1a8b00f5d666121ebc130dd8aa002675e659622d0e95e",
+    "analysis/regression.py": "eb95132edce48435a97840d986ab45df8d0fc5c6dde7dcdc6474886f5bf9704c",
+    "visualization/plots.py": "bbc7576c8c224d07439e6ffd7e74eca65441943596c32aadaaac493bea861b25",
+    "main.py": "dfcd6e2dbffae9f0a542313099801713672b0807b3dfc8795557f52981a8d15a"
+  },
+  "configuration_sha256": {
+    "experiment.yaml": "584366160db3ef3cb326668a906a38c8d79bad69a8bc3df393e008d63d9f83b3",
+    "concentrations.csv": "30bedc09fc4e6f32e032c9b83c23d7eb6eba074e313292ac025aa8c37b5dd463",
+    "particle_sizes.csv": "b83679e723435947075aafdc11e726941f36b8883052ffe1feb39b9e2e1d25fb",
+    "effective_material.yaml": "36ef308efab52fc8a8d882735b2ea085e39360fabca3e066066af20d22af7617",
+    "experiment_matrix.csv": "934a5bb1ea8bbf6fda5ae2fe1cf318a286978433f850c4f12bbbc9df07c90fef",
+    "material.yaml": "3dbea20f0ba8b1dd5a059a9be8a1588136adb92be87b4a07a0159e3635c1483b"
+  },
+  "checks": {
+    "passed": true,
+    "cases": 48,
+    "checks": [
+      "有限值与范围",
+      "零浓度",
+      "浓度单调性",
+      "消光效率关系",
+      "两种beta计算"
+    ],
+    "mie_calls": 8,
+    "AB_selection": true
+  }
+}

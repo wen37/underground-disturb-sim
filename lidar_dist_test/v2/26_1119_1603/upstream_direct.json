@@ -1,0 +1,39 @@
+{
+  "A": {
+    "status": "ok",
+    "bias_m": -0.0013252738245483192,
+    "delta_mm_R0": 1.3252738245483193,
+    "delta_mm_R": 1.3252738245483193,
+    "d_sim": 8.14767472617545,
+    "tau_single": 1.444230048,
+    "flags": [
+      "WAVELENGTH_PLACEHOLDER"
+    ],
+    "note": "仅保存未启用模型的参考调用；A组实际不加粉尘"
+  },
+  "B": {
+    "status": "ok",
+    "bias_m": -0.0013252738245483192,
+    "delta_mm_R0": 1.3252738245483193,
+    "delta_mm_R": 1.3252738245483193,
+    "d_sim": 8.14767472617545,
+    "tau_single": 1.444230048,
+    "flags": [
+      "WAVELENGTH_PLACEHOLDER"
+    ]
+  },
+  "C": {
+    "status": "no_lock",
+    "bias_m": null,
+    "delta_mm_R0": 5.512404819071826,
+    "delta_mm_R": 5.512404819071826,
+    "d_sim": null,
+    "tau_single": 5.651070375,
+    "flags": [
+      "PHI_PLACEHOLDER",
+      "WAVELENGTH_PLACEHOLDER",
+      "C_OUT_OF_RANGE",
+      "NO_LOCK"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+#!/home/ll/cave_eval_ws/coal_dust/concentration_diameter/phase2_echo_ranging/../.venv/bin/python
+import sys
+from pymupdf.__main__ import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())

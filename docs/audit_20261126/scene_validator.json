@@ -1,0 +1,8616 @@
+{
+  "passed": true,
+  "checks": {
+    "requested_layout": true,
+    "inclinometer_midpoint": true,
+    "rigid_mounts": true,
+    "continuous_wall_clearance": true,
+    "equipment_interference": true,
+    "line_of_sight": true
+  },
+  "failed_checks": [],
+  "world": "/home/ll/cave_eval_ws/src/coal_heading/worlds/heading_200m.sdf",
+  "world_sha256": "9e5b6a2ed78f239f44e2a2edb2cb8e07848e9648d04a1c41942f06675f62f27d",
+  "coordinates_world_m": {
+    "body": [
+      0.0,
+      85.0,
+      0.001
+    ],
+    "prism_optical_center": [
+      0.0,
+      82.2,
+      2.3009999999999997
+    ],
+    "prism_front_optical_center": [
+      0.0,
+      83.4,
+      2.8009999999999997
+    ],
+    "gud90e_link": [
+      0.0,
+      82.8,
+      2.121
+    ],
+    "ts16_station": [
+      -1.9,
+      60.0,
+      2.1
+    ],
+    "backsight": [
+      0.0,
+      10.0,
+      3.0
+    ]
+  },
+  "offsets_body_m": {
+    "prism_optical_center": [
+      0.0,
+      -2.8,
+      2.3
+    ],
+    "prism_front_optical_center": [
+      0.0,
+      -1.6,
+      2.8
+    ],
+    "gud90e_link": [
+      0.0,
+      -2.2,
+      2.12
+    ]
+  },
+  "horizontal_spacing_m": 1.1999999999999997,
+  "front_height_above_rear_m": 0.5,
+  "baseline_m": 1.2999999999999998,
+  "rigid_joints": [
+    {
+      "child": "prism_optical_center",
+      "parent": "base_link",
+      "fixed": true
+    },
+    {
+      "child": "prism_front_optical_center",
+      "parent": "base_link",
+      "fixed": true
+    },
+    {
+      "child": "gud90e_link",
+      "parent": "base_link",
+      "fixed": true
+    }
+  ],
+  "wall_checks": [
+    {
+      "name": "ebz200h/left_track_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.5,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.3,
+        3.0,
+        0.4
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.0,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.3,
+        5.5,
+        0.4
+      ]
+    },
+    {
+      "name": "ebz200h/right_track_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.5,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.3,
+        3.0,
+        0.4
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.0,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.3,
+        5.5,
+        0.4
+      ]
+    },
+    {
+      "name": "ebz200h/body_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.55,
+        1.301
+      ],
+      "half_extent_world_m": [
+        1.2,
+        3.25,
+        0.7
+      ],
+      "swept_center_world_m": [
+        0.0,
+        86.05,
+        1.301
+      ],
+      "swept_half_extent_world_m": [
+        1.2,
+        5.75,
+        0.7
+      ]
+    },
+    {
+      "name": "ebz200h/rear_conveyor_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        80.2,
+        0.701
+      ],
+      "half_extent_world_m": [
+        0.4,
+        1.0,
+        0.175
+      ],
+      "swept_center_world_m": [
+        0.0,
+        82.7,
+        0.701
+      ],
+      "swept_half_extent_world_m": [
+        0.4,
+        3.5,
+        0.175
+      ]
+    },
+    {
+      "name": "ebz200h/apron_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        87.8,
+        0.221
+      ],
+      "half_extent_world_m": [
+        1.6,
+        0.8,
+        0.22
+      ],
+      "swept_center_world_m": [
+        0.0,
+        90.3,
+        0.221
+      ],
+      "swept_half_extent_world_m": [
+        1.6,
+        3.3,
+        0.22
+      ]
+    },
+    {
+      "name": "ebz200h/cutting_arm_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        88.2,
+        1.6509999999999998
+      ],
+      "half_extent_world_m": [
+        0.325,
+        1.5,
+        0.325
+      ],
+      "swept_center_world_m": [
+        0.0,
+        90.7,
+        1.6509999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.325,
+        4.0,
+        0.325
+      ]
+    },
+    {
+      "name": "ebz200h/cutting_head_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        90.15,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.6,
+        0.65,
+        0.65
+      ],
+      "swept_center_world_m": [
+        0.0,
+        92.65,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.6,
+        3.15,
+        0.65
+      ]
+    },
+    {
+      "name": "ebz200h/sensor_rail_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.8,
+        2.061
+      ],
+      "half_extent_world_m": [
+        0.12,
+        0.75,
+        0.025
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.3,
+        2.061
+      ],
+      "swept_half_extent_world_m": [
+        0.12,
+        3.25,
+        0.025
+      ]
+    },
+    {
+      "name": "ebz200h/mount_rear_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.15225
+      ],
+      "half_extent_world_m": [
+        0.018,
+        0.018,
+        0.06624999999999992
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.15225
+      ],
+      "swept_half_extent_world_m": [
+        0.018,
+        2.518,
+        0.06624999999999992
+      ]
+    },
+    {
+      "name": "ebz200h/mount_rear_foot_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.101
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.06,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.101
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.56,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/mount_front_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.40225
+      ],
+      "half_extent_world_m": [
+        0.018,
+        0.018,
+        0.3162499999999999
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.40225
+      ],
+      "swept_half_extent_world_m": [
+        0.018,
+        2.518,
+        0.3162499999999999
+      ]
+    },
+    {
+      "name": "ebz200h/mount_front_foot_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.101
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.06,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.101
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.56,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/left_track_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.5,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.3,
+        3.0,
+        0.4
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.0,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.3,
+        5.5,
+        0.4
+      ]
+    },
+    {
+      "name": "ebz200h/right_track_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.5,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.3,
+        3.0,
+        0.4
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.0,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.3,
+        5.5,
+        0.4
+      ]
+    },
+    {
+      "name": "ebz200h/body_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.55,
+        1.301
+      ],
+      "half_extent_world_m": [
+        1.2,
+        3.25,
+        0.7
+      ],
+      "swept_center_world_m": [
+        0.0,
+        86.05,
+        1.301
+      ],
+      "swept_half_extent_world_m": [
+        1.2,
+        5.75,
+        0.7
+      ]
+    },
+    {
+      "name": "ebz200h/rear_conveyor_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        80.2,
+        0.701
+      ],
+      "half_extent_world_m": [
+        0.4,
+        1.0,
+        0.175
+      ],
+      "swept_center_world_m": [
+        0.0,
+        82.7,
+        0.701
+      ],
+      "swept_half_extent_world_m": [
+        0.4,
+        3.5,
+        0.175
+      ]
+    },
+    {
+      "name": "ebz200h/apron_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        87.8,
+        0.221
+      ],
+      "half_extent_world_m": [
+        1.6,
+        0.8,
+        0.22
+      ],
+      "swept_center_world_m": [
+        0.0,
+        90.3,
+        0.221
+      ],
+      "swept_half_extent_world_m": [
+        1.6,
+        3.3,
+        0.22
+      ]
+    },
+    {
+      "name": "ebz200h/cutting_arm_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        88.2,
+        1.6509999999999998
+      ],
+      "half_extent_world_m": [
+        0.325,
+        1.5,
+        0.325
+      ],
+      "swept_center_world_m": [
+        0.0,
+        90.7,
+        1.6509999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.325,
+        4.0,
+        0.325
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_0",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        81.9,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.4,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.55,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.05,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_2",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.2,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.7,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_3",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.85,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.35,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_4",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.5,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.0,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_5",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.15,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.65,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_6",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.8,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.3,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_7",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.45,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.95,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_-1_8",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        87.1,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.6,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_0_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        81.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_0_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        81.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_1_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        81.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_1_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        81.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_2_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_2_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_3_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_3_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        84.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_4_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_4_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_5_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_5_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        82.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_6_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_6_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_7_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_7_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        85.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_8_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_8_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_9_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_9_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        83.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_10_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_10_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_11_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_11_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        86.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_12_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_12_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_13_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_13_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        84.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_14_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_14_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_15_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_15_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        87.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_16_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_16_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_17_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_17_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        85.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_18_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_18_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_19_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_19_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        88.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_20_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_20_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_21_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_21_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        86.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_22_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        87.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_22_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        87.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_23_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        87.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_-1_23_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.05,
+        87.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        -1.05,
+        89.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_0",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        81.9,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.4,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.55,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.05,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_2",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.2,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.7,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_3",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.85,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.35,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_4",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.5,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.0,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_5",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.15,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.65,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_6",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.8,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.3,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_7",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.45,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.95,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/roller_1_8",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        87.1,
+        0.401
+      ],
+      "half_extent_world_m": [
+        0.31000000000151795,
+        0.31,
+        0.31000000000151795
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.6,
+        0.401
+      ],
+      "swept_half_extent_world_m": [
+        0.31000000000151795,
+        2.81,
+        0.31000000000151795
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_0_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        81.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_0_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        81.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_1_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        81.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_1_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        81.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_2_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_2_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_3_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_3_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        84.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_4_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_4_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_5_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_5_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        82.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_6_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_6_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_7_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_7_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        85.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_8_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_8_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_9_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_9_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        83.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_10_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_10_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_11_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_11_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        86.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_12_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_12_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_13_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_13_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        84.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_14_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_14_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_15_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_15_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        87.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_16_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_16_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_17_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_17_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        85.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_18_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_18_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_19_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_19_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        88.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_20_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.6,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.1,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_20_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.6,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.1,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_21_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.85,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.35,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_21_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        86.85,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.35,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_22_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        87.1,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.6,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_22_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        87.1,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.6,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_23_0.05",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        87.35,
+        0.051000000000000004
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.85,
+        0.051000000000000004
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/tread_1_23_0.75",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.05,
+        87.35,
+        0.751
+      ],
+      "half_extent_world_m": [
+        0.305,
+        0.085,
+        0.0375
+      ],
+      "swept_center_world_m": [
+        1.05,
+        89.85,
+        0.751
+      ],
+      "swept_half_extent_world_m": [
+        0.305,
+        2.585,
+        0.0375
+      ]
+    },
+    {
+      "name": "ebz200h/engine_cover",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.5,
+        2.016
+      ],
+      "half_extent_world_m": [
+        0.825,
+        1.25,
+        0.02
+      ],
+      "swept_center_world_m": [
+        0.0,
+        86.0,
+        2.016
+      ],
+      "swept_half_extent_world_m": [
+        0.825,
+        3.75,
+        0.02
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_0",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        81.5,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        84.0,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        81.68,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        84.18,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_2",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        81.86,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        84.36,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_3",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        82.04,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        84.54,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_4",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        82.22,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        84.72,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_5",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        82.4,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        84.9,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_6",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        82.58,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        85.08,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_7",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        82.76,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        85.26,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_8",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        82.94,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        85.44,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_-1_9",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.203,
+        83.12,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        -1.203,
+        85.62,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_0",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        81.5,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        84.0,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        81.68,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        84.18,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_2",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        81.86,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        84.36,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_3",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        82.04,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        84.54,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_4",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        82.22,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        84.72,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_5",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        82.4,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        84.9,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_6",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        82.58,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        85.08,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_7",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        82.76,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        85.26,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_8",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        82.94,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        85.44,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/vent_1_9",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        1.203,
+        83.12,
+        1.501
+      ],
+      "half_extent_world_m": [
+        0.006,
+        0.035,
+        0.25
+      ],
+      "swept_center_world_m": [
+        1.203,
+        85.62,
+        1.501
+      ],
+      "swept_half_extent_world_m": [
+        0.006,
+        2.535,
+        0.25
+      ]
+    },
+    {
+      "name": "ebz200h/conveyor_edge_-1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.35,
+        80.2,
+        0.901
+      ],
+      "half_extent_world_m": [
+        0.04,
+        0.95,
+        0.05
+      ],
+      "swept_center_world_m": [
+        -0.35,
+        82.7,
+        0.901
+      ],
+      "swept_half_extent_world_m": [
+        0.04,
+        3.45,
+        0.05
+      ]
+    },
+    {
+      "name": "ebz200h/conveyor_edge_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.35,
+        80.2,
+        0.901
+      ],
+      "half_extent_world_m": [
+        0.04,
+        0.95,
+        0.05
+      ],
+      "swept_center_world_m": [
+        0.35,
+        82.7,
+        0.901
+      ],
+      "swept_half_extent_world_m": [
+        0.04,
+        3.45,
+        0.05
+      ]
+    },
+    {
+      "name": "ebz200h/cutting_drum",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        90.15,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.54,
+        0.5900000000026441,
+        0.5400000000028891
+      ],
+      "swept_center_world_m": [
+        0.0,
+        92.65,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.54,
+        3.090000000002644,
+        0.5400000000028891
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_0_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.55,
+        89.72,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.55,
+        92.22,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_0_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.55,
+        90.15,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.55,
+        92.65,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_0_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.55,
+        90.58,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.55,
+        93.08,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_1_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.47631397208144133,
+        89.72,
+        2.056
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.47631397208144133,
+        92.22,
+        2.056
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_1_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.47631397208144133,
+        90.15,
+        2.056
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.47631397208144133,
+        92.65,
+        2.056
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_1_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.47631397208144133,
+        90.58,
+        2.056
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.47631397208144133,
+        93.08,
+        2.056
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_2_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.2750000000000001,
+        89.72,
+        2.257313972081441
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.2750000000000001,
+        92.22,
+        2.257313972081441
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_2_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.2750000000000001,
+        90.15,
+        2.257313972081441
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.2750000000000001,
+        92.65,
+        2.257313972081441
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_2_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.2750000000000001,
+        90.58,
+        2.257313972081441
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.2750000000000001,
+        93.08,
+        2.257313972081441
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_3_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        3.367778697655222e-17,
+        89.72,
+        2.331
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        3.367778697655222e-17,
+        92.22,
+        2.331
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_3_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        3.367778697655222e-17,
+        90.15,
+        2.331
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        3.367778697655222e-17,
+        92.65,
+        2.331
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_3_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        3.367778697655222e-17,
+        90.58,
+        2.331
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        3.367778697655222e-17,
+        93.08,
+        2.331
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_4_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.2749999999999999,
+        89.72,
+        2.2573139720814415
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.2749999999999999,
+        92.22,
+        2.2573139720814415
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_4_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.2749999999999999,
+        90.15,
+        2.2573139720814415
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.2749999999999999,
+        92.65,
+        2.2573139720814415
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_4_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.2749999999999999,
+        90.58,
+        2.2573139720814415
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.2749999999999999,
+        93.08,
+        2.2573139720814415
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_5_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.47631397208144133,
+        89.72,
+        2.056
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.47631397208144133,
+        92.22,
+        2.056
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_5_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.47631397208144133,
+        90.15,
+        2.056
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.47631397208144133,
+        92.65,
+        2.056
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_5_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.47631397208144133,
+        90.58,
+        2.056
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.47631397208144133,
+        93.08,
+        2.056
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_6_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.55,
+        89.72,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.55,
+        92.22,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_6_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.55,
+        90.15,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.55,
+        92.65,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_6_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.55,
+        90.58,
+        1.781
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.55,
+        93.08,
+        1.781
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_7_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.4763139720814414,
+        89.72,
+        1.506
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.4763139720814414,
+        92.22,
+        1.506
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_7_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.4763139720814414,
+        90.15,
+        1.506
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.4763139720814414,
+        92.65,
+        1.506
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_7_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.4763139720814414,
+        90.58,
+        1.506
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.4763139720814414,
+        93.08,
+        1.506
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_8_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.27500000000000024,
+        89.72,
+        1.3046860279185588
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.27500000000000024,
+        92.22,
+        1.3046860279185588
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_8_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.27500000000000024,
+        90.15,
+        1.3046860279185588
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.27500000000000024,
+        92.65,
+        1.3046860279185588
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_8_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.27500000000000024,
+        90.58,
+        1.3046860279185588
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -0.27500000000000024,
+        93.08,
+        1.3046860279185588
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_9_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.0103336092965664e-16,
+        89.72,
+        1.2309999999999999
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -1.0103336092965664e-16,
+        92.22,
+        1.2309999999999999
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_9_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.0103336092965664e-16,
+        90.15,
+        1.2309999999999999
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -1.0103336092965664e-16,
+        92.65,
+        1.2309999999999999
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_9_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.0103336092965664e-16,
+        90.58,
+        1.2309999999999999
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        -1.0103336092965664e-16,
+        93.08,
+        1.2309999999999999
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_10_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.2750000000000001,
+        89.72,
+        1.3046860279185586
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.2750000000000001,
+        92.22,
+        1.3046860279185586
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_10_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.2750000000000001,
+        90.15,
+        1.3046860279185586
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.2750000000000001,
+        92.65,
+        1.3046860279185586
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_10_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.2750000000000001,
+        90.58,
+        1.3046860279185586
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.2750000000000001,
+        93.08,
+        1.3046860279185586
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_11_4.72",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.47631397208144116,
+        89.72,
+        1.5059999999999998
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.47631397208144116,
+        92.22,
+        1.5059999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_11_5.15",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.47631397208144116,
+        90.15,
+        1.5059999999999998
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.47631397208144116,
+        92.65,
+        1.5059999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/cutter_tooth_11_5.58",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.47631397208144116,
+        90.58,
+        1.5059999999999998
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.08,
+        0.06
+      ],
+      "swept_center_world_m": [
+        0.47631397208144116,
+        93.08,
+        1.5059999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.58,
+        0.06
+      ]
+    },
+    {
+      "name": "ebz200h/arm_ram_-1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.43,
+        87.8,
+        1.2009999999999998
+      ],
+      "half_extent_world_m": [
+        0.08,
+        0.9000000000003917,
+        0.08000000000440693
+      ],
+      "swept_center_world_m": [
+        -0.43,
+        90.3,
+        1.2009999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.08,
+        3.4000000000003916,
+        0.08000000000440693
+      ]
+    },
+    {
+      "name": "ebz200h/arm_ram_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.43,
+        87.8,
+        1.2009999999999998
+      ],
+      "half_extent_world_m": [
+        0.08,
+        0.9000000000003917,
+        0.08000000000440693
+      ],
+      "swept_center_world_m": [
+        0.43,
+        90.3,
+        1.2009999999999998
+      ],
+      "swept_half_extent_world_m": [
+        0.08,
+        3.4000000000003916,
+        0.08000000000440693
+      ]
+    },
+    {
+      "name": "ebz200h/sensor_rail_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.8,
+        2.061
+      ],
+      "half_extent_world_m": [
+        0.12,
+        0.75,
+        0.025
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.3,
+        2.061
+      ],
+      "swept_half_extent_world_m": [
+        0.12,
+        3.25,
+        0.025
+      ]
+    },
+    {
+      "name": "ebz200h/mount_rear_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.15225
+      ],
+      "half_extent_world_m": [
+        0.018,
+        0.018,
+        0.06624999999999992
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.15225
+      ],
+      "swept_half_extent_world_m": [
+        0.018,
+        2.518,
+        0.06624999999999992
+      ]
+    },
+    {
+      "name": "ebz200h/mount_rear_foot_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.101
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.06,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.101
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.56,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/mount_front_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.40225
+      ],
+      "half_extent_world_m": [
+        0.018,
+        0.018,
+        0.3162499999999999
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.40225
+      ],
+      "swept_half_extent_world_m": [
+        0.018,
+        2.518,
+        0.3162499999999999
+      ]
+    },
+    {
+      "name": "ebz200h/mount_front_foot_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.101
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.06,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.101
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        2.56,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_-0.0675_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.2335
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.2335
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_0.0675_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.3684999999999996
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.3684999999999996
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_glass_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.044,
+        0.044,
+        0.0535
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.044,
+        2.544,
+        0.0535
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_-0.0675_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.2335
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.2335
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_0.0675_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.3684999999999996
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.3684999999999996
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_0",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.042,
+        82.2,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.0015,
+        0.0195,
+        0.046
+      ],
+      "swept_center_world_m": [
+        0.042,
+        84.7,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.0015,
+        2.5195,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.021000000000000005,
+        82.23637306695895,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.017637495373796552,
+        0.011049038105676659,
+        0.046
+      ],
+      "swept_center_world_m": [
+        0.021000000000000005,
+        84.73637306695895,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.017637495373796552,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_2",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.02099999999999999,
+        82.23637306695895,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.017637495373796556,
+        0.011049038105676656,
+        0.046
+      ],
+      "swept_center_world_m": [
+        -0.02099999999999999,
+        84.73637306695895,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.017637495373796556,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_3",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.042,
+        82.2,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.0015000000000000024,
+        0.0195,
+        0.046
+      ],
+      "swept_center_world_m": [
+        -0.042,
+        84.7,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.0015000000000000024,
+        2.5195,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_4",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.02100000000000002,
+        82.16362693304106,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.01763749537379655,
+        0.011049038105676666,
+        0.046
+      ],
+      "swept_center_world_m": [
+        -0.02100000000000002,
+        84.66362693304106,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.01763749537379655,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_5",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.021000000000000005,
+        82.16362693304106,
+        2.3009999999999997
+      ],
+      "half_extent_world_m": [
+        0.017637495373796552,
+        0.011049038105676659,
+        0.046
+      ],
+      "swept_center_world_m": [
+        0.021000000000000005,
+        84.66362693304106,
+        2.3009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.017637495373796552,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/leica_red_ring_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.2,
+        2.2539999999999996
+      ],
+      "half_extent_world_m": [
+        0.045,
+        0.045,
+        0.003
+      ],
+      "swept_center_world_m": [
+        0.0,
+        84.7,
+        2.2539999999999996
+      ],
+      "swept_half_extent_world_m": [
+        0.045,
+        2.545,
+        0.003
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_-0.0675_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.7335
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.7335
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_0.0675_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.8684999999999996
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.8684999999999996
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_glass_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.044,
+        0.044,
+        0.0535
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.044,
+        2.544,
+        0.0535
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_-0.0675_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.7335
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.7335
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/grz122_cap_0.0675_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.8684999999999996
+      ],
+      "half_extent_world_m": [
+        0.04625,
+        0.04625,
+        0.015
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.8684999999999996
+      ],
+      "swept_half_extent_world_m": [
+        0.04625,
+        2.54625,
+        0.015
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_0",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.042,
+        83.4,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.0015,
+        0.0195,
+        0.046
+      ],
+      "swept_center_world_m": [
+        0.042,
+        85.9,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.0015,
+        2.5195,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_1",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.021000000000000005,
+        83.43637306695895,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.017637495373796552,
+        0.011049038105676659,
+        0.046
+      ],
+      "swept_center_world_m": [
+        0.021000000000000005,
+        85.93637306695895,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.017637495373796552,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_2",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.02099999999999999,
+        83.43637306695895,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.017637495373796556,
+        0.011049038105676656,
+        0.046
+      ],
+      "swept_center_world_m": [
+        -0.02099999999999999,
+        85.93637306695895,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.017637495373796556,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_3",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.042,
+        83.4,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.0015000000000000024,
+        0.0195,
+        0.046
+      ],
+      "swept_center_world_m": [
+        -0.042,
+        85.9,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.0015000000000000024,
+        2.5195,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_4",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -0.02100000000000002,
+        83.36362693304106,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.01763749537379655,
+        0.011049038105676666,
+        0.046
+      ],
+      "swept_center_world_m": [
+        -0.02100000000000002,
+        85.86362693304106,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.01763749537379655,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/reflector_5",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.021000000000000005,
+        83.36362693304106,
+        2.8009999999999997
+      ],
+      "half_extent_world_m": [
+        0.017637495373796552,
+        0.011049038105676659,
+        0.046
+      ],
+      "swept_center_world_m": [
+        0.021000000000000005,
+        85.86362693304106,
+        2.8009999999999997
+      ],
+      "swept_half_extent_world_m": [
+        0.017637495373796552,
+        2.5110490381056767,
+        0.046
+      ]
+    },
+    {
+      "name": "ebz200h/leica_red_ring_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        83.4,
+        2.7539999999999996
+      ],
+      "half_extent_world_m": [
+        0.045,
+        0.045,
+        0.003
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.9,
+        2.7539999999999996
+      ],
+      "swept_half_extent_world_m": [
+        0.045,
+        2.545,
+        0.003
+      ]
+    },
+    {
+      "name": "ebz200h/gud90e_housing_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.8,
+        2.121
+      ],
+      "half_extent_world_m": [
+        0.08,
+        0.06,
+        0.035
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.3,
+        2.121
+      ],
+      "swept_half_extent_world_m": [
+        0.08,
+        2.56,
+        0.035
+      ]
+    },
+    {
+      "name": "ebz200h/rs485_connector_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.095,
+        82.8,
+        2.121
+      ],
+      "half_extent_world_m": [
+        0.015,
+        0.012,
+        0.012000000000000002
+      ],
+      "swept_center_world_m": [
+        0.095,
+        85.3,
+        2.121
+      ],
+      "swept_half_extent_world_m": [
+        0.015,
+        2.512,
+        0.012000000000000002
+      ]
+    },
+    {
+      "name": "ebz200h/gud90e_housing_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.8,
+        2.121
+      ],
+      "half_extent_world_m": [
+        0.08,
+        0.06,
+        0.035
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.3,
+        2.121
+      ],
+      "swept_half_extent_world_m": [
+        0.08,
+        2.56,
+        0.035
+      ]
+    },
+    {
+      "name": "ebz200h/gud90e_label_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        82.8,
+        2.1565
+      ],
+      "half_extent_world_m": [
+        0.05,
+        0.0375,
+        0.0005
+      ],
+      "swept_center_world_m": [
+        0.0,
+        85.3,
+        2.1565
+      ],
+      "swept_half_extent_world_m": [
+        0.05,
+        2.5375,
+        0.0005
+      ]
+    },
+    {
+      "name": "ebz200h/rs485_connector_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.095,
+        82.8,
+        2.121
+      ],
+      "half_extent_world_m": [
+        0.015,
+        0.012,
+        0.012000000000000002
+      ],
+      "swept_center_world_m": [
+        0.095,
+        85.3,
+        2.121
+      ],
+      "swept_half_extent_world_m": [
+        0.015,
+        2.512,
+        0.012000000000000002
+      ]
+    },
+    {
+      "name": "ts16_station/wall_anchor_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -2.388843017594731,
+        60.0,
+        1.85
+      ],
+      "half_extent_world_m": [
+        0.0175,
+        0.08,
+        0.1
+      ],
+      "swept_center_world_m": [
+        -2.388843017594731,
+        60.0,
+        1.85
+      ],
+      "swept_half_extent_world_m": [
+        0.0175,
+        0.08,
+        0.1
+      ]
+    },
+    {
+      "name": "ts16_station/wall_shelf_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -2.0706715087973655,
+        60.0,
+        1.94
+      ],
+      "half_extent_world_m": [
+        0.3006715087973656,
+        0.15,
+        0.02
+      ],
+      "swept_center_world_m": [
+        -2.0706715087973655,
+        60.0,
+        1.94
+      ],
+      "swept_half_extent_world_m": [
+        0.3006715087973656,
+        0.15,
+        0.02
+      ]
+    },
+    {
+      "name": "ts16_station/tribrach_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        60.0,
+        1.985
+      ],
+      "half_extent_world_m": [
+        0.105,
+        0.105,
+        0.025
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        60.0,
+        1.985
+      ],
+      "swept_half_extent_world_m": [
+        0.105,
+        0.105,
+        0.025
+      ]
+    },
+    {
+      "name": "ts16_station/green_fork_-0.09_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.99,
+        60.0,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ],
+      "swept_center_world_m": [
+        -1.99,
+        60.0,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ]
+    },
+    {
+      "name": "ts16_station/green_fork_0.09_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.8099999999999998,
+        60.0,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ],
+      "swept_center_world_m": [
+        -1.8099999999999998,
+        60.0,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ]
+    },
+    {
+      "name": "ts16_station/keypad_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        59.92,
+        2.025
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.0125,
+        0.0125
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        59.92,
+        2.025
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        0.0125,
+        0.0125
+      ]
+    },
+    {
+      "name": "ts16_station/rear_display_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        59.91,
+        2.045
+      ],
+      "half_extent_world_m": [
+        0.0525,
+        0.009,
+        0.0225
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        59.91,
+        2.045
+      ],
+      "swept_half_extent_world_m": [
+        0.0525,
+        0.009,
+        0.0225
+      ]
+    },
+    {
+      "name": "ts16_station/wall_anchor_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -2.388843017594731,
+        60.0,
+        1.85
+      ],
+      "half_extent_world_m": [
+        0.0175,
+        0.08,
+        0.1
+      ],
+      "swept_center_world_m": [
+        -2.388843017594731,
+        60.0,
+        1.85
+      ],
+      "swept_half_extent_world_m": [
+        0.0175,
+        0.08,
+        0.1
+      ]
+    },
+    {
+      "name": "ts16_station/wall_shelf_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -2.0706715087973655,
+        60.0,
+        1.94
+      ],
+      "half_extent_world_m": [
+        0.3006715087973656,
+        0.15,
+        0.02
+      ],
+      "swept_center_world_m": [
+        -2.0706715087973655,
+        60.0,
+        1.94
+      ],
+      "swept_half_extent_world_m": [
+        0.3006715087973656,
+        0.15,
+        0.02
+      ]
+    },
+    {
+      "name": "ts16_station/tribrach_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        60.0,
+        1.985
+      ],
+      "half_extent_world_m": [
+        0.105,
+        0.105,
+        0.025
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        60.0,
+        1.985
+      ],
+      "swept_half_extent_world_m": [
+        0.105,
+        0.105,
+        0.025
+      ]
+    },
+    {
+      "name": "ts16_station/green_fork_-0.09_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.99,
+        60.0,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ],
+      "swept_center_world_m": [
+        -1.99,
+        60.0,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ]
+    },
+    {
+      "name": "ts16_station/green_fork_0.09_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.8099999999999998,
+        60.0,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ],
+      "swept_center_world_m": [
+        -1.8099999999999998,
+        60.0,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.0225,
+        0.085,
+        0.09
+      ]
+    },
+    {
+      "name": "ts16_station/keypad_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        59.92,
+        2.025
+      ],
+      "half_extent_world_m": [
+        0.06,
+        0.0125,
+        0.0125
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        59.92,
+        2.025
+      ],
+      "swept_half_extent_world_m": [
+        0.06,
+        0.0125,
+        0.0125
+      ]
+    },
+    {
+      "name": "ts16_station/rear_display_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        59.91,
+        2.045
+      ],
+      "half_extent_world_m": [
+        0.0525,
+        0.009,
+        0.0225
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        59.91,
+        2.045
+      ],
+      "swept_half_extent_world_m": [
+        0.0525,
+        0.009,
+        0.0225
+      ]
+    },
+    {
+      "name": "ts16_station/leica_badge_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -2.014,
+        60.0,
+        2.14
+      ],
+      "half_extent_world_m": [
+        0.0015,
+        0.0225,
+        0.0125
+      ],
+      "swept_center_world_m": [
+        -2.014,
+        60.0,
+        2.14
+      ],
+      "swept_half_extent_world_m": [
+        0.0015,
+        0.0225,
+        0.0125
+      ]
+    },
+    {
+      "name": "ts16_station/telescope_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        60.0,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.05,
+        0.105,
+        0.05000000000000001
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        60.0,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.05,
+        0.105,
+        0.05000000000000001
+      ]
+    },
+    {
+      "name": "ts16_station/objective_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        60.108,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.038,
+        0.0025000000000000022,
+        0.038
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        60.108,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.038,
+        0.0025000000000000022,
+        0.038
+      ]
+    },
+    {
+      "name": "ts16_station/eyepiece_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        -1.9,
+        59.885,
+        2.1
+      ],
+      "half_extent_world_m": [
+        0.023,
+        0.012500000000000002,
+        0.023
+      ],
+      "swept_center_world_m": [
+        -1.9,
+        59.885,
+        2.1
+      ],
+      "swept_half_extent_world_m": [
+        0.023,
+        0.012500000000000002,
+        0.023
+      ]
+    },
+    {
+      "name": "backsight/roof_plate_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        10.0,
+        3.473641
+      ],
+      "half_extent_world_m": [
+        0.09,
+        0.09,
+        0.01
+      ],
+      "swept_center_world_m": [
+        0.0,
+        10.0,
+        3.473641
+      ],
+      "swept_half_extent_world_m": [
+        0.09,
+        0.09,
+        0.01
+      ]
+    },
+    {
+      "name": "backsight/roof_hanger_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        10.0,
+        3.2568205
+      ],
+      "half_extent_world_m": [
+        0.012,
+        0.012,
+        0.20682050000000007
+      ],
+      "swept_center_world_m": [
+        0.0,
+        10.0,
+        3.2568205
+      ],
+      "swept_half_extent_world_m": [
+        0.012,
+        0.012,
+        0.20682050000000007
+      ]
+    },
+    {
+      "name": "backsight/gph1_back_collision",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        9.975,
+        3.0
+      ],
+      "half_extent_world_m": [
+        0.04,
+        0.0075,
+        0.04
+      ],
+      "swept_center_world_m": [
+        0.0,
+        9.975,
+        3.0
+      ],
+      "swept_half_extent_world_m": [
+        0.04,
+        0.0075,
+        0.04
+      ]
+    },
+    {
+      "name": "backsight/roof_plate_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        10.0,
+        3.473641
+      ],
+      "half_extent_world_m": [
+        0.09,
+        0.09,
+        0.01
+      ],
+      "swept_center_world_m": [
+        0.0,
+        10.0,
+        3.473641
+      ],
+      "swept_half_extent_world_m": [
+        0.09,
+        0.09,
+        0.01
+      ]
+    },
+    {
+      "name": "backsight/roof_hanger_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        10.0,
+        3.2568205
+      ],
+      "half_extent_world_m": [
+        0.012,
+        0.012,
+        0.20682050000000007
+      ],
+      "swept_center_world_m": [
+        0.0,
+        10.0,
+        3.2568205
+      ],
+      "swept_half_extent_world_m": [
+        0.012,
+        0.012,
+        0.20682050000000007
+      ]
+    },
+    {
+      "name": "backsight/gph1_back_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        9.975,
+        3.0
+      ],
+      "half_extent_world_m": [
+        0.04,
+        0.0075,
+        0.04
+      ],
+      "swept_center_world_m": [
+        0.0,
+        9.975,
+        3.0
+      ],
+      "swept_half_extent_world_m": [
+        0.04,
+        0.0075,
+        0.04
+      ]
+    },
+    {
+      "name": "backsight/gph1_target_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        10.0,
+        3.0
+      ],
+      "half_extent_world_m": [
+        0.065,
+        0.012500000000000004,
+        0.065
+      ],
+      "swept_center_world_m": [
+        0.0,
+        10.0,
+        3.0
+      ],
+      "swept_half_extent_world_m": [
+        0.065,
+        0.012500000000000004,
+        0.065
+      ]
+    },
+    {
+      "name": "backsight/gpr1_glass_visual",
+      "wall_triangles": 0,
+      "initial_center_world_m": [
+        0.0,
+        10.014,
+        3.0
+      ],
+      "half_extent_world_m": [
+        0.032,
+        0.002000000000000002,
+        0.032
+      ],
+      "swept_center_world_m": [
+        0.0,
+        10.014,
+        3.0
+      ],
+      "swept_half_extent_world_m": [
+        0.032,
+        0.002000000000000002,
+        0.032
+      ]
+    }
+  ],
+  "interferences": [],
+  "visibility": [
+    {
+      "travel_m": 0.0,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.0,
+      "target": "prism_optical_center",
+      "range_m": 22.28206455874321,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.0,
+      "target": "prism_front_optical_center",
+      "range_m": 23.487473278324348,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.05,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.05,
+      "target": "prism_optical_center",
+      "range_m": 22.331880820925047,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.05,
+      "target": "prism_front_optical_center",
+      "range_m": 23.537287460538018,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.1,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.1,
+      "target": "prism_optical_center",
+      "range_m": 22.38169790252741,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.1,
+      "target": "prism_front_optical_center",
+      "range_m": 23.587102429081874,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.15000000000000002,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.15000000000000002,
+      "target": "prism_optical_center",
+      "range_m": 22.43151579809087,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.15000000000000002,
+      "target": "prism_front_optical_center",
+      "range_m": 23.636918178984345,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.2,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.2,
+      "target": "prism_optical_center",
+      "range_m": 22.481334502204273,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.2,
+      "target": "prism_front_optical_center",
+      "range_m": 23.686734705315555,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.25,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.25,
+      "target": "prism_optical_center",
+      "range_m": 22.531154009504263,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.25,
+      "target": "prism_front_optical_center",
+      "range_m": 23.73655200318699,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.30000000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.30000000000000004,
+      "target": "prism_optical_center",
+      "range_m": 22.580974314674734,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.30000000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 23.78637006775099,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.35000000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.35000000000000003,
+      "target": "prism_optical_center",
+      "range_m": 22.630795412446286,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.35000000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 23.836188894200347,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.4,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.4,
+      "target": "prism_optical_center",
+      "range_m": 22.68061729759577,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.4,
+      "target": "prism_front_optical_center",
+      "range_m": 23.886008477767913,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.45,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.45,
+      "target": "prism_optical_center",
+      "range_m": 22.730439964945692,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.45,
+      "target": "prism_front_optical_center",
+      "range_m": 23.935828813726097,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.5,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.5,
+      "target": "prism_optical_center",
+      "range_m": 22.78026340936382,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.5,
+      "target": "prism_front_optical_center",
+      "range_m": 23.98564989738657,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.55,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.55,
+      "target": "prism_optical_center",
+      "range_m": 22.83008762576263,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.55,
+      "target": "prism_front_optical_center",
+      "range_m": 24.035471724099782,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.6000000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.6000000000000001,
+      "target": "prism_optical_center",
+      "range_m": 22.879912609098835,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.6000000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 24.085294289254595,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.65,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.65,
+      "target": "prism_optical_center",
+      "range_m": 22.929738354372915,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.65,
+      "target": "prism_front_optical_center",
+      "range_m": 24.135117588277886,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.7000000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.7000000000000001,
+      "target": "prism_optical_center",
+      "range_m": 22.979564856628603,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.7000000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 24.18494161663411,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.75,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.75,
+      "target": "prism_optical_center",
+      "range_m": 23.029392110952475,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.75,
+      "target": "prism_front_optical_center",
+      "range_m": 24.23476636982499,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.8,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.8,
+      "target": "prism_optical_center",
+      "range_m": 23.07922011247347,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.8,
+      "target": "prism_front_optical_center",
+      "range_m": 24.284591843389094,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.8500000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.8500000000000001,
+      "target": "prism_optical_center",
+      "range_m": 23.129048856362424,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.8500000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 24.334418032901464,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.9,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.9,
+      "target": "prism_optical_center",
+      "range_m": 23.17887833783163,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.9,
+      "target": "prism_front_optical_center",
+      "range_m": 24.38424493397326,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.9500000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.9500000000000001,
+      "target": "prism_optical_center",
+      "range_m": 23.228708552134364,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 0.9500000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 24.434072542251332,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.0,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.0,
+      "target": "prism_optical_center",
+      "range_m": 23.27853949456452,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.0,
+      "target": "prism_front_optical_center",
+      "range_m": 24.48390085341795,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.05,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.05,
+      "target": "prism_optical_center",
+      "range_m": 23.3283711604561,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.05,
+      "target": "prism_front_optical_center",
+      "range_m": 24.533729863190395,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.1,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.1,
+      "target": "prism_optical_center",
+      "range_m": 23.37820354518285,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.1,
+      "target": "prism_front_optical_center",
+      "range_m": 24.583559567320595,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.1500000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.1500000000000001,
+      "target": "prism_optical_center",
+      "range_m": 23.428036644157796,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.1500000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 24.633389961594823,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.2000000000000002,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.2000000000000002,
+      "target": "prism_optical_center",
+      "range_m": 23.477870452832818,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.2000000000000002,
+      "target": "prism_front_optical_center",
+      "range_m": 24.683221041833264,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.25,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.25,
+      "target": "prism_optical_center",
+      "range_m": 23.527704966698305,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.25,
+      "target": "prism_front_optical_center",
+      "range_m": 24.733052803889784,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.3,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.3,
+      "target": "prism_optical_center",
+      "range_m": 23.577540181282693,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.3,
+      "target": "prism_front_optical_center",
+      "range_m": 24.782885243651517,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.35,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.35,
+      "target": "prism_optical_center",
+      "range_m": 23.627376092152083,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.35,
+      "target": "prism_front_optical_center",
+      "range_m": 24.832718357038562,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.4000000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.4000000000000001,
+      "target": "prism_optical_center",
+      "range_m": 23.677212694909855,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.4000000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 24.882552140003657,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.4500000000000002,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.4500000000000002,
+      "target": "prism_optical_center",
+      "range_m": 23.727049985196224,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.4500000000000002,
+      "target": "prism_front_optical_center",
+      "range_m": 24.932386588531802,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.5,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.5,
+      "target": "prism_optical_center",
+      "range_m": 23.776887958687954,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.5,
+      "target": "prism_front_optical_center",
+      "range_m": 24.98222169864002,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.55,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.55,
+      "target": "prism_optical_center",
+      "range_m": 23.826726611097882,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.55,
+      "target": "prism_front_optical_center",
+      "range_m": 25.032057466376994,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.6,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.6,
+      "target": "prism_optical_center",
+      "range_m": 23.876565938174608,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.6,
+      "target": "prism_front_optical_center",
+      "range_m": 25.081893887822744,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.6500000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.6500000000000001,
+      "target": "prism_optical_center",
+      "range_m": 23.926405935702096,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.6500000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 25.131730959088365,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.7000000000000002,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.7000000000000002,
+      "target": "prism_optical_center",
+      "range_m": 23.97624659949927,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.7000000000000002,
+      "target": "prism_front_optical_center",
+      "range_m": 25.181568676315628,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.75,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.75,
+      "target": "prism_optical_center",
+      "range_m": 24.026087925419738,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.75,
+      "target": "prism_front_optical_center",
+      "range_m": 25.231407035676792,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.8,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.8,
+      "target": "prism_optical_center",
+      "range_m": 24.075929909351373,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.8,
+      "target": "prism_front_optical_center",
+      "range_m": 25.28124603337423,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.85,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.85,
+      "target": "prism_optical_center",
+      "range_m": 24.125772547215973,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.85,
+      "target": "prism_front_optical_center",
+      "range_m": 25.331085665640153,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.9000000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.9000000000000001,
+      "target": "prism_optical_center",
+      "range_m": 24.175615834968927,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.9000000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 25.38092592873634,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.9500000000000002,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.9500000000000002,
+      "target": "prism_optical_center",
+      "range_m": 24.225459768598828,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 1.9500000000000002,
+      "target": "prism_front_optical_center",
+      "range_m": 25.430766818953778,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.0,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.0,
+      "target": "prism_optical_center",
+      "range_m": 24.275304344127182,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.0,
+      "target": "prism_front_optical_center",
+      "range_m": 25.480608332612476,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.0500000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.0500000000000003,
+      "target": "prism_optical_center",
+      "range_m": 24.325149557608068,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.0500000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 25.53045046606111,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.1,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.1,
+      "target": "prism_optical_center",
+      "range_m": 24.37499540512777,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.1,
+      "target": "prism_front_optical_center",
+      "range_m": 25.58029321567679,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.15,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.15,
+      "target": "prism_optical_center",
+      "range_m": 24.42484188280449,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.15,
+      "target": "prism_front_optical_center",
+      "range_m": 25.63013657786475,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.2,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.2,
+      "target": "prism_optical_center",
+      "range_m": 24.474688986787967,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.2,
+      "target": "prism_front_optical_center",
+      "range_m": 25.67998054905806,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.25,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.25,
+      "target": "prism_optical_center",
+      "range_m": 24.524536713259234,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.25,
+      "target": "prism_front_optical_center",
+      "range_m": 25.729825125717436,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.3000000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.3000000000000003,
+      "target": "prism_optical_center",
+      "range_m": 24.574385058430252,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.3000000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 25.779670304330892,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.35,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.35,
+      "target": "prism_optical_center",
+      "range_m": 24.6242340185436,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.35,
+      "target": "prism_front_optical_center",
+      "range_m": 25.829516081413527,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.4000000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.4000000000000004,
+      "target": "prism_optical_center",
+      "range_m": 24.674083589872197,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.4000000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 25.879362453507245,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.45,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.45,
+      "target": "prism_optical_center",
+      "range_m": 24.72393376871893,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.45,
+      "target": "prism_front_optical_center",
+      "range_m": 25.92920941718047,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.5,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.5,
+      "target": "prism_optical_center",
+      "range_m": 24.773784551416444,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.5,
+      "target": "prism_front_optical_center",
+      "range_m": 25.979056969027962,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.5500000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.5500000000000003,
+      "target": "prism_optical_center",
+      "range_m": 24.823635934326784,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.5500000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 26.028905105670507,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.6,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.6,
+      "target": "prism_optical_center",
+      "range_m": 24.87348791384111,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.6,
+      "target": "prism_front_optical_center",
+      "range_m": 26.078753823754692,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.6500000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.6500000000000004,
+      "target": "prism_optical_center",
+      "range_m": 24.923340486379438,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.6500000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 26.128603119952675,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.7,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.7,
+      "target": "prism_optical_center",
+      "range_m": 24.973193648390275,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.7,
+      "target": "prism_front_optical_center",
+      "range_m": 26.17845299096187,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.75,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.75,
+      "target": "prism_optical_center",
+      "range_m": 25.02304739635043,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.75,
+      "target": "prism_front_optical_center",
+      "range_m": 26.228303433504813,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.8000000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.8000000000000003,
+      "target": "prism_optical_center",
+      "range_m": 25.072901726764695,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.8000000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 26.27815444432885,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.85,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.85,
+      "target": "prism_optical_center",
+      "range_m": 25.122756636165544,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.85,
+      "target": "prism_front_optical_center",
+      "range_m": 26.328006020205937,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.9000000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.9000000000000004,
+      "target": "prism_optical_center",
+      "range_m": 25.172612121112905,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.9000000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 26.377858157932394,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.95,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.95,
+      "target": "prism_optical_center",
+      "range_m": 25.22246817819383,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 2.95,
+      "target": "prism_front_optical_center",
+      "range_m": 26.42771085432865,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.0,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.0,
+      "target": "prism_optical_center",
+      "range_m": 25.272324804022286,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.0,
+      "target": "prism_front_optical_center",
+      "range_m": 26.477564106239083,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.0500000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.0500000000000003,
+      "target": "prism_optical_center",
+      "range_m": 25.32218199523888,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.0500000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 26.527417910531742,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.1,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.1,
+      "target": "prism_optical_center",
+      "range_m": 25.37203974851056,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.1,
+      "target": "prism_front_optical_center",
+      "range_m": 26.577272264098134,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.1500000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.1500000000000004,
+      "target": "prism_optical_center",
+      "range_m": 25.42189806053042,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.1500000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 26.627127163853043,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.2,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.2,
+      "target": "prism_optical_center",
+      "range_m": 25.47175692801736,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.2,
+      "target": "prism_front_optical_center",
+      "range_m": 26.676982606734224,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.25,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.25,
+      "target": "prism_optical_center",
+      "range_m": 25.521616347715913,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.25,
+      "target": "prism_front_optical_center",
+      "range_m": 26.726838589702304,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.3000000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.3000000000000003,
+      "target": "prism_optical_center",
+      "range_m": 25.57147631639597,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.3000000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 26.776695109740487,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.35,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.35,
+      "target": "prism_optical_center",
+      "range_m": 25.62133683085252,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.35,
+      "target": "prism_front_optical_center",
+      "range_m": 26.826552163854377,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.4000000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.4000000000000004,
+      "target": "prism_optical_center",
+      "range_m": 25.671197887905436,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.4000000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 26.87640974907178,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.45,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.45,
+      "target": "prism_optical_center",
+      "range_m": 25.721059484399166,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.45,
+      "target": "prism_front_optical_center",
+      "range_m": 26.926267862442437,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.5,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.5,
+      "target": "prism_optical_center",
+      "range_m": 25.770921617202596,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.5,
+      "target": "prism_front_optical_center",
+      "range_m": 26.97612650103792,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.5500000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.5500000000000003,
+      "target": "prism_optical_center",
+      "range_m": 25.82078428320875,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.5500000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 27.025985661951353,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.6,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.6,
+      "target": "prism_optical_center",
+      "range_m": 25.870647479334565,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.6,
+      "target": "prism_front_optical_center",
+      "range_m": 27.075845342297256,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.6500000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.6500000000000004,
+      "target": "prism_optical_center",
+      "range_m": 25.920511202520686,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.6500000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 27.12570553921134,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.7,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.7,
+      "target": "prism_optical_center",
+      "range_m": 25.970375449731186,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.7,
+      "target": "prism_front_optical_center",
+      "range_m": 27.17556624985026,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.75,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.75,
+      "target": "prism_optical_center",
+      "range_m": 26.02024021795341,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.75,
+      "target": "prism_front_optical_center",
+      "range_m": 27.225427471391523,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.8000000000000003,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.8000000000000003,
+      "target": "prism_optical_center",
+      "range_m": 26.070105504197716,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.8000000000000003,
+      "target": "prism_front_optical_center",
+      "range_m": 27.275289201033235,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.85,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.85,
+      "target": "prism_optical_center",
+      "range_m": 26.119971305497252,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.85,
+      "target": "prism_front_optical_center",
+      "range_m": 27.32515143599391,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.9000000000000004,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.9000000000000004,
+      "target": "prism_optical_center",
+      "range_m": 26.169837618907774,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.9000000000000004,
+      "target": "prism_front_optical_center",
+      "range_m": 27.375014173512323,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.95,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.95,
+      "target": "prism_optical_center",
+      "range_m": 26.21970444150735,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 3.95,
+      "target": "prism_front_optical_center",
+      "range_m": 27.424877410847262,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.0,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.0,
+      "target": "prism_optical_center",
+      "range_m": 26.26957177039626,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.0,
+      "target": "prism_front_optical_center",
+      "range_m": 27.474741145277427,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.05,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.05,
+      "target": "prism_optical_center",
+      "range_m": 26.31943960269671,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.05,
+      "target": "prism_front_optical_center",
+      "range_m": 27.524605374101192,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.1000000000000005,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.1000000000000005,
+      "target": "prism_optical_center",
+      "range_m": 26.369307935552648,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.1000000000000005,
+      "target": "prism_front_optical_center",
+      "range_m": 27.574470094636453,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.15,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.15,
+      "target": "prism_optical_center",
+      "range_m": 26.41917676612957,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.15,
+      "target": "prism_front_optical_center",
+      "range_m": 27.624335304220455,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.2,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.2,
+      "target": "prism_optical_center",
+      "range_m": 26.469046091614263,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.2,
+      "target": "prism_front_optical_center",
+      "range_m": 27.67420100020957,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.25,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.25,
+      "target": "prism_optical_center",
+      "range_m": 26.518915909214694,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.25,
+      "target": "prism_front_optical_center",
+      "range_m": 27.724067179979208,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.3,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.3,
+      "target": "prism_optical_center",
+      "range_m": 26.568786216159744,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.3,
+      "target": "prism_front_optical_center",
+      "range_m": 27.773933840923583,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.3500000000000005,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.3500000000000005,
+      "target": "prism_optical_center",
+      "range_m": 26.61865700969904,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.3500000000000005,
+      "target": "prism_front_optical_center",
+      "range_m": 27.823800980455562,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.4,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.4,
+      "target": "prism_optical_center",
+      "range_m": 26.668528287102767,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.4,
+      "target": "prism_front_optical_center",
+      "range_m": 27.873668596006528,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.45,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.45,
+      "target": "prism_optical_center",
+      "range_m": 26.718400045661422,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.45,
+      "target": "prism_front_optical_center",
+      "range_m": 27.92353668502614,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.5,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.5,
+      "target": "prism_optical_center",
+      "range_m": 26.76827228268571,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.5,
+      "target": "prism_front_optical_center",
+      "range_m": 27.97340524498225,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.55,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.55,
+      "target": "prism_optical_center",
+      "range_m": 26.81814499550631,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.55,
+      "target": "prism_front_optical_center",
+      "range_m": 28.02327427336071,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.6000000000000005,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.6000000000000005,
+      "target": "prism_optical_center",
+      "range_m": 26.868018181473673,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.6000000000000005,
+      "target": "prism_front_optical_center",
+      "range_m": 28.07314376766521,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.65,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.65,
+      "target": "prism_optical_center",
+      "range_m": 26.9178918379579,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.65,
+      "target": "prism_front_optical_center",
+      "range_m": 28.123013725417138,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.7,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.7,
+      "target": "prism_optical_center",
+      "range_m": 26.967765962348462,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.7,
+      "target": "prism_front_optical_center",
+      "range_m": 28.17288414415536,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.75,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.75,
+      "target": "prism_optical_center",
+      "range_m": 27.017640552054136,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.75,
+      "target": "prism_front_optical_center",
+      "range_m": 28.222755021436168,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.800000000000001,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.800000000000001,
+      "target": "prism_optical_center",
+      "range_m": 27.067515604502752,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.800000000000001,
+      "target": "prism_front_optical_center",
+      "range_m": 28.272626354833047,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.8500000000000005,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.8500000000000005,
+      "target": "prism_optical_center",
+      "range_m": 27.117391117141043,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.8500000000000005,
+      "target": "prism_front_optical_center",
+      "range_m": 28.322498141936563,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.9,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.9,
+      "target": "prism_optical_center",
+      "range_m": 27.167267087434475,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.9,
+      "target": "prism_front_optical_center",
+      "range_m": 28.372370380354205,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.95,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.95,
+      "target": "prism_optical_center",
+      "range_m": 27.217143512867036,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 4.95,
+      "target": "prism_front_optical_center",
+      "range_m": 28.422243067710202,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 5.0,
+      "target": "backsight",
+      "range_m": 50.04418048085112,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 5.0,
+      "target": "prism_optical_center",
+      "range_m": 27.267020390941145,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    },
+    {
+      "travel_m": 5.0,
+      "target": "prism_front_optical_center",
+      "range_m": 28.47211620164543,
+      "wall_hit_m": null,
+      "blocked_by": [],
+      "clear": true
+    }
+  ],
+  "scope": "实际SDF全部设备视觉/碰撞包围盒与真实巷道三角网格；Y=85至90米连续直线扫掠；通视每5厘米采样，共303条光路",
+  "limitations": [
+    "圆柱/分面外观用保守包围盒；通过为保守净空结论，失败需精查",
+    "同一刚体内原有设备装配接合不作为非法干涉；新增传感器链接与机身仍检查",
+    "光学源自身镜筒与目标玻璃作为光学端点豁免；支架、另一棱镜均参与遮挡",
+    "通视为离散5厘米位置检查，不声称任意姿态或未采样运动的证明",
+    "GUD90E外观尺寸为假设，本次不新增其测量仿真或双棱镜位姿算法"
+  ]
+}

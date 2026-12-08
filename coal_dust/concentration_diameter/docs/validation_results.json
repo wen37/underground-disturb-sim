@@ -1,0 +1,50 @@
+[
+  {
+    "command": [
+      ".venv/bin/python",
+      "main.py",
+      "--design-only"
+    ],
+    "expected_exit": 0,
+    "actual_exit": 0,
+    "stdout": "设计表：configs/experiment_matrix.csv；docs/experiment_matrix.md和.png\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "expected_exit": 0,
+    "actual_exit": 0,
+    "stdout": "",
+    "stderr": "test_design (test_physics.PhysicsTests)\n核对指定矩阵数值及笛卡尔积；无输入；返回无。 ... ok\ntest_nonabsorbing_and_medium (test_physics.PhysicsTests)\n验证无吸收能量守恒及介质变换；无输入；返回无。 ... ok\ntest_reference (test_physics.PhysicsTests)\n核对Wiscombe官方算例；无输入；返回无。 ... ok\ntest_units_and_limits (test_physics.PhysicsTests)\n核对解析结果与零值极限；无输入；返回无。 ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "main.py",
+      "--test-mode",
+      "--fit"
+    ],
+    "expected_exit": 0,
+    "actual_exit": 0,
+    "stdout": "/home/ll/cave_eval_ws/coal_dust/tests/output/20261126T073912Z_c94202a4\n",
+    "stderr": "/home/ll/cave_eval_ws/coal_dust/visualization/plots.py:25: UserWarning: Glyph 8315 (\\N{SUPERSCRIPT MINUS}) missing from font(s) Microsoft YaHei.\n  fig.tight_layout()\n/home/ll/cave_eval_ws/coal_dust/visualization/plots.py:26: UserWarning: Glyph 8315 (\\N{SUPERSCRIPT MINUS}) missing from font(s) Microsoft YaHei.\n  fig.savefig(path, dpi=180, bbox_inches='tight')\n"
+  },
+  {
+    "command": [
+      ".venv/bin/python",
+      "main.py"
+    ],
+    "expected_exit": 2,
+    "actual_exit": 2,
+    "stdout": "",
+    "stderr": "正式实验未运行；待确认参数：wavelength_nm, particle_density_kg_m3, refractive_index_real, refractive_index_k\n"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "pdf": "runs/20261126T090421Z_7fb114c4/reports/20261126T090534Z_e21a20/rmse_R40.pdf",
+  "auditable": true,
+  "minimum_required_pt": 5.0,
+  "minimum_found_pt": 10.0,
+  "text_run_count": 3,
+  "below_minimum_count": 0,
+  "below_minimum": [],
+  "warnings": []
+}

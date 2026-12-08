@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="252.792pt" viewBox="0 0 628.2 252.792" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-13T21:09:42.561964</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 252.792 
+L 628.2 252.792 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <g id="patch_2">
+     <path d="M 46.58 138.801209 
+L 90.58 138.801209 
+Q 97.73 138.801209 97.73 131.651209 
+L 97.73 106.837271 
+Q 97.73 99.687271 90.58 99.687271 
+L 46.58 99.687271 
+Q 39.43 99.687271 39.43 106.837271 
+L 39.43 131.651209 
+Q 39.43 138.801209 46.58 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(46.58 115.630396)">输入检查</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(46.58 128.916677)">单位与域</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_3">
+     <path d="M 163.044219 138.833177 
+L 219.635781 138.833177 
+Q 226.785781 138.833177 226.785781 131.683177 
+L 226.785781 106.805302 
+Q 226.785781 99.655302 219.635781 99.655302 
+L 163.044219 99.655302 
+Q 155.894219 99.655302 155.894219 106.805302 
+L 155.894219 131.683177 
+Q 155.894219 138.833177 163.044219 138.833177 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(169.34 115.598427)">路径积分</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(163.044219 128.948646)">τ＝2α∫Cds</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 122.753544 119.24424 
+Q 129.960478 119.24424 135.490361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 131.090361 117.04424 
+L 135.490361 119.24424 
+L 131.090361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_5">
+     <path d="M 285.335859 138.801209 
+L 342.864141 138.801209 
+Q 350.014141 138.801209 350.014141 131.651209 
+L 350.014141 106.837271 
+Q 350.014141 99.687271 342.864141 99.687271 
+L 285.335859 99.687271 
+Q 278.185859 99.687271 278.185859 106.837271 
+L 278.185859 131.651209 
+Q 278.185859 138.801209 285.335859 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(292.1 115.630396)">相对透射</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(285.335859 128.916677)">T＝exp(−τ)</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 245.513544 119.24424 
+Q 252.720478 119.24424 258.250361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 253.850361 117.04424 
+L 258.250361 119.24424 
+L 253.850361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 409.432188 138.801209 
+L 464.287813 138.801209 
+Q 471.437813 138.801209 471.437813 131.651209 
+L 471.437813 106.837271 
+Q 471.437813 99.687271 464.287813 99.687271 
+L 409.432188 99.687271 
+Q 402.282188 99.687271 402.282188 106.837271 
+L 402.282188 131.651209 
+Q 402.282188 138.801209 409.432188 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(414.86 115.630396)">阈值判断</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(409.432188 128.916677)">T＜0.8失效</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 368.273544 119.24424 
+Q 375.480478 119.24424 381.010361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 376.610361 117.04424 
+L 381.010361 119.24424 
+L 376.610361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <g id="patch_9">
+     <path d="M 537.62 138.801209 
+L 581.62 138.801209 
+Q 588.77 138.801209 588.77 131.651209 
+L 588.77 106.837271 
+Q 588.77 99.687271 581.62 99.687271 
+L 537.62 99.687271 
+Q 530.47 99.687271 530.47 106.837271 
+L 530.47 131.651209 
+Q 530.47 138.801209 537.62 138.801209 
+z
+" style="fill: #e6eff4; stroke: #44758c; stroke-linejoin: miter"/>
+    </g>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(537.62 115.630396)">有效距离</text>
+    <text style="font: 11px 'Microsoft YaHei'" transform="translate(537.62 128.916677)">或无回波</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 491.033544 119.24424 
+Q 498.240478 119.24424 503.770361 119.24424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 499.370361 117.04424 
+L 503.770361 119.24424 
+L 499.370361 121.44424 
+" style="fill: none; stroke: #44758c; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font: 700 18px 'Microsoft YaHei'; text-anchor: middle" x="314.1" y="31.0392" transform="rotate(-0, 314.1, 31.0392)">扰动算法｜示意图</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #555555; font: 11px 'Microsoft YaHei'; text-anchor: middle" x="314.1" y="215.43462" transform="rotate(-0, 314.1, 215.43462)">0.8为工程stress阈值；bias＝0、sigma＝0表示未加入未标定距离机制。</text>
+   </g>
+  </g>
+ </g>
+</svg>

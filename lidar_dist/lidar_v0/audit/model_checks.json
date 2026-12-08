@@ -1,0 +1,92 @@
+{
+  "mock_cases": 32,
+  "mock_passed": true,
+  "invalid_cases": 7,
+  "invalid_rejected": true,
+  "model_name": "fixed_bias_mock",
+  "model_version": "mock-fixed-bias-v1",
+  "concentration_changes_output": false,
+  "paper_threshold_ratio": 0.06200466200466201,
+  "paper_parameters": [
+    {
+      "group_um": "<20",
+      "k_at_100": 0.100946,
+      "cutoff_path_m_at_100": 27.545627305064546,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 1.00001,
+      "negative_k_below_mg_m3": 0.0,
+      "index_derivative_at_zero": 4.084399999999999e-07,
+      "turning_concentration": -70.68881966078227
+    },
+    {
+      "group_um": "20-45",
+      "k_at_100": 0.1515,
+      "cutoff_path_m_at_100": 18.353933293313833,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 0.99998,
+      "negative_k_below_mg_m3": 0.0,
+      "index_derivative_at_zero": 7.810999999999999e-07,
+      "turning_concentration": -155.16487882399682
+    },
+    {
+      "group_um": "45-60",
+      "k_at_100": 0.192,
+      "cutoff_path_m_at_100": 14.482400489255445,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 1.0,
+      "negative_k_below_mg_m3": 0.0,
+      "index_derivative_at_zero": 6.2578e-07,
+      "turning_concentration": -46.047093451066964
+    },
+    {
+      "group_um": "60-90",
+      "k_at_100": 0.2432,
+      "cutoff_path_m_at_100": 11.433474070464825,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 0.99998,
+      "negative_k_below_mg_m3": 3.492063492063492,
+      "index_derivative_at_zero": 9.9547e-07,
+      "turning_concentration": -46.288012647633224
+    },
+    {
+      "group_um": "90-125",
+      "k_at_100": 0.3428,
+      "cutoff_path_m_at_100": 8.11149619001472,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 1.00002,
+      "negative_k_below_mg_m3": 0.05830903790087464,
+      "index_derivative_at_zero": 3.6309999999999996e-07,
+      "turning_concentration": -8.728785037742199
+    },
+    {
+      "group_um": "125-150",
+      "k_at_100": 0.3926,
+      "cutoff_path_m_at_100": 7.082579964179943,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 1.00001,
+      "negative_k_below_mg_m3": 0.0,
+      "index_derivative_at_zero": -9.27828e-06,
+      "turning_concentration": 2.12172934703566
+    },
+    {
+      "group_um": "150-180",
+      "k_at_100": 0.47430000000000005,
+      "cutoff_path_m_at_100": 5.862578313171085,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 0.99999,
+      "negative_k_below_mg_m3": 0.0,
+      "index_derivative_at_zero": 3.7076999999999997e-06,
+      "turning_concentration": -472.8003060443764
+    },
+    {
+      "group_um": "212-250",
+      "k_at_100": 2.1897,
+      "cutoff_path_m_at_100": 1.2698638598607321,
+      "threshold_residual": 6.938893903907228e-18,
+      "zero_concentration_index": 0.99998,
+      "negative_k_below_mg_m3": 0.0,
+      "index_derivative_at_zero": 2.6820199999999998e-05,
+      "turning_concentration": 102.49235707734637
+    }
+  ]
+}

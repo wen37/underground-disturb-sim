@@ -1,0 +1,14 @@
+{
+  "run": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060752Z_0c1c0505",
+  "report": "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/chapter3_reproduction/runs/20261202T060752Z_0c1c0505/reports/20261202T060804Z_282bf1",
+  "snapshot_hashes_verified": 112,
+  "e2_rows": 48,
+  "fit_attempts": 64,
+  "failed_attempts": 0,
+  "current_input_access_blocked_during_report": true,
+  "corrupt_snapshot_rejected": true,
+  "report_preserves_original_hashes": true,
+  "protected_files_unchanged": 1341,
+  "unit_test_log": "docs/unit_tests.log",
+  "visual_review": "PENDING"
+}

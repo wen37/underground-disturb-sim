@@ -1,0 +1,12 @@
+{
+  "report_code_sha256": "4475c9b267fa2ce6cf8b5a3adcfbc06ed712114897d269954f3e4b5a69764d47",
+  "input_run": "20261202T060743Z_60e78494",
+  "input_manifest_sha256": "c05286b8fe204f0bf01e7610947cf2e471444d247e6f301544e322e828a6ea58",
+  "verified_files": 94,
+  "figures": [
+    "E1_beta.png",
+    "E1_transmittance.png",
+    "E1_cutoff.png"
+  ],
+  "uses_current_configuration": false
+}

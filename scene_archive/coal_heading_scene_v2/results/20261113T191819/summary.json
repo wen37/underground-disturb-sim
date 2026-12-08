@@ -1,0 +1,114 @@
+{
+  "mode": "motion",
+  "frames": 620,
+  "scan_hz_sim_time": 39.987080103359176,
+  "all_beam_count_1081": true,
+  "max_center_error_m": 0.001000201416012203,
+  "max_pose_time_offset_s": 0.004999999999999005,
+  "dropped_unaligned_frames": 0,
+  "valid_beams_checked": 670220,
+  "invalid_beams_preserved": 0,
+  "baseline_failures": 0,
+  "mock_failures": 0,
+  "csv_rows": 167555,
+  "csv_record_hz": 10,
+  "processed_scan_hz": 40,
+  "work_modes": [
+    "CUTTING_SIMULATED",
+    "IDLE",
+    "TRAVEL"
+  ],
+  "body_start_y_m": 68.0,
+  "body_end_y_m": 70.0,
+  "station_fixed": true,
+  "tf_map_lookup": {
+    "world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "station_link": [
+      0.0,
+      57.1,
+      0.134
+    ],
+    "lidar_link": [
+      0.0,
+      57.1,
+      1.9340000000000002
+    ],
+    "roadheader_base_link": [
+      0.0,
+      70.0,
+      1.349
+    ],
+    "target_link": [
+      0.0,
+      64.1,
+      1.934
+    ]
+  },
+  "command_failures": [],
+  "truth_definition": "Noise-free Gazebo ray first-return is per-beam truth; center ray independently checked analytically; Gazebo P3D native simulation timestamp, nearest pose sample within25ms; map and world identity.",
+  "dust_basis": "USER_DEFINED_TEST_SCENARIO_NOT_FIELD_CALIBRATED",
+  "warmup": {
+    "frames": 81,
+    "first_stamp_s": 7.1,
+    "formal_start_s": 9.1,
+    "gaps": [],
+    "stable_required_sim_s": 2.0
+  },
+  "formal_received_frames": 620,
+  "formal_interval_jitter_count": 9,
+  "formal_interval_jitter": [
+    {
+      "stamp_s": 13.018,
+      "delta_s": 0.04300000000000104
+    },
+    {
+      "stamp_s": 13.037,
+      "delta_s": 0.019000000000000128
+    },
+    {
+      "stamp_s": 13.056,
+      "delta_s": 0.01899999999999835
+    },
+    {
+      "stamp_s": 13.11,
+      "delta_s": 0.028999999999999915
+    },
+    {
+      "stamp_s": 13.13,
+      "delta_s": 0.02000000000000135
+    },
+    {
+      "stamp_s": 13.16,
+      "delta_s": 0.02999999999999936
+    },
+    {
+      "stamp_s": 13.18,
+      "delta_s": 0.019999999999999574
+    },
+    {
+      "stamp_s": 13.21,
+      "delta_s": 0.030000000000001137
+    },
+    {
+      "stamp_s": 13.256,
+      "delta_s": 0.02200000000000024
+    }
+  ],
+  "max_pending_frames": 9,
+  "processing_wall_ms_max": 15.37485999870114,
+  "processing_wall_ms_mean": 7.835391593224841,
+  "expected_frames": 621,
+  "failure_reason": null,
+  "passed": true,
+  "expected_frame_count_range": [
+    620,
+    621
+  ],
+  "source_long_gap_count": 0,
+  "missing_expected_frames": 0,
+  "failed_checks": []
+}

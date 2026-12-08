@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "cases": 30,
+  "raw_bins": 31500,
+  "mass_max_error": 0,
+  "first_converged": {
+    "50": 400,
+    "60": 400,
+    "70": 400,
+    "80": 400,
+    "90": 400
+  },
+  "recommended": 400,
+  "report_tables_match": true
+}

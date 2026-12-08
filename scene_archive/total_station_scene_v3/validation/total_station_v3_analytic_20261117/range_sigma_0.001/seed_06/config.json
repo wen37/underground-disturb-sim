@@ -1,0 +1,42 @@
+{
+  "schema": "total-station-2d-v1",
+  "instrument": "generic_research_model_not_device_certification",
+  "parameter_basis": "研究设定；文献提供量级参考，不等同厂家规格",
+  "station_xyz_m": [
+    0,
+    5,
+    1.8
+  ],
+  "station_yaw_rad": 0,
+  "prism_offset_m": [
+    0,
+    -5.9,
+    0.585
+  ],
+  "body_z_m": 1.349,
+  "known_body_yaw_rad": 0,
+  "sample_hz": 2,
+  "range_sigma_m": 0.001,
+  "range_ppm": 0,
+  "angle_sigma_arcsec": 2,
+  "station_est_error_xyz_m": [
+    0,
+    0,
+    0
+  ],
+  "station_est_yaw_error_rad": 0,
+  "latency_s": 0,
+  "outage_s": [],
+  "range_limits_m": [
+    0.5,
+    100
+  ],
+  "route_point_xy_m": [
+    0,
+    0
+  ],
+  "route_direction_xy": [
+    0,
+    1
+  ]
+}

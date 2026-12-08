@@ -1,0 +1,26 @@
+{
+  "goal_file": "goal-objective.md",
+  "software_acceptance_complete": true,
+  "upstream_original": "source_evidence.json",
+  "A": "upstream_check.txt",
+  "B_C_E_F_G_H": "audit_summary.json",
+  "D": [
+    "adapter_check.txt",
+    "ros_boundary/summary.json"
+  ],
+  "installed_modules": "installed_adapter_check.txt",
+  "default_launch": "default_launch.json",
+  "GUI": [
+    "gui_final/gui/gui_stream.jsonl",
+    "gui_final/gui/panel_12.png",
+    "gui_final/gui/panel_13.png"
+  ],
+  "clean_exit": "gui_final/process_exit.json",
+  "run_commands": "启动与接口说明.md",
+  "limits": "验收报告.md",
+  "old_versions_protected": "source_evidence.json",
+  "historical_failures_preserved": [
+    "gui_run",
+    "gui_inspection"
+  ]
+}

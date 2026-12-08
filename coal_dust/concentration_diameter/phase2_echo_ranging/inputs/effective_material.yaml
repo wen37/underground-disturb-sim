@@ -1,0 +1,10 @@
+nature: synthetic_test
+wavelength_nm: 600.0
+particle_density_kg_m3: 1000.0
+refractive_index_real: 1.5
+refractive_index_k: 0.1
+sources:
+  wavelength_nm: 600nm为程序测试假设，不代表煤尘实验仪器
+  particle_density_kg_m3: 1000kg/m3为程序测试假设，不代表煤样
+  refractive_index_real: 1.5为程序测试假设，适用本合成600nm案例
+  refractive_index_k: 0.1为程序测试假设，适用本合成600nm案例

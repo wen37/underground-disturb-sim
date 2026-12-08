@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "comparison_cases": 1800,
+  "explicit_defaults_equal_original": true,
+  "independent_sigma_scaling": true,
+  "reference_config": {
+    "seed": 1,
+    "range": true,
+    "angle": true,
+    "tilt": true,
+    "multiplier": 1.0,
+    "range_sigma_m": 0.001,
+    "range_ppm": 1.5,
+    "azimuth_sigma_arcsec": 2.0,
+    "elevation_sigma_arcsec": 2.0,
+    "pitch_sigma_deg": 0.02,
+    "roll_sigma_deg": 0.02
+  }
+}

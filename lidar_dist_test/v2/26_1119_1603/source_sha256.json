@@ -1,0 +1,9 @@
+{
+  "src/coal_heading/scripts/reference_static.py": "e83f788d2cd3723c3e642e72a356bb88bd9f7ccd0402cc419559539d7e0348e9",
+  "src/coal_heading/scripts/dust_run.py": "2f06e57367b7e94d9343985a088b0d53eab5334dba62b8d4d92b8f0c8bad552e",
+  "src/coal_heading/scripts/measurement_gui.py": "d43246c413404b6b97ae6680688fe89e5ebd593cf085b6b35071e14f4def9388",
+  "lidar_dist/lidar_v2/dust_model.py": "7671686ff4e6e3e6fc4685289ef606ff502bf2f8e189a00dd618cf39917556df",
+  "lidar_dist/lidar_v2/test_integration.py": "9ed634ebec232866d23ff2f468a8dd700bffa433a88843df95034f4b04e1f702",
+  "src/coal_heading/src/total_station_sensor.cpp": "722af63a573a2324ae64bc3e036b737bcb37ee1d6fff8bd8bfa62592c9d05b68",
+  "src/coal_heading/scripts/station_solver.py": "aea4e430445cc76a592c09da8e43f4640f55b919036cfcf03ec07ba50a83e32e"
+}

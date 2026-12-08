@@ -1,0 +1,68 @@
+{
+  "group": "G5",
+  "seed": 23,
+  "range": true,
+  "angle": true,
+  "tilt": true,
+  "multiplier": 1.0,
+  "run_id": "G5_seed23",
+  "status": "captured",
+  "domain": 191,
+  "master": "http://127.0.0.1:11401",
+  "solver_subscriptions": [
+    [
+      "/inclinometer/observation",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/total_station/observation",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/total_station/prism2/observation",
+      [
+        "std_msgs/msg/String"
+      ]
+    ]
+  ],
+  "noise_subscriptions": [
+    [
+      "/experiment/ideal/p0",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/experiment/ideal/p1",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/experiment/ideal/p2",
+      [
+        "std_msgs/msg/String"
+      ]
+    ]
+  ],
+  "counts": {
+    "/total_station/raw_observation": 600,
+    "/total_station/prism2/raw_observation": 600,
+    "/total_station/observation": 600,
+    "/total_station/prism2/observation": 600,
+    "/inclinometer/observation": 600,
+    "/body/estimate": 600,
+    "/experiment/noise_diagnostic": 1800,
+    "/experiment/ideal/p0": 600,
+    "/experiment/ideal/p1": 600,
+    "/experiment/ideal/p2": 600,
+    "/ground_truth": 2996,
+    "/prism/truth": 600,
+    "/prism2/truth": 600
+  },
+  "elapsed_wall_s": 19.318437027017353
+}

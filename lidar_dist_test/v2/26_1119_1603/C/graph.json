@@ -1,0 +1,64 @@
+{
+  "/total_station/raw_observation": {
+    "publishers": [
+      "total_station_sensor"
+    ],
+    "subscribers": [
+      "dust_evaluator",
+      "dust_observer"
+    ]
+  },
+  "/total_station/observation": {
+    "publishers": [
+      "dust_observer"
+    ],
+    "subscribers": [
+      "dust_evaluator",
+      "station_solver",
+      "measurement_display"
+    ]
+  },
+  "/dust/diagnostic": {
+    "publishers": [
+      "dust_observer"
+    ],
+    "subscribers": [
+      "dust_evaluator"
+    ]
+  },
+  "/total_station/estimate": {
+    "publishers": [
+      "station_solver"
+    ],
+    "subscribers": [
+      "dust_evaluator",
+      "route_monitor",
+      "measurement_display"
+    ]
+  },
+  "/heading/route_status": {
+    "publishers": [
+      "route_monitor"
+    ],
+    "subscribers": [
+      "dust_evaluator"
+    ]
+  },
+  "/prism/truth": {
+    "publishers": [
+      "prism_truth"
+    ],
+    "subscribers": [
+      "dust_evaluator",
+      "measurement_display"
+    ]
+  },
+  "/ground_truth": {
+    "publishers": [
+      "heading_truth"
+    ],
+    "subscribers": [
+      "dust_evaluator"
+    ]
+  }
+}

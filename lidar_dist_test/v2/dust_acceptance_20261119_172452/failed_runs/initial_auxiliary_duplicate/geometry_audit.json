@@ -1,0 +1,831 @@
+{
+  "passed": true,
+  "boxes": [
+    {
+      "name": "ebz200h/base_link/visual/left_track_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/right_track_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/body_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/rear_conveyor_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/apron_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutting_arm_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/prism_bracket_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_0",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_2",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_3",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_4",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_5",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_6",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_7",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_-1_8",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_0_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_0_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_1_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_1_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_2_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_2_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_3_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_3_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_4_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_4_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_5_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_5_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_6_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_6_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_7_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_7_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_8_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_8_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_9_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_9_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_10_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_10_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_11_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_11_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_12_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_12_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_13_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_13_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_14_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_14_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_15_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_15_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_16_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_16_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_17_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_17_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_18_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_18_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_19_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_19_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_20_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_20_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_21_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_21_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_22_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_22_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_23_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_-1_23_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_0",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_2",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_3",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_4",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_5",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_6",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_7",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/roller_1_8",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_0_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_0_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_1_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_1_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_2_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_2_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_3_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_3_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_4_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_4_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_5_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_5_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_6_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_6_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_7_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_7_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_8_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_8_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_9_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_9_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_10_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_10_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_11_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_11_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_12_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_12_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_13_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_13_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_14_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_14_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_15_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_15_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_16_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_16_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_17_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_17_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_18_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_18_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_19_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_19_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_20_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_20_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_21_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_21_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_22_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_22_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_23_0.05",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/tread_1_23_0.75",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/engine_cover",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_0",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_2",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_3",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_4",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_5",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_6",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_7",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_8",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_-1_9",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_0",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_2",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_3",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_4",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_5",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_6",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_7",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_8",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/vent_1_9",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/conveyor_edge_-1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/conveyor_edge_1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutting_drum",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_0_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_0_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_0_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_1_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_1_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_1_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_2_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_2_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_2_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_3_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_3_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_3_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_4_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_4_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_4_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_5_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_5_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_5_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_6_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_6_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_6_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_7_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_7_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_7_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_8_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_8_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_8_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_9_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_9_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_9_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_10_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_10_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_10_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_11_4.72",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_11_5.15",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/cutter_tooth_11_5.58",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/arm_ram_-1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/visual/arm_ram_1",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/left_track_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/right_track_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/body_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/rear_conveyor_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/apron_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/cutting_arm_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/cutting_head_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/base_link/collision/prism_bracket_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/prism_optical_center/visual/grz122_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/prism_optical_center/visual/prism_cap_-0.07",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/prism_optical_center/visual/prism_cap_0.07",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ebz200h/prism_optical_center/visual/optical_center_symbol",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/wall_mount_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/base",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/fork_-0.09",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/fork_0.09",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/telescope",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/lens",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/visual/optical_center_symbol",
+      "wall_triangles": 0
+    },
+    {
+      "name": "ts16_station/base_link/collision/wall_mount_collision",
+      "wall_triangles": 0
+    },
+    {
+      "name": "backsight/base_link/visual/post_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "backsight/base_link/visual/gpr1_visual",
+      "wall_triangles": 0
+    },
+    {
+      "name": "backsight/base_link/collision/post_collision",
+      "wall_triangles": 0
+    }
+  ],
+  "cross_object_overlaps": [],
+  "scope": "本次静态位姿的设备外观及碰撞保守包络；同设备装配不判为干涉；地面接触采用原检查容差"
+}

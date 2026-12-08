@@ -1,0 +1,13 @@
+{
+  "report_code_sha256": "4475c9b267fa2ce6cf8b5a3adcfbc06ed712114897d269954f3e4b5a69764d47",
+  "input_run": "20261202T060748Z_3051aed7",
+  "input_manifest_sha256": "189429763f7ca367c99e6fd6555a110bc6db3c09f78d4a075b378d8554128762",
+  "verified_files": 93,
+  "figures": [
+    "E3_index.png",
+    "E3_ratio_is_nprime_over_n.png",
+    "E3_ratio_is_n_over_nprime.png",
+    "E3_version_difference.png"
+  ],
+  "uses_current_configuration": false
+}

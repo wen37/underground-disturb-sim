@@ -1,0 +1,28 @@
+{
+  "A": {
+    "status": "passed",
+    "observed_window": "实际Qt测量窗口",
+    "screenshot": "screenshots/A_actual_window.png",
+    "sample_s": 31.7,
+    "observed": "有效且误差为数值零"
+  },
+  "B": {
+    "status": "passed",
+    "observed_window": "实际Qt测量窗口",
+    "screenshot": "screenshots/B_actual_window.png",
+    "sample_s": 73.6,
+    "observed": "有效且稳定负距离偏差及三轴误差"
+  },
+  "C": {
+    "status": "passed",
+    "observed_window": "实际Qt测量窗口",
+    "screenshot": "screenshots/C_actual_window.png",
+    "sample_s": 70.0,
+    "observed": "DUST_NO_LOCK，当前估计为空，N=0且统计N/A"
+  },
+  "scene": {
+    "status": "observed",
+    "screenshot": "screenshots/Gazebo_actual_scene.png",
+    "note": "首次A运行的实际静态场景，复测只改启动门控；几何未变。RViz随各组启动，但本轮未另完成RViz窗口专项验收。"
+  }
+}

@@ -1,0 +1,644 @@
+[
+  {
+    "path": "AGENTS.md",
+    "category": "构建文件或用户约定：只读",
+    "lines": 11,
+    "sha256_before": "feaa6699ec34e7cc513c13f3aee4d413e1dd724e4240c3b564ac96c88c47cbf7"
+  },
+  {
+    "path": "experiments/async_experiment3/snapshot/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 92,
+    "sha256_before": "782176d348dfb574fe3920a24145ae65abcbc291ebfdf4ac0e859a276c344a3a"
+  },
+  {
+    "path": "experiments/gaussian_experiment2/reproduce/figure_preflight.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 34,
+    "sha256_before": "7c7ee5b99e6262c5e1452db87ab6426efd9d596e9eb0cd1e9118998b96e74ec1"
+  },
+  {
+    "path": "experiments/lidar_model_compare/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 60,
+    "sha256_before": "0fc5d36c5bd723c51944ebf40d5e500f5ccd4aa65983f70c245497f517636b8d"
+  },
+  {
+    "path": "experiments/lidar_model_compare/vendor/peer/INTERFACE.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 122,
+    "sha256_before": "bc808a9113476d52d3b98b20d32f9f9609bad0d29fbe78ec194f57da82c637a3"
+  },
+  {
+    "path": "experiments/prism_interfaces/latest_run.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 1,
+    "sha256_before": "4a6b645a3e644c3b28c8fd0bcdcadb1b6f923661d3b658a4e0816cc32e649275"
+  },
+  {
+    "path": "experiments/route_correction5/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 93,
+    "sha256_before": "9a380b4df38e05ceb934fa33a753f423481baa0e2142a1c8deb70d1bd496a5c3"
+  },
+  {
+    "path": "experiments/total_station_v3_report_20261117/图注与边界.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 6,
+    "sha256_before": "9605ebeb457a730804979ad68b7f8cece9668f52a427823ff12d1c74a2aef87b"
+  },
+  {
+    "path": "lidar_dist/README.md",
+    "category": "维护文档",
+    "lines": 22,
+    "sha256_before": "04d24ce0a45dc58e2d15b75c997d0ab0a4b4e4ec5604cd5e15f8dd243a6faade"
+  },
+  {
+    "path": "lidar_dist/lidar_v0/README.md",
+    "category": "历史资源或模型：保留原文",
+    "lines": 67,
+    "sha256_before": "c1141804f7e8b4276f459a852a51d745be8372145170f9e49331204a13819671"
+  },
+  {
+    "path": "lidar_dist/lidar_v0/audit/reviewer1.txt",
+    "category": "历史资源或模型：保留原文",
+    "lines": 68,
+    "sha256_before": "4758965808851c2dda0add091a533f3b9b397d534302e0243d315c73cdd7d8fb"
+  },
+  {
+    "path": "lidar_dist/lidar_v0/audit/reviewer2.txt",
+    "category": "历史资源或模型：保留原文",
+    "lines": 72,
+    "sha256_before": "f8ee494239e76709de7be8b0ecb653b120dd2539869ff46571a64bc329e1b33b"
+  },
+  {
+    "path": "lidar_dist/lidar_v0/audit/reviewer3.txt",
+    "category": "历史资源或模型：保留原文",
+    "lines": 85,
+    "sha256_before": "4ffa65eef26f3992d3d1763a84f2a285bcb7e595d74be76149f337ffe45b73a6"
+  },
+  {
+    "path": "lidar_dist/lidar_v0/audit/审核结论.txt",
+    "category": "历史资源或模型：保留原文",
+    "lines": 80,
+    "sha256_before": "f38779596cc906b58eba90eaca7fc8b257c2bcdae4a6c536fcee3a8730b4b293"
+  },
+  {
+    "path": "lidar_dist/lidar_v1/README.md",
+    "category": "历史资源或模型：保留原文",
+    "lines": 48,
+    "sha256_before": "5d16858d58051934f4bcf785fde4ebb15a9a718f897d3a61c6d51090a1799563"
+  },
+  {
+    "path": "lidar_dist/lidar_v1/upstream/INTERFACE.md",
+    "category": "第三方交付：保留原文",
+    "lines": 122,
+    "sha256_before": "bc808a9113476d52d3b98b20d32f9f9609bad0d29fbe78ec194f57da82c637a3"
+  },
+  {
+    "path": "lidar_dist/lidar_v2/README.md",
+    "category": "维护文档",
+    "lines": 87,
+    "sha256_before": "69548d2badb09f45fd8398c4146ed3a771f9d2e38ee942e8ad61de68a88853e4"
+  },
+  {
+    "path": "lidar_dist/lidar_v2/upstream/README_给A的接口说明.md",
+    "category": "第三方交付：保留原文",
+    "lines": 87,
+    "sha256_before": "8e8a504fe4d4b802dce5798cbd40d53783072c28c871f9b5c89278d445951980"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/掘进定位粉尘实验完整报告_20261119/掘进机定位与粉尘扰动实验报告.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 231,
+    "sha256_before": "74d4d61288c851bbec77b39ee009990a63212a1bb7465b51625aaa430f46c8a6"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/掘进定位粉尘实验完整报告_20261119/数据附表/读取与重算说明.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 34,
+    "sha256_before": "3e781f275bd32ff91fb6aed77a7b00e18e518e15f3645308aefb32cf789e06c1"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/粉尘v2接入验收_20261119/adapter_check.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 21,
+    "sha256_before": "df4d29d1de34f5d28af2ffeb451414e01d5a20aab5588c050d1c36699c06a554"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/粉尘v2接入验收_20261119/installed_adapter_check.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 21,
+    "sha256_before": "d5a75f3b7ebe2a6f066cdb35dbf8456e73a61d351132b438fa980e55c3c92ebc"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/粉尘v2接入验收_20261119/upstream_check.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 33,
+    "sha256_before": "75a36d0f07f827c832789e4ff6052d05225c5abf6af080b7f13ba62cd1b452e6"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/粉尘v2接入验收_20261119/启动与接口说明.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 87,
+    "sha256_before": "69548d2badb09f45fd8398c4146ed3a771f9d2e38ee942e8ad61de68a88853e4"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/粉尘v2接入验收_20261119/验收报告.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 61,
+    "sha256_before": "f1fdcbd01fbbd648cb08423241e2a7f298e7d3e1c72afc390d58f5478feb63d9"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1420/粉尘实验完整距离表_20261119/读取与重算说明.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 34,
+    "sha256_before": "3e781f275bd32ff91fb6aed77a7b00e18e518e15f3645308aefb32cf789e06c1"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1603/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 100,
+    "sha256_before": "0427088bca6588cc9ee19a6e5e3dc21567aaf800272c8048752d2da1ba584739"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1603/adapter_tests.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 23,
+    "sha256_before": "f0f9b01ad6f47027bc9ca27dbc025595c4ed6c5cf597bfc94de24d1936a7e02c"
+  },
+  {
+    "path": "lidar_dist_test/v2/26_1119_1603/audit_console.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 239,
+    "sha256_before": "c6b368fd80d8575ed2aba87e9d6a06a6635d2da35808416f8c991c8c9ca34535"
+  },
+  {
+    "path": "lidar_dist_test/v2/RESULTS_INDEX.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 6,
+    "sha256_before": "1399f3e3d0af820d7fc8e7523d8aba76bbd1e3af42499e28348e0f34395d21dd"
+  },
+  {
+    "path": "lidar_dist_test/v2/dust_acceptance_20261119_172452/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 3,
+    "sha256_before": "10546f4053b78af7d2bb1bb8d0be27c4a9a336a24ff93f76343d8e0f7b3fe091"
+  },
+  {
+    "path": "lidar_dist_test/v2/dust_acceptance_20261119_172452/failed_runs/initial_auxiliary_duplicate/failure_reason.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 1,
+    "sha256_before": "fe1c5ad042b61d88acd8f42bafe8c7eae70c47ec7206632ad5e5018ed8a16e7f"
+  },
+  {
+    "path": "lidar_fixed_distance_test/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 14,
+    "sha256_before": "a94dd398b8facb8380de6a12b206bb3618e2c668f16d5888654228d173df9471"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 17,
+    "sha256_before": "3277e3944accc0f09148248b3ded967cfd114611aa368f910de303412085cdbf"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/docs/HEADING_INTEGRATION.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 47,
+    "sha256_before": "50331b9d0575445c64c2898e29ca1dddbf6fb377fc3f8fbe9e269e1e15fe991c"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/docs/HEADING_QUICKSTART.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 35,
+    "sha256_before": "a00ffeb4fa99735e1f7902ea9693e88804c37cca3f05473ddd1a258e3579a6d9"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/docs/lidar_research/掘进场景LiDAR研究原型教程.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 622,
+    "sha256_before": "f9a3c53b8ee1997ed8069ffb47fe09626ee071fe8f9048466bee43a4fafa06e8"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/references/THIRD_PARTY.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 44,
+    "sha256_before": "e58cce4fa1835d2920db526324bab04f7e3d72beba2bb5fc1b84edc241a62b5c"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/runtime/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 13,
+    "sha256_before": "bfb5940bad7e954d4b2c45c52214559cb019831f2da008d2776f5c1b2ec6818a"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/scenes/S01_subt_heading/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 29,
+    "sha256_before": "477e830674b7a574c072950f4a4e6488c06df428edcbf0920c6b9e689d6e1d23"
+  },
+  {
+    "path": "scene_archive/coal_heading_scene_v2/support/coal_face_sim/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 53,
+    "sha256_before": "b7616bd94809167528dd8348c54c3ef3ec346c1dbb23c9573815a8b72dd6215d"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 21,
+    "sha256_before": "ed19f6b841025d8a581ea895a0ba3083abe270e6e5160bf22f5d1927554ff43c"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/THIRD_PARTY.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 28,
+    "sha256_before": "48c5add054953cd3c6eb5bafe841eba36747050f450a31e659d04e994fe2b373"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/config/algorithms/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 22,
+    "sha256_before": "d5e36e16b26aac4935cc5546c959f8362e866d499aa0c852b988dc56b471ab7a"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/config/csv_baseline/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 2,
+    "sha256_before": "7c5900947dc1a0fced2fb6e51b543c0ae7ae5b1cfbee71a76096110e7c66823d"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/cave_eval/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 6,
+    "sha256_before": "38a44256c6aafe2e0481939f59afe196678933ce76fc223afa1c4cba50992617"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_face_sim/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 47,
+    "sha256_before": "c3597f2571789ff463a261ac3987317b5a96cdc3c633433a8237838cb3f694fe"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_face_sim/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 72,
+    "sha256_before": "db7079ce8cfadd147a7ecf9981e8da4814b86f7f8753d43cf0b43c295d5269b3"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_face_sim/scenarios/coal_face_v1/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 33,
+    "sha256_before": "1a307eef1f92cfbc51192fe320c57ac891060ab429439c4025caf300e2054804"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_face_sim/scenarios/coal_face_v1/measurements/inner_clearance_dense/内部净空测量表.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 50,
+    "sha256_before": "971c6e291c08382c70a8f1a4d279880e4c3627633f8d3829ac75f86687039691"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_face_sim/scenarios/coal_face_v1/measurements/tile_dimensions.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 20,
+    "sha256_before": "204f14f9ad8b63f0ee941049217903616015347694aef4d998c743361e832476"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_face_sim/scenarios/coal_face_v1/场景设计说明-V0.2.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 74,
+    "sha256_before": "ac4155227bbf3e777ca2f5ee8192aa5f47334d27c1d3503997269ccb03549d6f"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_platform_bridge/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 10,
+    "sha256_before": "0f2084882239c69cf1b013ed5831d7be44b6a6fd50fd58957a807f309683bbe2"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_platform_devtools/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 7,
+    "sha256_before": "8a622ff725aa2dd30a787aaeec58ffaa8e6e7028e84ef77f5c6a80fecae9d2c2"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_platform_devtools/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 48,
+    "sha256_before": "78eb772e478a8bdbf723bc011741b74a08921e5cd8275a5c436fa9296f8d162f"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_platform_interfaces/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 25,
+    "sha256_before": "b9a9916cd42e46c8018933619444e6956276ecc6c3597a648f59553fbb8352b4"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_query/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 10,
+    "sha256_before": "f3ca86a0499e46f735123f71a703f9f5b992adf714a224c2861356a65d22ab0d"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_tools/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 7,
+    "sha256_before": "2f72d299e126ee1cc55c46158673d51ac53c6ea8b3ff2759aa1598905f7ea97c"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_tools/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 59,
+    "sha256_before": "82d146ca3d7dac3eee44aa031f40ae77c68b9adc40c419b59b3938ed00ccb6a5"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_tools/docs/D_SCENE_SPEC.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 136,
+    "sha256_before": "17f1119bdc9c73b8a9c44e7c1a4af228858dfd49d0a3ab215d3ecbf9292747db"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_tools/docs/loader_constraints.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 29,
+    "sha256_before": "c1e51816828973157ea45af6950e81ef6c95be0540dae3b634040ca527cbb8d2"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_tools/scenes/S01_straight/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 21,
+    "sha256_before": "a503be432db65743cd1d48d28f2b9c477c2e9046be058e745e42e1a5770bbb0a"
+  },
+  {
+    "path": "scene_archive/simple_scene_v1/src/coal_scene_tools/scenes/reference_s01_skeleton/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 21,
+    "sha256_before": "2e3acede5dc4f313e5cf3d13279dab40c342ecc3aa493e4d011f1e3681fc6e39"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 8,
+    "sha256_before": "7bc62e4aab3bbee18e06b5dcf823a7599da9554f5c2d55aca66e9170323547d3"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 69,
+    "sha256_before": "4466dcd3099f0f23a7c7bc9a9c6e0f5f9a6133af19161a0a55ccfc8b94b9110b"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/docs/交付报告_v3.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 42,
+    "sha256_before": "f53f57c4c9024de8793d6cb8af412800a51634e7d3071478322953d0112df415"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/docs/实验方案_实施基线v1.0.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 28,
+    "sha256_before": "e9a3af4ec82c0d58a5578d7738e162328486bd3d9a3ec53ab49645354a9ed5ca"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/docs/实验方案_讨论稿_v0.1.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 63,
+    "sha256_before": "c354017d389ba92f43fd22d55f727980e0cd51e8e3ff23a34511cec99588724e"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/docs/文献证据与实验决策_v0.2.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 84,
+    "sha256_before": "87cb9c2db6c6387e744530503477df2d2803e294d2587904bd04e62d5266e41c"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/docs/测量定义与素材预筛.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 39,
+    "sha256_before": "20da019620e85b83201097171b47808c6b9e5cc89b16b6887ff01a8a0f5ccc24"
+  },
+  {
+    "path": "scene_archive/total_station_scene_v3/validation/total_station_v3_report_20261117/图注与边界.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 6,
+    "sha256_before": "9605ebeb457a730804979ad68b7f8cece9668f52a427823ff12d1c74a2aef87b"
+  },
+  {
+    "path": "scene_backups/async_experiment3_20261122_150649/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 89,
+    "sha256_before": "b58cb3194be7d414b0007c180c58525d162b2e723a79cbec25437dc02336806a"
+  },
+  {
+    "path": "scene_backups/body_solver_20261120_200530/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 82,
+    "sha256_before": "2f6e0f91753391fcbe9a899f657364973bef3f18c09a7121fcfe546518cd0cbc"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 77,
+    "sha256_before": "368e01b0c5245191c1570d9c53e70407ead47b2a3d914209255e8de633489357"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/DUST_V2.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 87,
+    "sha256_before": "69548d2badb09f45fd8398c4146ed3a771f9d2e38ee942e8ad61de68a88853e4"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/GUI_ACCEPTANCE.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 99,
+    "sha256_before": "c4cd68b9ff4a98aadf192548d3186a770ad9908d8f1964f4c9fdfe026c4418fa"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 65,
+    "sha256_before": "be0c59dbd28e5339893123e07ef036ef5970a95730f1681f743e34945daea11d"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/REFERENCE_STATIC.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 100,
+    "sha256_before": "0427088bca6588cc9ee19a6e5e3dc21567aaf800272c8048752d2da1ba584739"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/ROUTE_MONITOR.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 48,
+    "sha256_before": "418185158da74f41b7ee8f5e19fb854a7e4e97f65a13e4f31c6fc2c64cabdc13"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/scenarios/coal_face_v1/README.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 33,
+    "sha256_before": "1a307eef1f92cfbc51192fe320c57ac891060ab429439c4025caf300e2054804"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/scenarios/coal_face_v1/measurements/inner_clearance_dense/内部净空测量表.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 50,
+    "sha256_before": "971c6e291c08382c70a8f1a4d279880e4c3627633f8d3829ac75f86687039691"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/scenarios/coal_face_v1/measurements/tile_dimensions.txt",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 20,
+    "sha256_before": "204f14f9ad8b63f0ee941049217903616015347694aef4d998c743361e832476"
+  },
+  {
+    "path": "scene_backups/dual_prism_20261120/coal_heading/scenarios/coal_face_v1/场景设计说明-V0.2.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 74,
+    "sha256_before": "ac4155227bbf3e777ca2f5ee8192aa5f47334d27c1d3503997269ccb03549d6f"
+  },
+  {
+    "path": "scene_backups/experiment5_20261122_191805/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 92,
+    "sha256_before": "782176d348dfb574fe3920a24145ae65abcbc291ebfdf4ac0e859a276c344a3a"
+  },
+  {
+    "path": "scene_backups/experiment5_20261122_191914/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 93,
+    "sha256_before": "9a380b4df38e05ceb934fa33a753f423481baa0e2142a1c8deb70d1bd496a5c3"
+  },
+  {
+    "path": "scene_backups/gaussian_experiment2_20261122_140345/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 86,
+    "sha256_before": "c7e7d6df625e7b7211a8f8e6c052d817e71dd0ccea12dcd88f4ac9d21ced6027"
+  },
+  {
+    "path": "scene_backups/inclinometer_20261120_195802/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 81,
+    "sha256_before": "7a0e3e7f2fd2fbdc5fe84ad404fff69a9dcebfe9cfbf19c27fc569657315594f"
+  },
+  {
+    "path": "scene_backups/prism2_interface_20261122_135126/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 83,
+    "sha256_before": "0dd88e68b9087a9130888048373f7382e6ee599f24d53a5085093992a77571e4"
+  },
+  {
+    "path": "scene_backups/prism_height_20261120_164511/DUAL_PRISM_SCENE.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 58,
+    "sha256_before": "9e5ed00f9d7d9819be2dca4b02bdbca913d5152758cfb836c3dcbdc6cd5a777e"
+  },
+  {
+    "path": "scene_backups/second_observation_20261120_193723/DUAL_PRISM_SCENE.md",
+    "category": "历史实验或归档：保留原文，统一索引说明适用范围",
+    "lines": 58,
+    "sha256_before": "098df5431619e4c55df6b220abfa32a45baf0846a9fd5cc524768764c679b19b"
+  },
+  {
+    "path": "src/coal_heading/BODY_POSITION.md",
+    "category": "维护文档",
+    "lines": 29,
+    "sha256_before": "f03f95d50ff789d6e06dfd965c4f0ec202fee8fa10fdc2a1a2d500d3d48d0050"
+  },
+  {
+    "path": "src/coal_heading/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 93,
+    "sha256_before": "9a380b4df38e05ceb934fa33a753f423481baa0e2142a1c8deb70d1bd496a5c3"
+  },
+  {
+    "path": "src/coal_heading/DUAL_PRISM_SCENE.md",
+    "category": "维护文档",
+    "lines": 72,
+    "sha256_before": "b49d87c7f4ee36b39412521d479155e7057311483b6fedec2d13d0694105b79c"
+  },
+  {
+    "path": "src/coal_heading/DUST_V2.md",
+    "category": "维护文档",
+    "lines": 87,
+    "sha256_before": "69548d2badb09f45fd8398c4146ed3a771f9d2e38ee942e8ad61de68a88853e4"
+  },
+  {
+    "path": "src/coal_heading/GUI_ACCEPTANCE.md",
+    "category": "维护文档",
+    "lines": 99,
+    "sha256_before": "c4cd68b9ff4a98aadf192548d3186a770ad9908d8f1964f4c9fdfe026c4418fa"
+  },
+  {
+    "path": "src/coal_heading/INCLINOMETER.md",
+    "category": "维护文档",
+    "lines": 21,
+    "sha256_before": "44dbc2e5c1197f102f1812614dda248ca5c7bc5a558e60a15ce7b84236c34a41"
+  },
+  {
+    "path": "src/coal_heading/PRISM2_INTERFACE.md",
+    "category": "维护文档",
+    "lines": 34,
+    "sha256_before": "0eb63ca7ceeb7b8448b8f6f37840314dcca3e33c58dee7140827d1656ccfcc1d"
+  },
+  {
+    "path": "src/coal_heading/README.md",
+    "category": "维护文档",
+    "lines": 65,
+    "sha256_before": "be0c59dbd28e5339893123e07ef036ef5970a95730f1681f743e34945daea11d"
+  },
+  {
+    "path": "src/coal_heading/REFERENCE_STATIC.md",
+    "category": "维护文档",
+    "lines": 100,
+    "sha256_before": "0427088bca6588cc9ee19a6e5e3dc21567aaf800272c8048752d2da1ba584739"
+  },
+  {
+    "path": "src/coal_heading/ROUTE_MONITOR.md",
+    "category": "维护文档",
+    "lines": 48,
+    "sha256_before": "418185158da74f41b7ee8f5e19fb854a7e4e97f65a13e4f31c6fc2c64cabdc13"
+  },
+  {
+    "path": "src/coal_heading/scenarios/coal_face_v1/README.md",
+    "category": "历史资源或模型：保留原文",
+    "lines": 33,
+    "sha256_before": "1a307eef1f92cfbc51192fe320c57ac891060ab429439c4025caf300e2054804"
+  },
+  {
+    "path": "src/coal_heading/scenarios/coal_face_v1/measurements/inner_clearance_dense/内部净空测量表.md",
+    "category": "历史资源或模型：保留原文",
+    "lines": 50,
+    "sha256_before": "971c6e291c08382c70a8f1a4d279880e4c3627633f8d3829ac75f86687039691"
+  },
+  {
+    "path": "src/coal_heading/scenarios/coal_face_v1/measurements/tile_dimensions.txt",
+    "category": "历史资源或模型：保留原文",
+    "lines": 20,
+    "sha256_before": "204f14f9ad8b63f0ee941049217903616015347694aef4d998c743361e832476"
+  },
+  {
+    "path": "src/coal_heading/scenarios/coal_face_v1/场景设计说明-V0.2.md",
+    "category": "历史资源或模型：保留原文",
+    "lines": 74,
+    "sha256_before": "ac4155227bbf3e777ca2f5ee8192aa5f47334d27c1d3503997269ccb03549d6f"
+  },
+  {
+    "path": "upstream/gazebo_cave_world/CMakeLists.txt",
+    "category": "构建文件或用户约定：只读",
+    "lines": 56,
+    "sha256_before": "c5c7458b00a2ed8e3d4ecdcd7b043e032e867c1da7990ac1a68cf72a28bd4f27"
+  },
+  {
+    "path": "upstream/gazebo_cave_world/README.md",
+    "category": "第三方交付：保留原文",
+    "lines": 59,
+    "sha256_before": "7f89d67032d12e9ce8a9ef057e3b6065a01be4cb589750213ad747b46eef5f8d"
+  },
+  {
+    "path": "upstream/gazebo_cave_world/artifacts_positions.md",
+    "category": "第三方交付：保留原文",
+    "lines": 42,
+    "sha256_before": "13a541decc36091cd1c34be8b2c4053b03d0756f7948744baec740cc48da2abf"
+  }
+]

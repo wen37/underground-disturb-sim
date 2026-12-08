@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 48,
+  "checks": [
+    "有限值与范围",
+    "零浓度",
+    "浓度单调性",
+    "消光效率关系",
+    "两种beta计算"
+  ],
+  "mie_calls": 8,
+  "AB_selection": true
+}

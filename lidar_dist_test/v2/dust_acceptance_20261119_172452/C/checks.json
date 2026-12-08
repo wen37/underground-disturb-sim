@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "expected_frames": 300,
+  "complete_valid_frames": 300,
+  "failures": [],
+  "window": "[5,35) simulation seconds",
+  "all_valid": true,
+  "config_sha256": "c30a3f69089cc1daced7e0b6f467023eca689cae3d02112959e3512059f7b77c",
+  "run_id": "dust_acceptance_20261119_172452_C",
+  "disabled_concentration_note": ""
+}

@@ -1,0 +1,17 @@
+已保存25/245组独立原始观测
+已保存50/245组独立原始观测
+已保存75/245组独立原始观测
+已保存100/245组独立原始观测
+已保存125/245组独立原始观测
+已保存150/245组独立原始观测
+已保存175/245组独立原始观测
+已保存200/245组独立原始观测
+已保存225/245组独立原始观测
+Traceback (most recent call last):
+  File "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/phase2_echo_ranging/main.py", line 226, in <module>
+    main()
+  File "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/phase2_echo_ranging/main.py", line 220, in main
+    output = run(cfg, source, args.small)
+  File "/home/ll/cave_eval_ws/coal_dust/concentration_diameter/phase2_echo_ranging/main.py", line 188, in run
+    assert all(r['constant_oracle_equal'] is not False for r in source_checks)
+AssertionError

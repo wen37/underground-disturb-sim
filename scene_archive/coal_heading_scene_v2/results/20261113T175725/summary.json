@@ -1,0 +1,122 @@
+{
+  "mode": "motion",
+  "frames": 620,
+  "scan_hz_sim_time": 39.994831039607156,
+  "all_beam_count_1081": true,
+  "max_center_error_m": 0.001000228881828491,
+  "max_pose_time_offset_s": 0.005000000000000782,
+  "dropped_unaligned_frames": 0,
+  "valid_beams_checked": 670220,
+  "invalid_beams_preserved": 0,
+  "baseline_failures": 0,
+  "mock_failures": 0,
+  "csv_rows": 167555,
+  "csv_record_hz": 10,
+  "processed_scan_hz": 40,
+  "work_modes": [
+    "CUTTING_SIMULATED",
+    "IDLE",
+    "TRAVEL"
+  ],
+  "body_start_y_m": 68.0,
+  "body_end_y_m": 70.0,
+  "station_fixed": true,
+  "tf_map_lookup": {
+    "world": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "station_link": [
+      0.0,
+      57.1,
+      0.134
+    ],
+    "lidar_link": [
+      0.0,
+      57.1,
+      1.9340000000000002
+    ],
+    "roadheader_base_link": [
+      0.0,
+      70.0,
+      1.349
+    ],
+    "target_link": [
+      0.0,
+      64.1,
+      1.934
+    ]
+  },
+  "command_failures": [],
+  "truth_definition": "Noise-free Gazebo ray first-return is per-beam truth; center ray independently checked analytically; Gazebo P3D native simulation timestamp, nearest pose sample within25ms; map and world identity.",
+  "dust_basis": "USER_DEFINED_TEST_SCENARIO_NOT_FIELD_CALIBRATED",
+  "warmup": {
+    "frames": 81,
+    "first_stamp_s": 6.802,
+    "formal_start_s": 8.802,
+    "gaps": [],
+    "stable_required_sim_s": 2.0
+  },
+  "formal_received_frames": 620,
+  "formal_interval_jitter_count": 11,
+  "formal_interval_jitter": [
+    {
+      "stamp_s": 17.04,
+      "delta_s": 0.038000000000000256
+    },
+    {
+      "stamp_s": 17.062,
+      "delta_s": 0.022000000000002018
+    },
+    {
+      "stamp_s": 17.082,
+      "delta_s": 0.019999999999999574
+    },
+    {
+      "stamp_s": 17.11,
+      "delta_s": 0.027999999999998693
+    },
+    {
+      "stamp_s": 17.131,
+      "delta_s": 0.021000000000000796
+    },
+    {
+      "stamp_s": 17.159,
+      "delta_s": 0.027999999999998693
+    },
+    {
+      "stamp_s": 17.182,
+      "delta_s": 0.022999999999999687
+    },
+    {
+      "stamp_s": 17.21,
+      "delta_s": 0.028000000000002245
+    },
+    {
+      "stamp_s": 17.231,
+      "delta_s": 0.021000000000000796
+    },
+    {
+      "stamp_s": 17.26,
+      "delta_s": 0.028999999999999915
+    },
+    {
+      "stamp_s": 17.28,
+      "delta_s": 0.019999999999999574
+    }
+  ],
+  "max_pending_frames": 8,
+  "processing_wall_ms_max": 13.717127003474161,
+  "processing_wall_ms_mean": 7.629653903014485,
+  "expected_frames": 621,
+  "failure_reason": null,
+  "passed": true,
+  "expected_frame_count_range": [
+    620,
+    621
+  ],
+  "source_long_gap_count": 0,
+  "missing_expected_frames": 0,
+  "failed_checks": []
+}

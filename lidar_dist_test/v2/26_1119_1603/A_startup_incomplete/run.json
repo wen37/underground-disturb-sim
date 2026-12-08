@@ -1,0 +1,20 @@
+{
+  "case": "off",
+  "no_noise": true,
+  "gui": true,
+  "reset_at": 0,
+  "last_ns": {
+    "body": 75300000000,
+    "truth": 75300000000,
+    "raw": 75300000000,
+    "observation": 75300000000,
+    "diagnostic": 75300000000,
+    "estimate": 75300000000,
+    "route": 75300000000
+  },
+  "generations": {},
+  "seed": 20261118,
+  "installed_prefix": "/home/ll/cave_eval_ws/install/coal_face_sim",
+  "world_source": "lidar_dist_test/v2/26_1119_1603/reference_world.sdf",
+  "case_title": "A / STATIC 8.149 m"
+}

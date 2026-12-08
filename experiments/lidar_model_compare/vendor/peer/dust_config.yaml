@@ -1,0 +1,15 @@
+# dust_error_node 参数示例
+# 用法: ros2 run <your_pkg> dust_node.py --ros-args --params-file dust_config.yaml
+#       或: python3 dust_node.py --ros-args --params-file dust_config.yaml
+/**:
+  dust_error_node:
+    ros__parameters:
+      # dust_params.json 绝对路径；留空则用脚本同目录的默认文件
+      params_file: ""
+      # 粒径档相位参数："" = 全局拟合(推荐)；可选 "<20μm","20-45μm","45-60μm","60-90μm",
+      # "90-125μm","125-150μm","150-180μm","212-250μm"（JSON 内 per_bin 键名）
+      bin_label: ""
+      # 静态回退浓度 mg/m³（尘场话题未发布时使用；接到消息后以话题为准）
+      concentration: 0.0
+      # 随机种子（>0 固定，bag 回放可复现；0 = 系统熵）
+      seed: 42
